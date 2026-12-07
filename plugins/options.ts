@@ -16,15 +16,15 @@ export const designSystemOptions: VuetifyOptions = {
         themes: makeThemes(),
     },
     defaults: {
+        // Flat app bar in the page background color. Opaque (not transparent)
+        // so content doesn't show through it when the page scrolls.
         VAppBar: {
-            color: "transparent",
+            color: 'background',
             elevation: 0,
-            },  
+        },
+        // Pill-shaped buttons everywhere.
         VBtn: {
-            rounded: 'pill',   // <— globally make all buttons pill-shaped
-            // You can also set other global defaults:
-            // color: 'primary',
-            // variant: 'flat',
-            },  
-    }
+            rounded: 'pill',
+        },
+    },
 }
