@@ -1,0 +1,4 @@
+/* The design system's font, self-hosted from the @fontsource-variable package
+   (no request to Google Fonts). Import once in the app's entry:
+   import 'vuetify-design-system/styles/fonts.css' */
+@import '@fontsource-variable/figtree';

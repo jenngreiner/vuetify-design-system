@@ -9,13 +9,15 @@
     ".": "./index.ts",
     "./components/*": "./components/*",
     "./plugins/*": "./plugins/*",
-    "./theme/*": "./theme/*"
+    "./theme/*": "./theme/*",
+    "./styles/*": "./styles/*"
   },
   "files": [
     "index.ts",
     "components",
     "plugins",
-    "theme"
+    "theme",
+    "styles"
   ],
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
@@ -28,6 +30,7 @@
   "author": "Jenn Greiner",
   "license": "MIT",
   "peerDependencies": {
+    "sass": "^1.80.0",
     "vue": "^3.5.0",
     "vuetify": "^3.10.0"
   },
@@ -37,5 +40,8 @@
     "sass-embedded": "^1.93.2",
     "vue": "^3.5.22",
     "vuetify": "^3.10.7"
+  },
+  "dependencies": {
+    "@fontsource-variable/figtree": "^5.3.1"
   }
 }

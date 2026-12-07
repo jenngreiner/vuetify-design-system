@@ -1,0 +1,28 @@
+// Vuetify SASS settings for the design system.
+//
+// Point an app's vite-plugin-vuetify at this file so Vuetify's component
+// styles compile with these values:
+//
+//   vuetify({
+//     autoImport: true,
+//     styles: { configFile: 'node_modules/vuetify-design-system/styles/settings.scss' },
+//   })
+//
+// These are compile-time values shared by every theme. Colors live in
+// theme/tokens.ts and change at runtime; shape and type live here.
+// Load the font itself with `import 'vuetify-design-system/styles/fonts.css'`.
+
+@use 'vuetify/settings' with (
+    // Type: Figtree everywhere, headings included (they default to the body font).
+    $body-font-family: ('Figtree Variable', 'Figtree', system-ui, -apple-system, 'Segoe UI', sans-serif),
+
+    // Shape: 8px base radius. Vuetify's rounded scale derives from it
+    // (sm 4px, lg 16px, xl 48px), as do fields and chips with `label`.
+    $border-radius-root: 8px,
+    // Cards one step softer than the base.
+    $card-border-radius: 16px,
+
+    // Buttons: sentence case instead of Vuetify's UPPERCASE with tracking.
+    $button-text-transform: none,
+    $button-text-letter-spacing: 0,
+);
