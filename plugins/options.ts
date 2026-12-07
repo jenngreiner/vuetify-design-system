@@ -1,11 +1,12 @@
-import { createVuetify } from 'vuetify'
+import type { VuetifyOptions } from 'vuetify'
 import palette from '../styles/variables.module.scss'
-import * as components from 'vuetify/components'
-import * as directives from 'vuetify/directives'
 
-export default createVuetify({
-    components,
-    directives,
+/**
+ * The design system's Vuetify options: themes and component defaults.
+ * Components and directives are not registered here; apps get them
+ * through vite-plugin-vuetify's autoImport so only what's used is bundled.
+ */
+export const designSystemOptions: VuetifyOptions = {
     theme: {
         defaultTheme: "dark",
         themes: {
@@ -201,4 +202,4 @@ export default createVuetify({
             // variant: 'flat',
             },  
     }
-})
+}

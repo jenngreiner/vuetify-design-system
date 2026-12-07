@@ -26,6 +26,8 @@
 
 <script setup lang="ts">
 import { computed } from 'vue'
+import { VCard, VCardActions, VCardText, VCardTitle } from 'vuetify/components/VCard'
+import { VImg } from 'vuetify/components/VImg'
 
 export type DsProjectCardOrientation = 'vertical' | 'horizontal'
 

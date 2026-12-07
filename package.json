@@ -2,7 +2,21 @@
   "name": "vuetify-design-system",
   "version": "1.0.0",
   "description": "Shared assets for Vue and Vuetify Design System integration into applications",
-  "main": "index.js",
+  "type": "module",
+  "main": "./index.ts",
+  "types": "./index.ts",
+  "exports": {
+    ".": "./index.ts",
+    "./components/*": "./components/*",
+    "./plugins/*": "./plugins/*",
+    "./styles/*": "./styles/*"
+  },
+  "files": [
+    "index.ts",
+    "components",
+    "plugins",
+    "styles"
+  ],
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
@@ -13,12 +27,16 @@
   ],
   "author": "Jenn Greiner",
   "license": "MIT",
-  "dependencies": {
-    "sass": "^1.93.2",
-    "vuetify": "^3.10.7"
+  "peerDependencies": {
+    "sass": "^1.80.0",
+    "vue": "^3.5.0",
+    "vuetify": "^3.10.0"
   },
   "devDependencies": {
     "@mdi/font": "^7.4.47",
-    "sass-embedded": "^1.93.2"
+    "sass": "^1.93.2",
+    "sass-embedded": "^1.93.2",
+    "vue": "^3.5.22",
+    "vuetify": "^3.10.7"
   }
 }
