@@ -1,0 +1,56 @@
+{
+  "$description": "Desert Bloom: which primitives each meaning points to, in light and dark mode.",
+  "$extensions": {
+    "ds.label": "Desert Bloom"
+  },
+  "light": {
+    "color": {
+      "$type": "color",
+      "primary": {
+        "$value": "{color.desertBloom.clay.500}",
+        "$description": "Brand color: buttons, links, focus, selection."
+      },
+      "accent": {
+        "$value": "{color.desertBloom.coral.500}",
+        "$description": "Second brand color for highlights."
+      },
+      "light": {
+        "$value": "{color.desertBloom.sand.200}",
+        "$description": "Light neutral for tinted panels and chips."
+      },
+      "dark": {
+        "$value": "{color.desertBloom.sand.700}",
+        "$description": "Dark neutral; also the dark text color on light colors."
+      },
+      "background": {
+        "$value": "{color.desertBloom.sand.50}",
+        "$description": "Page background."
+      }
+    }
+  },
+  "dark": {
+    "color": {
+      "$type": "color",
+      "primary": {
+        "$value": "{color.desertBloom.clay.400}",
+        "$description": "Brand color: buttons, links, focus, selection."
+      },
+      "accent": {
+        "$value": "{color.desertBloom.coral.400}",
+        "$description": "Second brand color for highlights."
+      },
+      "light": {
+        "$value": "{color.desertBloom.sand.800}",
+        "$description": "Light neutral for tinted panels and chips."
+      },
+      "dark": {
+        "$value": "{color.desertBloom.sand.950}",
+        "$description": "Dark neutral; also the dark text color on light colors."
+      },
+      "background": {
+        "$value": "{color.desertBloom.sand.900}",
+        "$description": "Page background."
+      }
+    }
+  }
+}

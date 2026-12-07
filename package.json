@@ -10,13 +10,15 @@
     "./components/*": "./components/*",
     "./plugins/*": "./plugins/*",
     "./theme/*": "./theme/*",
-    "./styles/*": "./styles/*"
+    "./styles/*": "./styles/*",
+    "./tokens/*": "./tokens/*"
   },
   "files": [
     "index.ts",
     "components",
     "plugins",
     "theme",
+    "tokens",
     "styles"
   ],
   "scripts": {

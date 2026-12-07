@@ -1,8 +1,25 @@
 /**
- * Design tokens: the single source of truth for every color in the design
- * system. Themes are built from these by makeTheme(); nothing else in the
- * library should contain a hex value.
+ * Color tokens, read from the W3C Design Tokens files in tokens/:
+ *
+ *   tokens/primitives/color.tokens.json   raw colors, named by what they are
+ *                                          (color.forestDawn.pine.700)
+ *   tokens/semantic/<family>.tokens.json   what each color means in each mode
+ *                                          (light.color.primary → {color.forestDawn.pine.700})
+ *   tokens/semantic/status.tokens.json     error/info/warning/success, shared
+ *
+ * A theme only changes the semantic layer. Themes are built from the resolved
+ * semantic colors by makeTheme(); nothing else in the library should contain
+ * a hex value.
  */
+import primitiveFile from '../tokens/primitives/color.tokens.json'
+import base from '../tokens/semantic/base.tokens.json'
+import coastalMist from '../tokens/semantic/coastalMist.tokens.json'
+import desertBloom from '../tokens/semantic/desertBloom.tokens.json'
+import forestDawn from '../tokens/semantic/forestDawn.tokens.json'
+import harvestGold from '../tokens/semantic/harvestGold.tokens.json'
+import lavenderFields from '../tokens/semantic/lavenderFields.tokens.json'
+import statusFile from '../tokens/semantic/status.tokens.json'
+import { flattenTokens, mergeTokens, resolveToken, type Token, type TokenMap, type TokenTree } from './resolve'
 
 export type ThemeMode = 'light' | 'dark'
 
@@ -24,129 +41,71 @@ export interface ThemeFamily {
     dark: ThemePalette
 }
 
-/** Status colors, shared by every theme so meaning stays consistent. */
-export const statusColors = {
-    error: '#C75C5C',
-    info: '#709BBF',
-    warning: '#D79B3D',
-    success: '#88B04B',
-} as const
+/** Every primitive color token, flattened (e.g. "color.forestDawn.pine.700"). */
+export const primitiveTokens: TokenMap = flattenTokens(primitiveFile as TokenTree)
 
-export const themeFamilies = {
+/** The shared status tokens (color.error, color.info, …). */
+export const statusTokens: TokenMap = flattenTokens(statusFile as TokenTree)
+
+const sharedTokens = mergeTokens(primitiveTokens, statusTokens)
+
+/** Each theme family's semantic token file, by family name. */
+export const semanticTokenFiles = {
     // The design system's own look. Its themes are named plain
     // "light" and "dark" (see themeName()).
-    base: {
-        label: 'Default',
-        light: {
-            primary: '#4D7C0F',
-            accent: '#C2683B',
-            light: '#F3EDE4',
-            dark: '#3C2F2F',
-            background: '#FAF8F3',
-        },
-        dark: {
-            primary: '#84A98C',
-            accent: '#B3562A',
-            light: '#2B2B2B',
-            dark: '#12130F',
-            background: '#1A1C17',
-        },
-    },
+    base,
+    forestDawn,
+    desertBloom,
+    coastalMist,
+    lavenderFields,
+    harvestGold,
+} satisfies Record<string, TokenTree>
 
-    // 🌲 Forest Dawn
-    forestDawn: {
-        label: 'Forest Dawn',
-        light: {
-            primary: '#3B7A57',    // Forest green
-            accent: '#E3B778',     // Golden amber
-            light: '#F1E9D2',      // Pale sand
-            dark: '#2A3C32',       // Deep pine
-            background: '#F8F5EE', // Warm off-white
-        },
-        dark: {
-            primary: '#7BCFA8',    // Soft mint green
-            accent: '#F1CB85',     // Warm gold
-            light: '#3C5243',      // Muted forest gray
-            dark: '#111F17',       // Deep evergreen
-            background: '#1A2420', // Forest night
-        },
-    },
+/**
+ * All tokens one theme can see: the primitives, the shared status colors and
+ * that family's semantic colors for the mode, as "color.primary" etc.
+ */
+export function themeTokens(family: keyof typeof semanticTokenFiles, mode: ThemeMode): TokenMap {
+    const file = semanticTokenFiles[family] as TokenTree
+    return mergeTokens(sharedTokens, flattenTokens(file[mode] as TokenTree))
+}
 
-    // 🏜️ Desert Bloom
-    desertBloom: {
-        label: 'Desert Bloom',
-        light: {
-            primary: '#C27A48',    // Terracotta clay
-            accent: '#D86F52',     // Coral rose
-            light: '#F7E4C3',      // Pale sand
-            dark: '#7B4B27',       // Burnt umber
-            background: '#FCF7F2', // Soft beige
-        },
-        dark: {
-            primary: '#E69B63',    // Warm clay orange
-            accent: '#FF8A65',     // Bright coral
-            light: '#4E3222',      // Dark clay
-            dark: '#1E130C',       // Earth shadow
-            background: '#2C1E15', // Desert dusk
-        },
-    },
+/**
+ * How a theme color is reached, from meaning to raw value:
+ * traceThemeColor('forestDawn', 'light', 'primary') →
+ * color.primary → color.forestDawn.pine.700 (#3B7A57).
+ */
+export function traceThemeColor(family: keyof typeof semanticTokenFiles, mode: ThemeMode, name: string): Token[] {
+    return resolveToken(themeTokens(family, mode), `color.${name}`).chain
+}
 
-    // 🌊 Coastal Mist
-    coastalMist: {
-        label: 'Coastal Mist',
-        light: {
-            primary: '#2E8C8A',    // Sea teal
-            accent: '#FFD68A',     // Sunlight gold
-            light: '#E8F5F3',      // Misty white
-            dark: '#1D4F4C',       // Deep sea
-            background: '#F4F8F7', // Coastal fog
-        },
-        dark: {
-            primary: '#6ED1CE',    // Light teal
-            accent: '#FFE49E',     // Pale sunlight
-            light: '#294C4A',      // Muted teal-gray
-            dark: '#0D2524',       // Abyss teal
-            background: '#132B2A', // Ocean night
-        },
-    },
+const resolveColor = (tokens: TokenMap, name: string) => resolveToken(tokens, `color.${name}`).value as string
 
-    // 🪻 Lavender Fields
-    lavenderFields: {
-        label: 'Lavender Fields',
-        light: {
-            primary: '#8B6BAF',    // Soft lavender
-            accent: '#A2C379',     // Sage green
-            light: '#F4EFF8',      // Pale lilac
-            dark: '#4E3C6C',       // Deep violet
-            background: '#FAF8FB', // Soft white
-        },
-        dark: {
-            primary: '#C8A6E4',    // Bright lavender
-            accent: '#B3D391',     // Soft sage
-            light: '#40304F',      // Dusky violet
-            dark: '#1E1328',       // Deep plum
-            background: '#24162F', // Lavender night
-        },
-    },
+const paletteRoles = ['primary', 'accent', 'light', 'dark', 'background'] as const satisfies (keyof ThemePalette)[]
 
-    // 🌾 Harvest Gold
-    harvestGold: {
-        label: 'Harvest Gold',
-        light: {
-            primary: '#CBA84E',    // Golden wheat
-            accent: '#7A553A',     // Rich cocoa
-            light: '#F5E9C8',      // Soft cream
-            dark: '#4B3824',       // Deep brown
-            background: '#FAF7F1', // Warm parchment
+function resolvePalette(family: keyof typeof semanticTokenFiles, mode: ThemeMode): ThemePalette {
+    const tokens = themeTokens(family, mode)
+    return Object.fromEntries(paletteRoles.map(role => [role, resolveColor(tokens, role)])) as unknown as ThemePalette
+}
+
+/** Status colors, shared by every theme so meaning stays consistent. */
+export const statusColors = {
+    error: resolveColor(sharedTokens, 'error'),
+    info: resolveColor(sharedTokens, 'info'),
+    warning: resolveColor(sharedTokens, 'warning'),
+    success: resolveColor(sharedTokens, 'success'),
+} as const
+
+/** Every theme family with its light and dark palette, resolved from the token files. */
+export const themeFamilies = Object.fromEntries(
+    (Object.keys(semanticTokenFiles) as (keyof typeof semanticTokenFiles)[]).map(family => [
+        family,
+        {
+            label: semanticTokenFiles[family].$extensions['ds.label'],
+            light: resolvePalette(family, 'light'),
+            dark: resolvePalette(family, 'dark'),
         },
-        dark: {
-            primary: '#E3C869',    // Brighter gold
-            accent: '#9C7253',     // Toasted brown
-            light: '#3F2E1D',      // Soft shadow
-            dark: '#18110B',       // Deep cocoa
-            background: '#20170F', // Harvest night
-        },
-    },
-} satisfies Record<string, ThemeFamily>
+    ]),
+) as Record<keyof typeof semanticTokenFiles, ThemeFamily>
 
 export type ThemeFamilyName = keyof typeof themeFamilies

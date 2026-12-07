@@ -1,0 +1,56 @@
+{
+  "$description": "Lavender Fields: which primitives each meaning points to, in light and dark mode.",
+  "$extensions": {
+    "ds.label": "Lavender Fields"
+  },
+  "light": {
+    "color": {
+      "$type": "color",
+      "primary": {
+        "$value": "{color.lavenderFields.lavender.500}",
+        "$description": "Brand color: buttons, links, focus, selection."
+      },
+      "accent": {
+        "$value": "{color.lavenderFields.sage.500}",
+        "$description": "Second brand color for highlights."
+      },
+      "light": {
+        "$value": "{color.lavenderFields.plum.100}",
+        "$description": "Light neutral for tinted panels and chips."
+      },
+      "dark": {
+        "$value": "{color.lavenderFields.plum.700}",
+        "$description": "Dark neutral; also the dark text color on light colors."
+      },
+      "background": {
+        "$value": "{color.lavenderFields.plum.50}",
+        "$description": "Page background."
+      }
+    }
+  },
+  "dark": {
+    "color": {
+      "$type": "color",
+      "primary": {
+        "$value": "{color.lavenderFields.lavender.300}",
+        "$description": "Brand color: buttons, links, focus, selection."
+      },
+      "accent": {
+        "$value": "{color.lavenderFields.sage.400}",
+        "$description": "Second brand color for highlights."
+      },
+      "light": {
+        "$value": "{color.lavenderFields.plum.800}",
+        "$description": "Light neutral for tinted panels and chips."
+      },
+      "dark": {
+        "$value": "{color.lavenderFields.plum.950}",
+        "$description": "Dark neutral; also the dark text color on light colors."
+      },
+      "background": {
+        "$value": "{color.lavenderFields.plum.900}",
+        "$description": "Page background."
+      }
+    }
+  }
+}

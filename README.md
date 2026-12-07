@@ -12,9 +12,10 @@ It's used by two apps:
 
 ## What's in it
 
-- **Theme tokens.** Six theme families (Base, Forest Dawn, Desert Bloom, Coastal Mist,
-  Lavender Fields, Harvest Gold), each with a light and dark palette, in
-  [`theme/tokens.ts`](theme/tokens.ts).
+- **Layered design tokens.** W3C Design Tokens files in [`tokens/`](tokens): primitive color
+  scales, and a semantic layer that says what each color means in each of six theme families
+  (Base, Forest Dawn, Desert Bloom, Coastal Mist, Lavender Fields, Harvest Gold), light and
+  dark. See [Design tokens](#design-tokens).
 - **Generated themes.** `makeTheme()` turns a palette into a full Vuetify theme with tinted
   surfaces, `lighten-1/2` and `darken-1/2` variations of primary and accent, and an `on-*`
   text color for every color that passes WCAG AA (4.5:1). That's 240 text/background pairs,
@@ -102,6 +103,46 @@ components, and turns on the app-wide theme preference.
 
 The returned plugin also has a `vuetify` property with the Vuetify instance, for use outside
 components (for example in tests).
+
+## Design tokens
+
+Tokens are in layers. Each layer only points at the one below it, so a new brand or mode
+changes one layer and nothing above it.
+
+| Layer | Says | Example | Where |
+|---|---|---|---|
+| Primitive | what a color *is* | `color.forestDawn.pine.700` = `#3B7A57` | `tokens/primitives/color.tokens.json` |
+| Semantic | what it *means* in a theme | `color.primary` → `{color.forestDawn.pine.700}` | `tokens/semantic/<family>.tokens.json` (light and dark), `status.tokens.json` |
+| Calculated | rules on the semantic colors | `surface` = background, 60% of the way to white | `surfaceRules`, `variationRules`, `ON_COLOR_RULE` in `theme/makeTheme.ts` |
+
+Component tokens (radius, spacing, type, motion and component defaults) are the next step.
+
+**Files** use the [W3C Design Tokens format](https://www.designtokens.org/): `$value`, `$type`
+(inherited from the group), `$description`, and references written `{path.to.token}`. Tools like
+Style Dictionary and Figma token plugins can read them.
+
+**Color scales** run 50–950. The hand-picked theme colors are kept exactly as "anchors"
+(marked `ds.anchor`) on the step nearest their lightness; the other steps are blended between
+them. `makeScale(anchors)` builds a scale the same way.
+
+**Reading tokens in code:**
+
+```ts
+import { resolveToken, themeTokens, traceThemeColor } from 'vuetify-design-system'
+
+traceThemeColor('forestDawn', 'light', 'primary').map(t => t.path)
+// ['color.primary', 'color.forestDawn.pine.700']  (last one's value: '#3B7A57')
+
+resolveToken(themeTokens('coastalMist', 'dark'), 'color.background').value  // '#132B2A'
+```
+
+`flattenTokens`, `mergeTokens`, `resolveAll` and `referenceOf` are exported for working with
+any `.tokens.json` file.
+
+**Adding a theme family:** add primitive scales for its colors, add
+`tokens/semantic/<name>.tokens.json` with a `light` and a `dark` group pointing at them, and
+register it in `semanticTokenFiles` in `theme/tokens.ts`. Tests check that every semantic color
+is a reference to a primitive and that every theme defines the same colors.
 
 ## Theming
 
@@ -208,7 +249,8 @@ Shows the WCAG contrast rating of a theme color against its text color, like `5.
 components/   Ds* components
 plugins/      createDesignSystem() and the default Vuetify options
 styles/       settings.scss (SASS variables) and fonts.css
-theme/        tokens, makeTheme(), color helpers, theme preference
+theme/        token resolver, makeTheme(), color scales and helpers, theme preference
+tokens/       design tokens (W3C format): primitives/ and semantic/
 tests/        snapshot tests of everything the library outputs
 index.ts      package entry
 ```
@@ -225,6 +267,8 @@ can prove it changes nothing visible:
 - every theme (all families, light and dark, every color and on-color)
 - theme builder output for a set of sample colors
 - the component defaults in `plugins/options.ts`
+- token layering rules: semantic colors only point at primitives, and every theme defines
+  the same colors
 - every Vuetify SASS setting as it resolves with `styles/settings.scss`,
   including derived values like the `rounded` scale
   (`tests/__snapshots__/sass-settings.txt`, one setting per line)

@@ -1,0 +1,56 @@
+{
+  "$description": "Default: which primitives each meaning points to, in light and dark mode.",
+  "$extensions": {
+    "ds.label": "Default"
+  },
+  "light": {
+    "color": {
+      "$type": "color",
+      "primary": {
+        "$value": "{color.base.green.800}",
+        "$description": "Brand color: buttons, links, focus, selection."
+      },
+      "accent": {
+        "$value": "{color.base.terracotta.600}",
+        "$description": "Second brand color for highlights."
+      },
+      "light": {
+        "$value": "{color.base.stone.100}",
+        "$description": "Light neutral for tinted panels and chips."
+      },
+      "dark": {
+        "$value": "{color.base.stone.700}",
+        "$description": "Dark neutral; also the dark text color on light colors."
+      },
+      "background": {
+        "$value": "{color.base.stone.50}",
+        "$description": "Page background."
+      }
+    }
+  },
+  "dark": {
+    "color": {
+      "$type": "color",
+      "primary": {
+        "$value": "{color.base.green.500}",
+        "$description": "Brand color: buttons, links, focus, selection."
+      },
+      "accent": {
+        "$value": "{color.base.terracotta.700}",
+        "$description": "Second brand color for highlights."
+      },
+      "light": {
+        "$value": "{color.base.stone.800}",
+        "$description": "Light neutral for tinted panels and chips."
+      },
+      "dark": {
+        "$value": "{color.base.stone.950}",
+        "$description": "Dark neutral; also the dark text color on light colors."
+      },
+      "background": {
+        "$value": "{color.base.stone.900}",
+        "$description": "Page background."
+      }
+    }
+  }
+}

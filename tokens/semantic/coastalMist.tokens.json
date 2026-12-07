@@ -1,0 +1,56 @@
+{
+  "$description": "Coastal Mist: which primitives each meaning points to, in light and dark mode.",
+  "$extensions": {
+    "ds.label": "Coastal Mist"
+  },
+  "light": {
+    "color": {
+      "$type": "color",
+      "primary": {
+        "$value": "{color.coastalMist.teal.700}",
+        "$description": "Brand color: buttons, links, focus, selection."
+      },
+      "accent": {
+        "$value": "{color.coastalMist.sun.300}",
+        "$description": "Second brand color for highlights."
+      },
+      "light": {
+        "$value": "{color.coastalMist.mist.100}",
+        "$description": "Light neutral for tinted panels and chips."
+      },
+      "dark": {
+        "$value": "{color.coastalMist.mist.800}",
+        "$description": "Dark neutral; also the dark text color on light colors."
+      },
+      "background": {
+        "$value": "{color.coastalMist.mist.50}",
+        "$description": "Page background."
+      }
+    }
+  },
+  "dark": {
+    "color": {
+      "$type": "color",
+      "primary": {
+        "$value": "{color.coastalMist.teal.400}",
+        "$description": "Brand color: buttons, links, focus, selection."
+      },
+      "accent": {
+        "$value": "{color.coastalMist.sun.200}",
+        "$description": "Second brand color for highlights."
+      },
+      "light": {
+        "$value": "{color.coastalMist.mist.700}",
+        "$description": "Light neutral for tinted panels and chips."
+      },
+      "dark": {
+        "$value": "{color.coastalMist.mist.950}",
+        "$description": "Dark neutral; also the dark text color on light colors."
+      },
+      "background": {
+        "$value": "{color.coastalMist.mist.900}",
+        "$description": "Page background."
+      }
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "$description": "Forest Dawn: which primitives each meaning points to, in light and dark mode.",
+  "$extensions": {
+    "ds.label": "Forest Dawn"
+  },
+  "light": {
+    "color": {
+      "$type": "color",
+      "primary": {
+        "$value": "{color.forestDawn.pine.700}",
+        "$description": "Brand color: buttons, links, focus, selection."
+      },
+      "accent": {
+        "$value": "{color.forestDawn.amber.400}",
+        "$description": "Second brand color for highlights."
+      },
+      "light": {
+        "$value": "{color.forestDawn.moss.200}",
+        "$description": "Light neutral for tinted panels and chips."
+      },
+      "dark": {
+        "$value": "{color.forestDawn.moss.800}",
+        "$description": "Dark neutral; also the dark text color on light colors."
+      },
+      "background": {
+        "$value": "{color.forestDawn.moss.50}",
+        "$description": "Page background."
+      }
+    }
+  },
+  "dark": {
+    "color": {
+      "$type": "color",
+      "primary": {
+        "$value": "{color.forestDawn.pine.400}",
+        "$description": "Brand color: buttons, links, focus, selection."
+      },
+      "accent": {
+        "$value": "{color.forestDawn.amber.300}",
+        "$description": "Second brand color for highlights."
+      },
+      "light": {
+        "$value": "{color.forestDawn.moss.700}",
+        "$description": "Light neutral for tinted panels and chips."
+      },
+      "dark": {
+        "$value": "{color.forestDawn.moss.950}",
+        "$description": "Dark neutral; also the dark text color on light colors."
+      },
+      "background": {
+        "$value": "{color.forestDawn.moss.900}",
+        "$description": "Page background."
+      }
+    }
+  }
+}

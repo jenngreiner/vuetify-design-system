@@ -20,41 +20,79 @@ export const MIN_TEXT_CONTRAST = 4.5
 export const DEFAULT_VARIATION_COLORS = ['primary', 'accent']
 
 /**
- * Surface colors tinted to the palette, so cards, menus and fields belong to
- * the theme instead of Vuetify's neutral greys.
- *   surface:         cards, sheets, menus (a step off the background)
- *   surface-light:   filled fields, hover tints
- *   surface-variant: inverted, high-contrast surface (tooltips, snackbars)
+ * A color calculated from other colors in the same theme: `from`, optionally
+ * mixed `amount` (0–1) of the way toward `mixWith`. Names refer to the
+ * theme's own colors, or "white"/"black".
  */
-export function deriveSurfaces(palette: ThemePalette, mode: ThemeMode): Record<string, string> {
-    const { background, primary, dark } = palette
-    return mode === 'light'
-        ? {
-            surface: mix(background, WHITE, 0.6),
-            'surface-light': mix(background, dark, 0.06),
-            'surface-variant': dark,
-        }
-        : {
-            surface: mix(background, WHITE, 0.06),
-            'surface-light': mix(background, WHITE, 0.14),
-            'surface-variant': mix(primary, WHITE, 0.6),
-        }
+export interface ColorRule {
+    from: string
+    mixWith?: string
+    amount?: number
+    /** Plain-language summary, for docs and token tracing. */
+    description: string
 }
 
 /**
- * `<name>-lighten-1/2` and `<name>-darken-1/2` for each named color.
- * Generated here rather than with Vuetify's `variations` option so they get
- * readable on-* colors from deriveOnColors() like every other color.
+ * Surface colors tinted to the palette, so cards, menus and fields belong to
+ * the theme instead of Vuetify's neutral greys.
+ */
+export const surfaceRules: Record<ThemeMode, Record<string, ColorRule>> = {
+    light: {
+        surface: { from: 'background', mixWith: 'white', amount: 0.6, description: 'Cards, sheets and menus: the background, 60% of the way to white.' },
+        'surface-light': { from: 'background', mixWith: 'dark', amount: 0.06, description: 'Filled fields and hover tints: the background, 6% of the way to the dark neutral.' },
+        'surface-variant': { from: 'dark', description: 'Inverted, high-contrast surface (tooltips, snackbars): the dark neutral.' },
+    },
+    dark: {
+        surface: { from: 'background', mixWith: 'white', amount: 0.06, description: 'Cards, sheets and menus: the background, 6% of the way to white.' },
+        'surface-light': { from: 'background', mixWith: 'white', amount: 0.14, description: 'Filled fields and hover tints: the background, 14% of the way to white.' },
+        'surface-variant': { from: 'primary', mixWith: 'white', amount: 0.6, description: 'Inverted, high-contrast surface (tooltips, snackbars): primary, 60% of the way to white.' },
+    },
+}
+
+/** Lighter and darker versions, added as `<name>-<suffix>` for each color in `variations`. */
+export const variationRules: Record<string, Omit<ColorRule, 'from'>> = {
+    'lighten-1': { mixWith: 'white', amount: 0.25, description: '25% of the way to white.' },
+    'lighten-2': { mixWith: 'white', amount: 0.5, description: '50% of the way to white.' },
+    'darken-1': { mixWith: 'black', amount: 0.2, description: '20% of the way to black.' },
+    'darken-2': { mixWith: 'black', amount: 0.4, description: '40% of the way to black.' },
+}
+
+/** How every `on-<name>` text color is chosen (see readableOn()). */
+export const ON_COLOR_RULE =
+    `The theme's dark neutral or white, whichever contrasts more; pure black or white if neither reaches ${MIN_TEXT_CONTRAST}:1.`
+
+/** Calculates a rule's color from the theme's colors. */
+export function applyColorRule(rule: Pick<ColorRule, 'from' | 'mixWith' | 'amount'>, colors: Record<string, string>): string {
+    const pick = (name: string) => (name === 'white' ? WHITE : name === 'black' ? BLACK : colors[name])
+    const from = pick(rule.from)
+    if (!from) throw new Error(`Color rule refers to unknown color ${rule.from}`)
+    if (!rule.mixWith) return from
+    const other = pick(rule.mixWith)
+    if (!other) throw new Error(`Color rule refers to unknown color ${rule.mixWith}`)
+    return mix(from, other, rule.amount ?? 0)
+}
+
+/** The surface colors for a palette, from surfaceRules. */
+export function deriveSurfaces(palette: ThemePalette, mode: ThemeMode): Record<string, string> {
+    const colors = palette as unknown as Record<string, string>
+    return Object.fromEntries(
+        Object.entries(surfaceRules[mode]).map(([name, rule]) => [name, applyColorRule(rule, colors)]),
+    )
+}
+
+/**
+ * `<name>-lighten-1/2` and `<name>-darken-1/2` for each named color, from
+ * variationRules. Generated here rather than with Vuetify's `variations`
+ * option so they get readable on-* colors from deriveOnColors() like every
+ * other color.
  */
 export function deriveVariations(colors: Record<string, string>, names: string[]): Record<string, string> {
     const out: Record<string, string> = {}
     for (const name of names) {
-        const c = colors[name]
-        if (!c) continue
-        out[`${name}-lighten-1`] = mix(c, WHITE, 0.25)
-        out[`${name}-lighten-2`] = mix(c, WHITE, 0.5)
-        out[`${name}-darken-1`] = mix(c, BLACK, 0.2)
-        out[`${name}-darken-2`] = mix(c, BLACK, 0.4)
+        if (!colors[name]) continue
+        for (const [suffix, rule] of Object.entries(variationRules)) {
+            out[`${name}-${suffix}`] = applyColorRule({ ...rule, from: name }, colors)
+        }
     }
     return out
 }

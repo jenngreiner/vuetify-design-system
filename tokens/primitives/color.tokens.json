@@ -1,0 +1,1050 @@
+{
+  "$description": "Raw colors, named by what they are. Hand-picked anchors are marked ds.anchor; the steps between them are blended.",
+  "color": {
+    "$type": "color",
+    "base": {
+      "green": {
+        "50": {
+          "$value": "#F6F9F7"
+        },
+        "100": {
+          "$value": "#EAF0EB"
+        },
+        "200": {
+          "$value": "#D2E0D5"
+        },
+        "300": {
+          "$value": "#B4CBB9"
+        },
+        "400": {
+          "$value": "#96B69D"
+        },
+        "500": {
+          "$value": "#84A98C",
+          "$description": "Default dark primary",
+          "$extensions": {
+            "ds.anchor": true
+          }
+        },
+        "600": {
+          "$value": "#729A62"
+        },
+        "700": {
+          "$value": "#5F8B39"
+        },
+        "800": {
+          "$value": "#4D7C0F",
+          "$description": "Default light primary",
+          "$extensions": {
+            "ds.anchor": true
+          }
+        },
+        "900": {
+          "$value": "#2A4408"
+        },
+        "950": {
+          "$value": "#172404"
+        }
+      },
+      "terracotta": {
+        "50": {
+          "$value": "#FBF6F3"
+        },
+        "100": {
+          "$value": "#F7EAE4"
+        },
+        "200": {
+          "$value": "#EDD2C4"
+        },
+        "300": {
+          "$value": "#E1B49D"
+        },
+        "400": {
+          "$value": "#D59676"
+        },
+        "500": {
+          "$value": "#C9784F"
+        },
+        "600": {
+          "$value": "#C2683B",
+          "$description": "Default light accent",
+          "$extensions": {
+            "ds.anchor": true
+          }
+        },
+        "700": {
+          "$value": "#B3562A",
+          "$description": "Default dark accent",
+          "$extensions": {
+            "ds.anchor": true
+          }
+        },
+        "800": {
+          "$value": "#673218"
+        },
+        "900": {
+          "$value": "#3E1E0F"
+        },
+        "950": {
+          "$value": "#211008"
+        }
+      },
+      "stone": {
+        "50": {
+          "$value": "#FAF8F3",
+          "$description": "Default light background",
+          "$extensions": {
+            "ds.anchor": true
+          }
+        },
+        "100": {
+          "$value": "#F3EDE4",
+          "$description": "Default light light",
+          "$extensions": {
+            "ds.anchor": true
+          }
+        },
+        "200": {
+          "$value": "#D5CDC6"
+        },
+        "300": {
+          "$value": "#B6AEA8"
+        },
+        "400": {
+          "$value": "#988E8A"
+        },
+        "500": {
+          "$value": "#796E6B"
+        },
+        "600": {
+          "$value": "#5B4F4D"
+        },
+        "700": {
+          "$value": "#3C2F2F",
+          "$description": "Default light dark",
+          "$extensions": {
+            "ds.anchor": true
+          }
+        },
+        "800": {
+          "$value": "#2B2B2B",
+          "$description": "Default dark light",
+          "$extensions": {
+            "ds.anchor": true
+          }
+        },
+        "900": {
+          "$value": "#1A1C17",
+          "$description": "Default dark background",
+          "$extensions": {
+            "ds.anchor": true
+          }
+        },
+        "950": {
+          "$value": "#12130F",
+          "$description": "Default dark dark",
+          "$extensions": {
+            "ds.anchor": true
+          }
+        }
+      }
+    },
+    "forestDawn": {
+      "pine": {
+        "50": {
+          "$value": "#F4FBF8"
+        },
+        "100": {
+          "$value": "#E5F5EE"
+        },
+        "200": {
+          "$value": "#C7EBDA"
+        },
+        "300": {
+          "$value": "#A2DDC1"
+        },
+        "400": {
+          "$value": "#7BCFA8",
+          "$description": "Soft mint green: Forest Dawn dark primary",
+          "$extensions": {
+            "ds.anchor": true
+          }
+        },
+        "500": {
+          "$value": "#66B38D"
+        },
+        "600": {
+          "$value": "#509672"
+        },
+        "700": {
+          "$value": "#3B7A57",
+          "$description": "Forest green: Forest Dawn light primary",
+          "$extensions": {
+            "ds.anchor": true
+          }
+        },
+        "800": {
+          "$value": "#2A563D"
+        },
+        "900": {
+          "$value": "#193425"
+        },
+        "950": {
+          "$value": "#0D1C14"
+        }
+      },
+      "amber": {
+        "50": {
+          "$value": "#FDF9F1"
+        },
+        "100": {
+          "$value": "#FBF1DF"
+        },
+        "200": {
+          "$value": "#F7E2BA"
+        },
+        "300": {
+          "$value": "#F1CB85",
+          "$description": "Warm gold: Forest Dawn dark accent",
+          "$extensions": {
+            "ds.anchor": true
+          }
+        },
+        "400": {
+          "$value": "#E3B778",
+          "$description": "Golden amber: Forest Dawn light accent",
+          "$extensions": {
+            "ds.anchor": true
+          }
+        },
+        "500": {
+          "$value": "#D89A41"
+        },
+        "600": {
+          "$value": "#BE8027"
+        },
+        "700": {
+          "$value": "#94641F"
+        },
+        "800": {
+          "$value": "#6A4716"
+        },
+        "900": {
+          "$value": "#3F2B0D"
+        },
+        "950": {
+          "$value": "#221707"
+        }
+      },
+      "moss": {
+        "50": {
+          "$value": "#F8F5EE",
+          "$description": "Warm off-white: Forest Dawn light background",
+          "$extensions": {
+            "ds.anchor": true
+          }
+        },
+        "100": {
+          "$value": "#F5EFE0"
+        },
+        "200": {
+          "$value": "#F1E9D2",
+          "$description": "Pale sand: Forest Dawn light light",
+          "$extensions": {
+            "ds.anchor": true
+          }
+        },
+        "300": {
+          "$value": "#CDCBB5"
+        },
+        "400": {
+          "$value": "#A9AD99"
+        },
+        "500": {
+          "$value": "#848E7C"
+        },
+        "600": {
+          "$value": "#607060"
+        },
+        "700": {
+          "$value": "#3C5243",
+          "$description": "Muted forest gray: Forest Dawn dark light",
+          "$extensions": {
+            "ds.anchor": true
+          }
+        },
+        "800": {
+          "$value": "#2A3C32",
+          "$description": "Deep pine: Forest Dawn light dark",
+          "$extensions": {
+            "ds.anchor": true
+          }
+        },
+        "900": {
+          "$value": "#1A2420",
+          "$description": "Forest night: Forest Dawn dark background",
+          "$extensions": {
+            "ds.anchor": true
+          }
+        },
+        "950": {
+          "$value": "#111F17",
+          "$description": "Deep evergreen: Forest Dawn dark dark",
+          "$extensions": {
+            "ds.anchor": true
+          }
+        }
+      }
+    },
+    "desertBloom": {
+      "clay": {
+        "50": {
+          "$value": "#FDF7F2"
+        },
+        "100": {
+          "$value": "#FAEBE0"
+        },
+        "200": {
+          "$value": "#F4D5BD"
+        },
+        "300": {
+          "$value": "#EDB991"
+        },
+        "400": {
+          "$value": "#E69B63",
+          "$description": "Warm clay orange: Desert Bloom dark primary",
+          "$extensions": {
+            "ds.anchor": true
+          }
+        },
+        "500": {
+          "$value": "#C27A48",
+          "$description": "Terracotta clay: Desert Bloom light primary",
+          "$extensions": {
+            "ds.anchor": true
+          }
+        },
+        "600": {
+          "$value": "#AC6839"
+        },
+        "700": {
+          "$value": "#86512D"
+        },
+        "800": {
+          "$value": "#603A20"
+        },
+        "900": {
+          "$value": "#392313"
+        },
+        "950": {
+          "$value": "#1F130A"
+        }
+      },
+      "coral": {
+        "50": {
+          "$value": "#FFF3F0"
+        },
+        "100": {
+          "$value": "#FFE4DB"
+        },
+        "200": {
+          "$value": "#FFC5B3"
+        },
+        "300": {
+          "$value": "#FF9E80"
+        },
+        "400": {
+          "$value": "#FF8A65",
+          "$description": "Bright coral: Desert Bloom dark accent",
+          "$extensions": {
+            "ds.anchor": true
+          }
+        },
+        "500": {
+          "$value": "#D86F52",
+          "$description": "Coral rose: Desert Bloom light accent",
+          "$extensions": {
+            "ds.anchor": true
+          }
+        },
+        "600": {
+          "$value": "#BB4A2A"
+        },
+        "700": {
+          "$value": "#923921"
+        },
+        "800": {
+          "$value": "#682917"
+        },
+        "900": {
+          "$value": "#3E190E"
+        },
+        "950": {
+          "$value": "#210D08"
+        }
+      },
+      "sand": {
+        "50": {
+          "$value": "#FCF7F2",
+          "$description": "Soft beige: Desert Bloom light background",
+          "$extensions": {
+            "ds.anchor": true
+          }
+        },
+        "100": {
+          "$value": "#FAEEDB"
+        },
+        "200": {
+          "$value": "#F7E4C3",
+          "$description": "Pale sand: Desert Bloom light light",
+          "$extensions": {
+            "ds.anchor": true
+          }
+        },
+        "300": {
+          "$value": "#DEC5A4"
+        },
+        "400": {
+          "$value": "#C5A785"
+        },
+        "500": {
+          "$value": "#AD8865"
+        },
+        "600": {
+          "$value": "#946A46"
+        },
+        "700": {
+          "$value": "#7B4B27",
+          "$description": "Burnt umber: Desert Bloom light dark",
+          "$extensions": {
+            "ds.anchor": true
+          }
+        },
+        "800": {
+          "$value": "#4E3222",
+          "$description": "Dark clay: Desert Bloom dark light",
+          "$extensions": {
+            "ds.anchor": true
+          }
+        },
+        "900": {
+          "$value": "#2C1E15",
+          "$description": "Desert dusk: Desert Bloom dark background",
+          "$extensions": {
+            "ds.anchor": true
+          }
+        },
+        "950": {
+          "$value": "#1E130C",
+          "$description": "Earth shadow: Desert Bloom dark dark",
+          "$extensions": {
+            "ds.anchor": true
+          }
+        }
+      }
+    },
+    "coastalMist": {
+      "teal": {
+        "50": {
+          "$value": "#F3FBFB"
+        },
+        "100": {
+          "$value": "#E4F6F6"
+        },
+        "200": {
+          "$value": "#C5EDEB"
+        },
+        "300": {
+          "$value": "#9EE0DE"
+        },
+        "400": {
+          "$value": "#6ED1CE",
+          "$description": "Light teal: Coastal Mist dark primary",
+          "$extensions": {
+            "ds.anchor": true
+          }
+        },
+        "500": {
+          "$value": "#59BAB7"
+        },
+        "600": {
+          "$value": "#43A3A1"
+        },
+        "700": {
+          "$value": "#2E8C8A",
+          "$description": "Sea teal: Coastal Mist light primary",
+          "$extensions": {
+            "ds.anchor": true
+          }
+        },
+        "800": {
+          "$value": "#20605F"
+        },
+        "900": {
+          "$value": "#133A39"
+        },
+        "950": {
+          "$value": "#0A1F1E"
+        }
+      },
+      "sun": {
+        "50": {
+          "$value": "#FFFBF0"
+        },
+        "100": {
+          "$value": "#FFF5DB"
+        },
+        "200": {
+          "$value": "#FFE49E",
+          "$description": "Pale sunlight: Coastal Mist dark accent",
+          "$extensions": {
+            "ds.anchor": true
+          }
+        },
+        "300": {
+          "$value": "#FFD68A",
+          "$description": "Sunlight gold: Coastal Mist light accent",
+          "$extensions": {
+            "ds.anchor": true
+          }
+        },
+        "400": {
+          "$value": "#FFC04D"
+        },
+        "500": {
+          "$value": "#FFAF1A"
+        },
+        "600": {
+          "$value": "#E69500"
+        },
+        "700": {
+          "$value": "#B37400"
+        },
+        "800": {
+          "$value": "#805300"
+        },
+        "900": {
+          "$value": "#4D3200"
+        },
+        "950": {
+          "$value": "#291B00"
+        }
+      },
+      "mist": {
+        "50": {
+          "$value": "#F4F8F7",
+          "$description": "Coastal fog: Coastal Mist light background",
+          "$extensions": {
+            "ds.anchor": true
+          }
+        },
+        "100": {
+          "$value": "#E8F5F3",
+          "$description": "Misty white: Coastal Mist light light",
+          "$extensions": {
+            "ds.anchor": true
+          }
+        },
+        "200": {
+          "$value": "#C8D9D7"
+        },
+        "300": {
+          "$value": "#A8BDBB"
+        },
+        "400": {
+          "$value": "#89A19F"
+        },
+        "500": {
+          "$value": "#698482"
+        },
+        "600": {
+          "$value": "#496866"
+        },
+        "700": {
+          "$value": "#294C4A",
+          "$description": "Muted teal-gray: Coastal Mist dark light",
+          "$extensions": {
+            "ds.anchor": true
+          }
+        },
+        "800": {
+          "$value": "#1D4F4C",
+          "$description": "Deep sea: Coastal Mist light dark",
+          "$extensions": {
+            "ds.anchor": true
+          }
+        },
+        "900": {
+          "$value": "#132B2A",
+          "$description": "Ocean night: Coastal Mist dark background",
+          "$extensions": {
+            "ds.anchor": true
+          }
+        },
+        "950": {
+          "$value": "#0D2524",
+          "$description": "Abyss teal: Coastal Mist dark dark",
+          "$extensions": {
+            "ds.anchor": true
+          }
+        }
+      }
+    },
+    "lavenderFields": {
+      "lavender": {
+        "50": {
+          "$value": "#F8F3FB"
+        },
+        "100": {
+          "$value": "#EEE4F7"
+        },
+        "200": {
+          "$value": "#DBC4ED"
+        },
+        "300": {
+          "$value": "#C8A6E4",
+          "$description": "Bright lavender: Lavender Fields dark primary",
+          "$extensions": {
+            "ds.anchor": true
+          }
+        },
+        "400": {
+          "$value": "#AA89CA"
+        },
+        "500": {
+          "$value": "#8B6BAF",
+          "$description": "Soft lavender: Lavender Fields light primary",
+          "$extensions": {
+            "ds.anchor": true
+          }
+        },
+        "600": {
+          "$value": "#715195"
+        },
+        "700": {
+          "$value": "#583F74"
+        },
+        "800": {
+          "$value": "#3F2D53"
+        },
+        "900": {
+          "$value": "#261B32"
+        },
+        "950": {
+          "$value": "#140E1A"
+        }
+      },
+      "sage": {
+        "50": {
+          "$value": "#F7FBF4"
+        },
+        "100": {
+          "$value": "#EDF5E6"
+        },
+        "200": {
+          "$value": "#D9E9C8"
+        },
+        "300": {
+          "$value": "#C0DBA4"
+        },
+        "400": {
+          "$value": "#B3D391",
+          "$description": "Soft sage: Lavender Fields dark accent",
+          "$extensions": {
+            "ds.anchor": true
+          }
+        },
+        "500": {
+          "$value": "#A2C379",
+          "$description": "Sage green: Lavender Fields light accent",
+          "$extensions": {
+            "ds.anchor": true
+          }
+        },
+        "600": {
+          "$value": "#779F47"
+        },
+        "700": {
+          "$value": "#5D7B37"
+        },
+        "800": {
+          "$value": "#425827"
+        },
+        "900": {
+          "$value": "#283518"
+        },
+        "950": {
+          "$value": "#151C0D"
+        }
+      },
+      "plum": {
+        "50": {
+          "$value": "#FAF8FB",
+          "$description": "Soft white: Lavender Fields light background",
+          "$extensions": {
+            "ds.anchor": true
+          }
+        },
+        "100": {
+          "$value": "#F4EFF8",
+          "$description": "Pale lilac: Lavender Fields light light",
+          "$extensions": {
+            "ds.anchor": true
+          }
+        },
+        "200": {
+          "$value": "#D8D1E1"
+        },
+        "300": {
+          "$value": "#BDB3C9"
+        },
+        "400": {
+          "$value": "#A196B2"
+        },
+        "500": {
+          "$value": "#85789B"
+        },
+        "600": {
+          "$value": "#6A5A83"
+        },
+        "700": {
+          "$value": "#4E3C6C",
+          "$description": "Deep violet: Lavender Fields light dark",
+          "$extensions": {
+            "ds.anchor": true
+          }
+        },
+        "800": {
+          "$value": "#40304F",
+          "$description": "Dusky violet: Lavender Fields dark light",
+          "$extensions": {
+            "ds.anchor": true
+          }
+        },
+        "900": {
+          "$value": "#24162F",
+          "$description": "Lavender night: Lavender Fields dark background",
+          "$extensions": {
+            "ds.anchor": true
+          }
+        },
+        "950": {
+          "$value": "#1E1328",
+          "$description": "Deep plum: Lavender Fields dark dark",
+          "$extensions": {
+            "ds.anchor": true
+          }
+        }
+      }
+    },
+    "harvestGold": {
+      "wheat": {
+        "50": {
+          "$value": "#FDFAF2"
+        },
+        "100": {
+          "$value": "#F9F4E1"
+        },
+        "200": {
+          "$value": "#F3E7BF"
+        },
+        "300": {
+          "$value": "#EBD894"
+        },
+        "400": {
+          "$value": "#E3C869",
+          "$description": "Brighter gold: Harvest Gold dark primary",
+          "$extensions": {
+            "ds.anchor": true
+          }
+        },
+        "500": {
+          "$value": "#CBA84E",
+          "$description": "Golden wheat: Harvest Gold light primary",
+          "$extensions": {
+            "ds.anchor": true
+          }
+        },
+        "600": {
+          "$value": "#B18E34"
+        },
+        "700": {
+          "$value": "#8A6F29"
+        },
+        "800": {
+          "$value": "#634F1D"
+        },
+        "900": {
+          "$value": "#3B2F11"
+        },
+        "950": {
+          "$value": "#201909"
+        }
+      },
+      "cocoa": {
+        "50": {
+          "$value": "#FAF7F5"
+        },
+        "100": {
+          "$value": "#F3ECE8"
+        },
+        "200": {
+          "$value": "#E4D7CD"
+        },
+        "300": {
+          "$value": "#D3BCAC"
+        },
+        "400": {
+          "$value": "#C1A28A"
+        },
+        "500": {
+          "$value": "#AF8769"
+        },
+        "600": {
+          "$value": "#9C7253",
+          "$description": "Toasted brown: Harvest Gold dark accent",
+          "$extensions": {
+            "ds.anchor": true
+          }
+        },
+        "700": {
+          "$value": "#7A553A",
+          "$description": "Rich cocoa: Harvest Gold light accent",
+          "$extensions": {
+            "ds.anchor": true
+          }
+        },
+        "800": {
+          "$value": "#563C29"
+        },
+        "900": {
+          "$value": "#342419"
+        },
+        "950": {
+          "$value": "#1C130D"
+        }
+      },
+      "earth": {
+        "50": {
+          "$value": "#FAF7F1",
+          "$description": "Warm parchment: Harvest Gold light background",
+          "$extensions": {
+            "ds.anchor": true
+          }
+        },
+        "100": {
+          "$value": "#F8F0DD"
+        },
+        "200": {
+          "$value": "#F5E9C8",
+          "$description": "Soft cream: Harvest Gold light light",
+          "$extensions": {
+            "ds.anchor": true
+          }
+        },
+        "300": {
+          "$value": "#D3C6A7"
+        },
+        "400": {
+          "$value": "#B1A286"
+        },
+        "500": {
+          "$value": "#8F7F66"
+        },
+        "600": {
+          "$value": "#6D5B45"
+        },
+        "700": {
+          "$value": "#4B3824",
+          "$description": "Deep brown: Harvest Gold light dark",
+          "$extensions": {
+            "ds.anchor": true
+          }
+        },
+        "800": {
+          "$value": "#3F2E1D",
+          "$description": "Soft shadow: Harvest Gold dark light",
+          "$extensions": {
+            "ds.anchor": true
+          }
+        },
+        "900": {
+          "$value": "#20170F",
+          "$description": "Harvest night: Harvest Gold dark background",
+          "$extensions": {
+            "ds.anchor": true
+          }
+        },
+        "950": {
+          "$value": "#18110B",
+          "$description": "Deep cocoa: Harvest Gold dark dark",
+          "$extensions": {
+            "ds.anchor": true
+          }
+        }
+      }
+    },
+    "red": {
+      "50": {
+        "$value": "#FBF4F4"
+      },
+      "100": {
+        "$value": "#F6E4E4"
+      },
+      "200": {
+        "$value": "#EBC6C6"
+      },
+      "300": {
+        "$value": "#DEA0A0"
+      },
+      "400": {
+        "$value": "#D17A7A"
+      },
+      "500": {
+        "$value": "#C75C5C",
+        "$description": "Shared error color",
+        "$extensions": {
+          "ds.anchor": true
+        }
+      },
+      "600": {
+        "$value": "#AB3B3B"
+      },
+      "700": {
+        "$value": "#852E2E"
+      },
+      "800": {
+        "$value": "#5F2121"
+      },
+      "900": {
+        "$value": "#391414"
+      },
+      "950": {
+        "$value": "#1E0A0A"
+      }
+    },
+    "blue": {
+      "50": {
+        "$value": "#F4F8FA"
+      },
+      "100": {
+        "$value": "#E6EEF4"
+      },
+      "200": {
+        "$value": "#CADAE7"
+      },
+      "300": {
+        "$value": "#A7C1D8"
+      },
+      "400": {
+        "$value": "#84A9C8"
+      },
+      "500": {
+        "$value": "#709BBF",
+        "$description": "Shared info color",
+        "$extensions": {
+          "ds.anchor": true
+        }
+      },
+      "600": {
+        "$value": "#47779F"
+      },
+      "700": {
+        "$value": "#375C7B"
+      },
+      "800": {
+        "$value": "#274258"
+      },
+      "900": {
+        "$value": "#182835"
+      },
+      "950": {
+        "$value": "#0D151C"
+      }
+    },
+    "orange": {
+      "50": {
+        "$value": "#FCF8F2"
+      },
+      "100": {
+        "$value": "#F9F0E1"
+      },
+      "200": {
+        "$value": "#F2DEC0"
+      },
+      "300": {
+        "$value": "#E9C995"
+      },
+      "400": {
+        "$value": "#E0B36B"
+      },
+      "500": {
+        "$value": "#D79B3D",
+        "$description": "Shared warning color",
+        "$extensions": {
+          "ds.anchor": true
+        }
+      },
+      "600": {
+        "$value": "#BE8327"
+      },
+      "700": {
+        "$value": "#94661F"
+      },
+      "800": {
+        "$value": "#6A4916"
+      },
+      "900": {
+        "$value": "#3F2C0D"
+      },
+      "950": {
+        "$value": "#221707"
+      }
+    },
+    "green": {
+      "50": {
+        "$value": "#F8FAF4"
+      },
+      "100": {
+        "$value": "#EFF4E6"
+      },
+      "200": {
+        "$value": "#DCE8C9"
+      },
+      "300": {
+        "$value": "#C5D9A6"
+      },
+      "400": {
+        "$value": "#ADCA82"
+      },
+      "500": {
+        "$value": "#96BA5E"
+      },
+      "600": {
+        "$value": "#88B04B",
+        "$description": "Shared success color",
+        "$extensions": {
+          "ds.anchor": true
+        }
+      },
+      "700": {
+        "$value": "#617D35"
+      },
+      "800": {
+        "$value": "#455926"
+      },
+      "900": {
+        "$value": "#293617"
+      },
+      "950": {
+        "$value": "#161D0C"
+      }
+    },
+    "white": {
+      "$value": "#FFFFFF"
+    },
+    "black": {
+      "$value": "#000000"
+    }
+  }
+}
