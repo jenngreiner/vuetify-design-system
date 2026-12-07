@@ -138,7 +138,30 @@ const ocean = makeTheme(
 ```
 
 Color helpers are exported too: `contrastRatio`, `contrastLevel`, `mix`, `luminance`,
-`bestContrast`, `hexToRgb`, `rgbToHex`.
+`bestContrast`, `hexToRgb`, `rgbToHex`, `hexToHsl`, `hslToHex`.
+
+### Build a theme from one color
+
+`deriveThemeFamily()` makes a whole family, light and dark, from a primary color. It uses the
+primary as-is in light mode and a lighter version in dark mode. It tints the neutrals
+(`light`, `dark`, `background`) toward the primary's hue and picks an accent from the color
+wheel unless you pass one.
+
+```ts
+import { deriveThemeFamily, makeTheme, themeFamilyCode } from 'vuetify-design-system'
+
+const ocean = deriveThemeFamily('Ocean', { primary: '#1F6F8B', accentStrategy: 'triadic' })
+makeTheme(ocean.light, 'light')   // a Vuetify theme, AA text colors included
+themeFamilyCode(ocean)            // source to paste into themeFamilies in tokens.ts
+```
+
+- `accentStrategy`: `'complementary'` (default), `'split'`, `'triadic'` or `'analogous'`.
+  Pass `accent` instead to choose it yourself.
+- Primary is also used for outlined buttons, links and focus rings, which need 3:1 against the
+  background (`MIN_UI_CONTRAST`). `fitPrimaryContrast(color)` returns the nearest darker shade
+  that reaches it.
+
+The portfolio's Playground has an interactive theme builder built on these.
 
 ## Components
 

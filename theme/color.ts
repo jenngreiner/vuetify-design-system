@@ -66,3 +66,33 @@ export function contrastLevel(ratio: number): ContrastLevel {
     if (ratio >= 3) return 'AA Large'
     return 'Fail'
 }
+
+/** Hue 0–360, saturation and lightness 0–100. */
+export type HSL = [number, number, number]
+
+export function hexToHsl(hex: string): HSL {
+    const [r, g, b] = hexToRgb(hex).map(v => v / 255) as RGB
+    const max = Math.max(r, g, b)
+    const min = Math.min(r, g, b)
+    const l = (max + min) / 2
+    if (max === min) return [0, 0, l * 100]
+    const d = max - min
+    const s = l > 0.5 ? d / (2 - max - min) : d / (max + min)
+    let h: number
+    if (max === r) h = (g - b) / d + (g < b ? 6 : 0)
+    else if (max === g) h = (b - r) / d + 2
+    else h = (r - g) / d + 4
+    return [h * 60, s * 100, l * 100]
+}
+
+export function hslToHex([h, s, l]: HSL): string {
+    const hue = ((h % 360) + 360) % 360
+    const sat = Math.min(100, Math.max(0, s)) / 100
+    const lig = Math.min(100, Math.max(0, l)) / 100
+    const a = sat * Math.min(lig, 1 - lig)
+    const f = (n: number) => {
+        const k = (n + hue / 30) % 12
+        return 255 * (lig - a * Math.max(-1, Math.min(k - 3, 9 - k, 1)))
+    }
+    return rgbToHex([f(0), f(8), f(4)])
+}
