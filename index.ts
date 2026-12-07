@@ -1,4 +1,4 @@
-import type { DsProjectCard, DsThemeSwitcher } from './components'
+import type { DsContrastBadge, DsProjectCard, DsThemeSwitcher } from './components'
 
 export { createDesignSystem } from './plugins/createDesignSystem'
 export type { DesignSystemOptions, DesignSystemPlugin, ThemePreferenceOptions } from './plugins/createDesignSystem'
@@ -10,6 +10,7 @@ export * from './theme'
 // type-checked in templates even without an import.
 declare module 'vue' {
     export interface GlobalComponents {
+        DsContrastBadge: typeof DsContrastBadge
         DsProjectCard: typeof DsProjectCard
         DsThemeSwitcher: typeof DsThemeSwitcher
     }

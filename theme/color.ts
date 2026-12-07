@@ -50,3 +50,19 @@ export function bestContrast(background: string, candidates: string[]): string {
     return candidates.reduce((best, c) =>
         contrastRatio(background, c) > contrastRatio(background, best) ? c : best)
 }
+
+/**
+ * WCAG 2 rating of a contrast ratio for text:
+ *   AAA      >= 7    normal text, enhanced
+ *   AA       >= 4.5  normal text
+ *   AA Large >= 3    large text only (18pt+, or 14pt+ bold)
+ *   Fail     below 3
+ */
+export type ContrastLevel = 'AAA' | 'AA' | 'AA Large' | 'Fail'
+
+export function contrastLevel(ratio: number): ContrastLevel {
+    if (ratio >= 7) return 'AAA'
+    if (ratio >= 4.5) return 'AA'
+    if (ratio >= 3) return 'AA Large'
+    return 'Fail'
+}
