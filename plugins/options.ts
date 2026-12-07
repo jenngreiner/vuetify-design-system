@@ -10,6 +10,9 @@ import { makeThemes } from '../theme'
 export const designSystemOptions: VuetifyOptions = {
     theme: {
         defaultTheme: 'dark',
+        // Each theme includes tinted surfaces, primary/accent lighten-1/2 and
+        // darken-1/2 variations (color="primary-lighten-1", bg-accent-darken-2),
+        // and WCAG AA text colors for all of them. See theme/makeTheme.ts.
         themes: makeThemes(),
     },
     defaults: {
