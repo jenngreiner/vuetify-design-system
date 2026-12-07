@@ -9,13 +9,13 @@
     ".": "./index.ts",
     "./components/*": "./components/*",
     "./plugins/*": "./plugins/*",
-    "./styles/*": "./styles/*"
+    "./theme/*": "./theme/*"
   },
   "files": [
     "index.ts",
     "components",
     "plugins",
-    "styles"
+    "theme"
   ],
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
@@ -28,7 +28,6 @@
   "author": "Jenn Greiner",
   "license": "MIT",
   "peerDependencies": {
-    "sass": "^1.80.0",
     "vue": "^3.5.0",
     "vuetify": "^3.10.0"
   },
