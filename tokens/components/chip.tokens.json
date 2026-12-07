@@ -1,0 +1,13 @@
+{
+  "chip": {
+    "radius": {
+      "$type": "dimension",
+      "$value": "{radius.interactive}",
+      "$extensions": {
+        "ds.vuetify": {
+          "sass": "chip-border-radius"
+        }
+      }
+    }
+  }
+}

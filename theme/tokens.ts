@@ -7,6 +7,13 @@
  *                                          (light.color.primary → {color.forestDawn.pine.700})
  *   tokens/semantic/status.tokens.json     error/info/warning/success, shared
  *
+ * Shape, space, type, elevation and motion follow the same layers:
+ * primitives (radius.lg), semantic tokens in tokens/semantic/foundation
+ * (radius.container → {radius.lg}), and component tokens in
+ * tokens/components (card.radius → {radius.container}). `npm run tokens`
+ * turns them into styles/settings.scss, plugins/defaults.ts and
+ * styles/tokens.css.
+ *
  * A theme only changes the semantic layer. Themes are built from the resolved
  * semantic colors by makeTheme(); nothing else in the library should contain
  * a hex value.
@@ -19,6 +26,18 @@ import forestDawn from '../tokens/semantic/forestDawn.tokens.json'
 import harvestGold from '../tokens/semantic/harvestGold.tokens.json'
 import lavenderFields from '../tokens/semantic/lavenderFields.tokens.json'
 import statusFile from '../tokens/semantic/status.tokens.json'
+import elevationFile from '../tokens/primitives/elevation.tokens.json'
+import fontFile from '../tokens/primitives/font.tokens.json'
+import motionFile from '../tokens/primitives/motion.tokens.json'
+import radiusFile from '../tokens/primitives/radius.tokens.json'
+import spaceFile from '../tokens/primitives/space.tokens.json'
+import foundationFile from '../tokens/semantic/foundation.tokens.json'
+import alertFile from '../tokens/components/alert.tokens.json'
+import appBarFile from '../tokens/components/app-bar.tokens.json'
+import buttonFile from '../tokens/components/button.tokens.json'
+import cardFile from '../tokens/components/card.tokens.json'
+import chipFile from '../tokens/components/chip.tokens.json'
+import fieldFile from '../tokens/components/field.tokens.json'
 import { flattenTokens, mergeTokens, resolveToken, type Token, type TokenMap, type TokenTree } from './resolve'
 
 export type ThemeMode = 'light' | 'dark'
@@ -47,6 +66,19 @@ export const primitiveTokens: TokenMap = flattenTokens(primitiveFile as TokenTre
 /** The shared status tokens (color.error, color.info, …). */
 export const statusTokens: TokenMap = flattenTokens(statusFile as TokenTree)
 
+/** Primitive shape, space, type, elevation and motion tokens (radius.lg, space.4, …). */
+export const foundationPrimitiveTokens: TokenMap = mergeTokens(
+    ...[radiusFile, spaceFile, fontFile, elevationFile, motionFile].map(f => flattenTokens(f as TokenTree)),
+)
+
+/** Semantic shape, space, type, elevation and motion tokens (radius.container, …). Shared by every theme. */
+export const foundationTokens: TokenMap = flattenTokens(foundationFile as TokenTree)
+
+/** Component tokens (card.radius, button.shape, appBar.background, …). */
+export const componentTokens: TokenMap = mergeTokens(
+    ...[alertFile, appBarFile, buttonFile, cardFile, chipFile, fieldFile].map(f => flattenTokens(f as TokenTree)),
+)
+
 const sharedTokens = mergeTokens(primitiveTokens, statusTokens)
 
 /** Each theme family's semantic token file, by family name. */
@@ -68,6 +100,32 @@ export const semanticTokenFiles = {
 export function themeTokens(family: keyof typeof semanticTokenFiles, mode: ThemeMode): TokenMap {
     const file = semanticTokenFiles[family] as TokenTree
     return mergeTokens(sharedTokens, flattenTokens(file[mode] as TokenTree))
+}
+
+export type TokenLayer = 'primitive' | 'semantic' | 'component'
+
+/** Every token in one theme, all three layers. */
+export function designTokens(family: keyof typeof semanticTokenFiles, mode: ThemeMode): TokenMap {
+    return mergeTokens(themeTokens(family, mode), foundationPrimitiveTokens, foundationTokens, componentTokens)
+}
+
+/** Which layer a token path belongs to. */
+export function tokenLayer(path: string): TokenLayer {
+    if (componentTokens.has(path)) return 'component'
+    if (primitiveTokens.has(path) || foundationPrimitiveTokens.has(path)) return 'primitive'
+    return 'semantic'
+}
+
+/**
+ * The chain from any token down to its raw value, in one theme:
+ * traceToken('card.radius') → card.radius → radius.container → radius.lg (16px).
+ */
+export function traceToken(
+    path: string,
+    family: keyof typeof semanticTokenFiles = 'base',
+    mode: ThemeMode = 'light',
+): (Token & { layer: TokenLayer })[] {
+    return resolveToken(designTokens(family, mode), path).chain.map(t => ({ ...t, layer: tokenLayer(t.path) }))
 }
 
 /**

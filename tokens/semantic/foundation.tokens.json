@@ -1,0 +1,136 @@
+{
+  "$description": "What shape, space, type, elevation and motion values mean. Shared by every theme.",
+  "radius": {
+    "$type": "dimension",
+    "control": {
+      "$value": "{radius.md}",
+      "$description": "Things you type into or read in: fields, alerts, menus."
+    },
+    "container": {
+      "$value": "{radius.lg}",
+      "$description": "Things that hold content: cards and sheets. One step softer than controls."
+    },
+    "interactive": {
+      "$value": "{radius.pill}",
+      "$description": "Things you press: buttons and chips."
+    }
+  },
+  "space": {
+    "$type": "dimension",
+    "inset": {
+      "sm": {
+        "$value": "{space.2}",
+        "$description": "Padding inside small things (chips, dense rows)."
+      },
+      "md": {
+        "$value": "{space.4}",
+        "$description": "Padding inside cards and sections."
+      },
+      "lg": {
+        "$value": "{space.6}",
+        "$description": "Padding inside large panels."
+      }
+    },
+    "stack": {
+      "sm": {
+        "$value": "{space.2}",
+        "$description": "Gap between closely related items."
+      },
+      "md": {
+        "$value": "{space.4}",
+        "$description": "Gap between items in a group."
+      },
+      "lg": {
+        "$value": "{space.8}",
+        "$description": "Gap between sections."
+      }
+    }
+  },
+  "font": {
+    "family": {
+      "$type": "fontFamily",
+      "body": {
+        "$value": "{font.family.figtree}",
+        "$description": "All text, headings included (they default to the body font).",
+        "$extensions": {
+          "ds.vuetify": {
+            "sass": "body-font-family"
+          }
+        }
+      }
+    },
+    "label": {
+      "case": {
+        "$type": "string",
+        "$value": "{font.textCase.none}",
+        "$description": "Labels on buttons and tabs are sentence case, not Vuetify's UPPERCASE."
+      },
+      "letterSpacing": {
+        "$type": "dimension",
+        "$value": "{font.letterSpacing.none}",
+        "$description": "Labels use normal tracking."
+      }
+    }
+  },
+  "elevation": {
+    "$type": "number",
+    "flat": {
+      "$value": "{elevation.0}",
+      "$description": "Most surfaces: separated by tint and borders, not shadow."
+    },
+    "raised": {
+      "$value": "{elevation.2}",
+      "$description": "Things that lift slightly on the page."
+    },
+    "overlay": {
+      "$value": "{elevation.8}",
+      "$description": "Menus and popovers."
+    },
+    "modal": {
+      "$value": "{elevation.24}",
+      "$description": "Dialogs."
+    }
+  },
+  "motion": {
+    "duration": {
+      "$type": "duration",
+      "default": {
+        "$value": "{duration.300}",
+        "$description": "Most transitions.",
+        "$extensions": {
+          "ds.vuetify": {
+            "sass": "transition-duration-root"
+          }
+        }
+      },
+      "move": {
+        "$value": "{duration.500}",
+        "$description": "Things moving across the screen.",
+        "$extensions": {
+          "ds.vuetify": {
+            "sass": "transition-move-duration-root"
+          }
+        }
+      },
+      "quick": {
+        "$value": "{duration.200}",
+        "$description": "Hover and focus feedback."
+      }
+    },
+    "easing": {
+      "$type": "cubicBezier",
+      "move": {
+        "$value": "{easing.standard}",
+        "$description": "Things moving on screen."
+      },
+      "enter": {
+        "$value": "{easing.decelerated}",
+        "$description": "Things arriving."
+      },
+      "exit": {
+        "$value": "{easing.accelerated}",
+        "$description": "Things leaving."
+      }
+    }
+  }
+}

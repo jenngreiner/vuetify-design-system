@@ -1,0 +1,36 @@
+{
+  "button": {
+    "shape": {
+      "$type": "dimension",
+      "$value": "{radius.interactive}",
+      "$description": "Pill-shaped buttons everywhere.",
+      "$extensions": {
+        "ds.vuetify": {
+          "default": {
+            "component": "VBtn",
+            "prop": "rounded",
+            "as": "rounded"
+          }
+        }
+      }
+    },
+    "textCase": {
+      "$type": "string",
+      "$value": "{font.label.case}",
+      "$extensions": {
+        "ds.vuetify": {
+          "sass": "button-text-transform"
+        }
+      }
+    },
+    "letterSpacing": {
+      "$type": "dimension",
+      "$value": "{font.label.letterSpacing}",
+      "$extensions": {
+        "ds.vuetify": {
+          "sass": "button-text-letter-spacing"
+        }
+      }
+    }
+  }
+}

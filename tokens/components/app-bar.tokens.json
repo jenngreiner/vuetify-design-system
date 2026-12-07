@@ -1,0 +1,32 @@
+{
+  "appBar": {
+    "background": {
+      "$type": "color",
+      "$value": "{color.background}",
+      "$description": "Same as the page, and opaque so content doesn't show through it when scrolling.",
+      "$extensions": {
+        "ds.vuetify": {
+          "default": {
+            "component": "VAppBar",
+            "prop": "color",
+            "as": "color"
+          }
+        }
+      }
+    },
+    "elevation": {
+      "$type": "number",
+      "$value": "{elevation.flat}",
+      "$description": "Flat: no shadow under the app bar.",
+      "$extensions": {
+        "ds.vuetify": {
+          "default": {
+            "component": "VAppBar",
+            "prop": "elevation",
+            "as": "value"
+          }
+        }
+      }
+    }
+  }
+}

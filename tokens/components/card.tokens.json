@@ -1,0 +1,13 @@
+{
+  "card": {
+    "radius": {
+      "$type": "dimension",
+      "$value": "{radius.container}",
+      "$extensions": {
+        "ds.vuetify": {
+          "sass": "card-border-radius"
+        }
+      }
+    }
+  }
+}

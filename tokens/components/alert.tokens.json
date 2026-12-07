@@ -1,0 +1,13 @@
+{
+  "alert": {
+    "radius": {
+      "$type": "dimension",
+      "$value": "{radius.control}",
+      "$extensions": {
+        "ds.vuetify": {
+          "sass": "alert-border-radius"
+        }
+      }
+    }
+  }
+}

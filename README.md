@@ -23,8 +23,8 @@ It's used by two apps:
 - **App-wide theme preference.** `useThemePreference()` and `<DsThemeSwitcher>` change the
   theme family and light/dark mode for the whole app. The choice is saved to localStorage, and
   the mode follows the OS setting until the user picks one.
-- **SASS settings.** [`styles/settings.scss`](styles/settings.scss) sets the Figtree font, an
-  8px base corner radius (16px for cards) and sentence-case buttons.
+- **SASS settings and component defaults**, generated from the tokens: the Figtree font, an
+  8px base corner radius (16px for cards), sentence-case pill buttons and a flat app bar.
 - **Components:** `DsProjectCard`, `DsThemeSwitcher` and `DsContrastBadge`.
 
 ## Install
@@ -106,16 +106,36 @@ components (for example in tests).
 
 ## Design tokens
 
-Tokens are in layers. Each layer only points at the one below it, so a new brand or mode
-changes one layer and nothing above it.
+Tokens are in three layers. Each layer only points at the one below it, so a new brand or mode
+changes the semantic layer and nothing above it.
 
-| Layer | Says | Example | Where |
+| Layer | Says | Examples | Where |
 |---|---|---|---|
-| Primitive | what a color *is* | `color.forestDawn.pine.700` = `#3B7A57` | `tokens/primitives/color.tokens.json` |
-| Semantic | what it *means* in a theme | `color.primary` → `{color.forestDawn.pine.700}` | `tokens/semantic/<family>.tokens.json` (light and dark), `status.tokens.json` |
-| Calculated | rules on the semantic colors | `surface` = background, 60% of the way to white | `surfaceRules`, `variationRules`, `ON_COLOR_RULE` in `theme/makeTheme.ts` |
+| Primitive | what a value *is* | `color.forestDawn.pine.700` = `#3B7A57`, `radius.lg` = `16px`, `space.4` = `16px` | `tokens/primitives/` |
+| Semantic | what it *means* | `color.primary` → `{color.forestDawn.pine.700}`, `radius.container` → `{radius.lg}` | `tokens/semantic/<family>.tokens.json` (light and dark), `status.tokens.json`, `foundation.tokens.json` |
+| Component | where it's *used* | `card.radius` → `{radius.container}`, `appBar.background` → `{color.background}` | `tokens/components/` |
 
-Component tokens (radius, spacing, type, motion and component defaults) are the next step.
+Some theme colors are calculated by rules instead of picked: `surface` is the background, 60%
+of the way to white. See `surfaceRules`, `variationRules` and `ON_COLOR_RULE` in
+`theme/makeTheme.ts`.
+
+**Generated files.** `npm run tokens` writes these from the token files; don't edit them by hand:
+
+- `styles/settings.scss`: Vuetify SASS settings, each commented with the token chain it comes
+  from (`card.radius → radius.container → radius.lg`)
+- `plugins/defaults.ts`: Vuetify component defaults (pill buttons, flat app bar)
+- `styles/tokens.css`: every token as a `--ds-*` CSS variable, with the layers kept as
+  `var()` references (`--ds-card-radius: var(--ds-radius-container)`); theme colors use
+  Vuetify's `--v-theme-*` so they follow the active theme. Import
+  `vuetify-design-system/styles/tokens.css` to use them in plain CSS.
+
+A token says where it goes with a `ds.vuetify` extension: `{ "sass": "card-border-radius" }`,
+`{ "rounded": "lg" }` for a step of Vuetify's rounded scale, or `{ "default": { "component":
+"VBtn", "prop": "rounded", "as": "rounded" } }`. A test fails if a generated file is out of
+date (`npm run tokens -- --check` reports the same).
+
+Vuetify's own type scale, elevation shadows and other defaults aren't copied into tokens; the
+design system keeps them as they are.
 
 **Files** use the [W3C Design Tokens format](https://www.designtokens.org/): `$value`, `$type`
 (inherited from the group), `$description`, and references written `{path.to.token}`. Tools like
@@ -128,10 +148,13 @@ them. `makeScale(anchors)` builds a scale the same way.
 **Reading tokens in code:**
 
 ```ts
-import { resolveToken, themeTokens, traceThemeColor } from 'vuetify-design-system'
+import { resolveToken, themeTokens, traceToken } from 'vuetify-design-system'
 
-traceThemeColor('forestDawn', 'light', 'primary').map(t => t.path)
-// ['color.primary', 'color.forestDawn.pine.700']  (last one's value: '#3B7A57')
+traceToken('card.radius').map(t => `${t.path} (${t.layer})`)
+// ['card.radius (component)', 'radius.container (semantic)', 'radius.lg (primitive)']  → '16px'
+
+traceToken('appBar.background', 'forestDawn', 'dark').map(t => t.path)
+// ['appBar.background', 'color.background', 'color.forestDawn.moss.900']  → '#1A2420'
 
 resolveToken(themeTokens('coastalMist', 'dark'), 'color.background').value  // '#132B2A'
 ```
@@ -247,10 +270,11 @@ Shows the WCAG contrast rating of a theme color against its text color, like `5.
 
 ```
 components/   Ds* components
-plugins/      createDesignSystem() and the default Vuetify options
-styles/       settings.scss (SASS variables) and fonts.css
+plugins/      createDesignSystem(), the Vuetify options, generated component defaults
+styles/       generated settings.scss and tokens.css, and fonts.css
+scripts/      npm run tokens: builds the generated files from tokens/
 theme/        token resolver, makeTheme(), color scales and helpers, theme preference
-tokens/       design tokens (W3C format): primitives/ and semantic/
+tokens/       design tokens (W3C format): primitives/, semantic/, components/
 tests/        snapshot tests of everything the library outputs
 index.ts      package entry
 ```
@@ -267,8 +291,9 @@ can prove it changes nothing visible:
 - every theme (all families, light and dark, every color and on-color)
 - theme builder output for a set of sample colors
 - the component defaults in `plugins/options.ts`
-- token layering rules: semantic colors only point at primitives, and every theme defines
-  the same colors
+- token layering rules: semantic tokens only point at primitives, component tokens only point
+  at semantic tokens, and every theme defines the same colors
+- generated files match the tokens
 - every Vuetify SASS setting as it resolves with `styles/settings.scss`,
   including derived values like the `rounded` scale
   (`tests/__snapshots__/sass-settings.txt`, one setting per line)

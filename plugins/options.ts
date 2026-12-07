@@ -1,5 +1,6 @@
 import type { VuetifyOptions } from 'vuetify'
 import { makeThemes } from '../theme'
+import { componentDefaults } from './defaults'
 
 /**
  * The design system's Vuetify options: themes and component defaults.
@@ -15,16 +16,7 @@ export const designSystemOptions: VuetifyOptions = {
         // and WCAG AA text colors for all of them. See theme/makeTheme.ts.
         themes: makeThemes(),
     },
-    defaults: {
-        // Flat app bar in the page background color. Opaque (not transparent)
-        // so content doesn't show through it when the page scrolls.
-        VAppBar: {
-            color: 'background',
-            elevation: 0,
-        },
-        // Pill-shaped buttons everywhere.
-        VBtn: {
-            rounded: 'pill',
-        },
-    },
+    // Generated from the component tokens (tokens/components): pill buttons,
+    // a flat app bar in the page background color. See plugins/defaults.ts.
+    defaults: componentDefaults,
 }

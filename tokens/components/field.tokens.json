@@ -1,0 +1,13 @@
+{
+  "field": {
+    "radius": {
+      "$type": "dimension",
+      "$value": "{radius.control}",
+      "$extensions": {
+        "ds.vuetify": {
+          "sass": "field-border-radius"
+        }
+      }
+    }
+  }
+}

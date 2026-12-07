@@ -1,6 +1,13 @@
 /** The token layers and the tools that read them. */
+import { readFileSync } from 'node:fs'
+import { fileURLToPath } from 'node:url'
 import { describe, expect, test } from 'vitest'
+import { buildTokenOutputs } from '../scripts/outputs'
 import {
+    componentTokens,
+    foundationPrimitiveTokens,
+    foundationTokens,
+    traceToken,
     flattenTokens,
     makeScale,
     primitiveTokens,
@@ -97,4 +104,57 @@ test('traceThemeColor shows the path from meaning to raw value', () => {
         'color.forestDawn.pine.700',
     ])
     expect(traceThemeColor('forestDawn', 'light', 'primary').at(-1)?.value).toBe('#3B7A57')
+})
+
+describe('foundation and component layers', () => {
+    const themeColorPaths = new Set([...themeTokens('base', 'light').keys()].filter(p => !primitiveTokens.has(p)))
+
+    test('semantic shape, space, type, elevation and motion tokens only point at primitives', () => {
+        for (const token of foundationTokens.values()) {
+            const target = referenceOf(token.value)
+            expect(target, `${token.path} should be a reference`).toBeDefined()
+            expect(foundationPrimitiveTokens.has(target!), `${token.path} → ${target} should be a primitive`).toBe(true)
+        }
+    })
+
+    test('component tokens only point at semantic tokens', () => {
+        for (const token of componentTokens.values()) {
+            const target = referenceOf(token.value)
+            expect(target, `${token.path} should be a reference`).toBeDefined()
+            expect(
+                foundationTokens.has(target!) || themeColorPaths.has(target!),
+                `${token.path} → ${target} should be a semantic token, not a primitive`,
+            ).toBe(true)
+        }
+    })
+
+    test('spacing is one 4px step times the token number', () => {
+        for (const [path, token] of foundationPrimitiveTokens) {
+            const step = path.match(/^space\.(\d+)$/)?.[1]
+            if (step) expect(token.value).toBe(`${Number(step) * 4}px`)
+        }
+    })
+
+    test('traceToken goes component → semantic → primitive', () => {
+        const chain = traceToken('card.radius')
+        expect(chain.map(t => [t.path, t.layer])).toEqual([
+            ['card.radius', 'component'],
+            ['radius.container', 'semantic'],
+            ['radius.lg', 'primitive'],
+        ])
+        expect(chain[chain.length - 1]!.value).toBe('16px')
+        // Theme colors: only the semantic → primitive link changes between themes.
+        expect(traceToken('appBar.background', 'coastalMist', 'dark').map(t => t.path)).toEqual([
+            'appBar.background',
+            'color.background',
+            'color.coastalMist.mist.900',
+        ])
+    })
+})
+
+test('generated files are up to date (run `npm run tokens`)', () => {
+    for (const [path, content] of Object.entries(buildTokenOutputs())) {
+        const onDisk = readFileSync(fileURLToPath(new URL(`../${path}`, import.meta.url)), 'utf8')
+        expect(onDisk, `${path} is out of date: run npm run tokens`).toBe(content)
+    }
 })

@@ -1,0 +1,65 @@
+{
+  "$description": "Corner radius steps. Each feeds Vuetify's rounded scale (rounded=\"lg\", class rounded-lg).",
+  "radius": {
+    "$type": "dimension",
+    "none": {
+      "$value": "0",
+      "$extensions": {
+        "ds.vuetify": {
+          "rounded": "0"
+        }
+      }
+    },
+    "sm": {
+      "$value": "4px",
+      "$extensions": {
+        "ds.vuetify": {
+          "rounded": "sm"
+        }
+      }
+    },
+    "md": {
+      "$value": "8px",
+      "$description": "The base radius; Vuetify's plain `rounded`.",
+      "$extensions": {
+        "ds.vuetify": {
+          "rounded": "default",
+          "sass": "border-radius-root"
+        }
+      }
+    },
+    "lg": {
+      "$value": "16px",
+      "$extensions": {
+        "ds.vuetify": {
+          "rounded": "lg"
+        }
+      }
+    },
+    "xl": {
+      "$value": "48px",
+      "$extensions": {
+        "ds.vuetify": {
+          "rounded": "xl"
+        }
+      }
+    },
+    "pill": {
+      "$value": "9999px",
+      "$extensions": {
+        "ds.vuetify": {
+          "rounded": "pill"
+        }
+      }
+    },
+    "circle": {
+      "$value": "50%",
+      "$type": "string",
+      "$extensions": {
+        "ds.vuetify": {
+          "rounded": "circle"
+        }
+      }
+    }
+  }
+}

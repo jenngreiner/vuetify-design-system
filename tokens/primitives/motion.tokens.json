@@ -1,0 +1,57 @@
+{
+  "$description": "Durations and easing curves.",
+  "duration": {
+    "$type": "duration",
+    "200": {
+      "$value": "200ms"
+    },
+    "300": {
+      "$value": "300ms"
+    },
+    "500": {
+      "$value": "500ms"
+    }
+  },
+  "easing": {
+    "$type": "cubicBezier",
+    "standard": {
+      "$value": [
+        0.4,
+        0,
+        0.2,
+        1
+      ],
+      "$extensions": {
+        "ds.vuetify": {
+          "sass": "standard-easing"
+        }
+      }
+    },
+    "decelerated": {
+      "$value": [
+        0,
+        0,
+        0.2,
+        1
+      ],
+      "$extensions": {
+        "ds.vuetify": {
+          "sass": "decelerated-easing"
+        }
+      }
+    },
+    "accelerated": {
+      "$value": [
+        0.4,
+        0,
+        1,
+        1
+      ],
+      "$extensions": {
+        "ds.vuetify": {
+          "sass": "accelerated-easing"
+        }
+      }
+    }
+  }
+}

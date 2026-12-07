@@ -1,0 +1,37 @@
+{
+  "$description": "Typefaces and text treatments.",
+  "font": {
+    "family": {
+      "$type": "fontFamily",
+      "figtree": {
+        "$value": [
+          "Figtree Variable",
+          "Figtree",
+          "system-ui",
+          "-apple-system",
+          "Segoe UI",
+          "sans-serif"
+        ],
+        "$description": "Self-hosted Figtree (styles/fonts.css), then system fonts."
+      }
+    },
+    "textCase": {
+      "$type": "string",
+      "none": {
+        "$value": "none"
+      },
+      "upper": {
+        "$value": "uppercase"
+      }
+    },
+    "letterSpacing": {
+      "$type": "dimension",
+      "none": {
+        "$value": "0"
+      },
+      "wide": {
+        "$value": "0.0892857143em"
+      }
+    }
+  }
+}
