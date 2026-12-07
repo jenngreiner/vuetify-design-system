@@ -1,0 +1,1415 @@
+color-pack: true
+reset: true
+layers: false
+body-font-family: "Figtree Variable", "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif
+font-size-root: 1rem
+line-height-root: 1.5
+border-color-root: rgba(var(--v-border-color), var(--v-border-opacity))
+border-radius-root: 8px
+border-style-root: solid
+border-width-root: thin
+transition-duration-root: 0.3s
+transition-move-duration-root: 0.5s
+borders: (0: 0 solid rgba(var(--v-border-color), var(--v-border-opacity)), null: thin solid rgba(var(--v-border-color), var(--v-border-opacity)), thin: thin solid rgba(var(--v-border-color), var(--v-border-opacity)), sm: 1px solid rgba(var(--v-border-color), var(--v-border-opacity)), md: 2px solid rgba(var(--v-border-color), var(--v-border-opacity)), lg: 4px solid rgba(var(--v-border-color), var(--v-border-opacity)), xl: 8px solid rgba(var(--v-border-color), var(--v-border-opacity)))
+border-opacities: (0: 0, null: 0.12, 25: 0.25, 50: 0.5, 75: 0.75, 100: 1)
+opacities: (hover: var(--v-hover-opacity), focus: var(--v-focus-opacity), selected: var(--v-selected-opacity), activated: var(--v-activated-opacity), pressed: var(--v-pressed-opacity), dragged: var(--v-dragged-opacity), 0: 0, 10: 0.1, 20: 0.2, 30: 0.3, 40: 0.4, 50: 0.5, 60: 0.6, 70: 0.7, 80: 0.8, 90: 0.9, 100: 1)
+states: ("hover": var(--v-hover-opacity), "focus": var(--v-focus-opacity), "selected": var(--v-selected-opacity), "activated": var(--v-activated-opacity), "pressed": var(--v-pressed-opacity), "dragged": var(--v-dragged-opacity))
+rounded: (0: 0, "sm": 4px, null: 8px, "lg": 16px, "xl": 48px, "pill": 9999px, "circle": 50%, "shaped": 48px 0)
+spacer: 4px
+spacers-steps: 16
+spacers: (0: 0px, 1: 4px, 2: 8px, 3: 12px, 4: 16px, 5: 20px, 6: 24px, 7: 28px, 8: 32px, 9: 36px, 10: 40px, 11: 44px, 12: 48px, 13: 52px, 14: 56px, 15: 60px, 16: 64px)
+negative-spacers: ("n1": -4px, "n2": -8px, "n3": -12px, "n4": -16px, "n5": -20px, "n6": -24px, "n7": -28px, "n8": -32px, "n9": -36px, "n10": -40px, "n11": -44px, "n12": -48px, "n13": -52px, "n14": -56px, "n15": -60px, "n16": -64px)
+grid-breakpoints: ("xs": 0, "sm": 600px, "md": 960px, "lg": 1280px, "xl": 1920px, "xxl": 2560px)
+grid-gutter: 24px
+form-grid-gutter: 8px
+grid-columns: 12
+container-padding-x: 16px
+grid-gutters: ("xs": 2px, "sm": 4px, "md": 8px, "lg": 16px, "xl": 24px)
+container-max-widths: ("xs": null, "sm": null, "md": 900px, "lg": 1200px, "xl": 1800px, "xxl": 2400px)
+display-breakpoints: ("print-only": "only print", "screen-only": "only screen", "xs": "(max-width: 599.98px)", "sm": "(min-width: 600px) and (max-width: 959.98px)", "md": "(min-width: 960px) and (max-width: 1279.98px)", "lg": "(min-width: 1280px) and (max-width: 1919.98px)", "xl": "(min-width: 1920px) and (max-width: 2559.98px)", "xxl": "(min-width: 2560px)", "sm-and-up": "(min-width: 600px)", "md-and-up": "(min-width: 960px)", "lg-and-up": "(min-width: 1280px)", "xl-and-up": "(min-width: 1920px)", "sm-and-down": "(max-width: 959.98px)", "md-and-down": "(max-width: 1279.98px)", "lg-and-down": "(max-width: 1919.98px)", "xl-and-down": "(max-width: 2559.98px)")
+font-weights: ("thin": 100, "light": 300, "regular": 400, "medium": 500, "bold": 700, "black": 900)
+heading-font-family: "Figtree Variable", "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif
+typography: ("h1": ("size": 6rem, "weight": 300, "line-height": 1, "letter-spacing": -0.015625em, "font-family": ("Figtree Variable", "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif), "text-transform": none), "h2": ("size": 3.75rem, "weight": 300, "line-height": 1, "letter-spacing": -0.0083333333em, "font-family": ("Figtree Variable", "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif), "text-transform": none), "h3": ("size": 3rem, "weight": 400, "line-height": 1.05, "letter-spacing": normal, "font-family": ("Figtree Variable", "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif), "text-transform": none), "h4": ("size": 2.125rem, "weight": 400, "line-height": 1.175, "letter-spacing": 0.0073529412em, "font-family": ("Figtree Variable", "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif), "text-transform": none), "h5": ("size": 1.5rem, "weight": 400, "line-height": 1.333, "letter-spacing": normal, "font-family": ("Figtree Variable", "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif), "text-transform": none), "h6": ("size": 1.25rem, "weight": 500, "line-height": 1.6, "letter-spacing": 0.0125em, "font-family": ("Figtree Variable", "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif), "text-transform": none), "subtitle-1": ("size": 1rem, "weight": normal, "line-height": 1.75, "letter-spacing": 0.009375em, "font-family": ("Figtree Variable", "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif), "text-transform": none), "subtitle-2": ("size": 0.875rem, "weight": 500, "line-height": 1.6, "letter-spacing": 0.0071428571em, "font-family": ("Figtree Variable", "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif), "text-transform": none), "body-1": ("size": 1rem, "weight": 400, "line-height": 1.5, "letter-spacing": 0.03125em, "font-family": ("Figtree Variable", "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif), "text-transform": none), "body-2": ("size": 0.875rem, "weight": 400, "line-height": 1.425, "letter-spacing": 0.0178571429em, "font-family": ("Figtree Variable", "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif), "text-transform": none), "button": ("size": 0.875rem, "weight": 500, "line-height": 2.6, "letter-spacing": 0.0892857143em, "font-family": ("Figtree Variable", "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif), "text-transform": uppercase), "caption": ("size": 0.75rem, "weight": 400, "line-height": 1.667, "letter-spacing": 0.0333333333em, "font-family": ("Figtree Variable", "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif), "text-transform": none), "overline": ("size": 0.75rem, "weight": 500, "line-height": 2.667, "letter-spacing": 0.1666666667em, "font-family": ("Figtree Variable", "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif), "text-transform": uppercase))
+flat-typography: (h1: (6rem, 300, 1, -0.015625em, ("Figtree Variable", "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif), none), h2: (3.75rem, 300, 1, -0.0083333333em, ("Figtree Variable", "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif), none), h3: (3rem, 400, 1.05, normal, ("Figtree Variable", "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif), none), h4: (2.125rem, 400, 1.175, 0.0073529412em, ("Figtree Variable", "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif), none), h5: (1.5rem, 400, 1.333, normal, ("Figtree Variable", "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif), none), h6: (1.25rem, 500, 1.6, 0.0125em, ("Figtree Variable", "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif), none), subtitle-1: (1rem, normal, 1.75, 0.009375em, ("Figtree Variable", "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif), none), subtitle-2: (0.875rem, 500, 1.6, 0.0071428571em, ("Figtree Variable", "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif), none), body-1: (1rem, 400, 1.5, 0.03125em, ("Figtree Variable", "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif), none), body-2: (0.875rem, 400, 1.425, 0.0178571429em, ("Figtree Variable", "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif), none), button: (0.875rem, 500, 2.6, 0.0892857143em, ("Figtree Variable", "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif), uppercase), caption: (0.75rem, 400, 1.667, 0.0333333333em, ("Figtree Variable", "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif), none), overline: (0.75rem, 500, 2.667, 0.1666666667em, ("Figtree Variable", "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif), uppercase))
+standard-easing: cubic-bezier(0.4, 0, 0.2, 1)
+decelerated-easing: cubic-bezier(0, 0, 0.2, 1)
+accelerated-easing: cubic-bezier(0.4, 0, 1, 1)
+bootable-transition: 0.2s cubic-bezier(0, 0, 0.2, 1)
+blockquote-font-size: 18px
+blockquote-font-weight: 300
+sizes: "x-small", "small", "default", "large", "x-large"
+size-scale: 8px
+size-scales: ("x-small": -2, "small": -1, "default": 0, "large": 1, "x-large": 2)
+shades: ("black": #000000, "white": #FFFFFF, "transparent": transparent)
+text-on-shades: ("black": #FFFFFF, "white": #000000, "transparent": currentColor)
+red: ("base": #F44336, "lighten-5": #FFEBEE, "lighten-4": #FFCDD2, "lighten-3": #EF9A9A, "lighten-2": #E57373, "lighten-1": #EF5350, "darken-1": #E53935, "darken-2": #D32F2F, "darken-3": #C62828, "darken-4": #B71C1C, "accent-1": #FF8A80, "accent-2": #FF5252, "accent-3": #FF1744, "accent-4": #D50000)
+text-on-red: ("base": #FFFFFF, "lighten-5": #000000, "lighten-4": #000000, "lighten-3": #000000, "lighten-2": #FFFFFF, "lighten-1": #FFFFFF, "darken-1": #FFFFFF, "darken-2": #FFFFFF, "darken-3": #FFFFFF, "darken-4": #FFFFFF, "accent-1": #000000, "accent-2": #FFFFFF, "accent-3": #FFFFFF, "accent-4": #FFFFFF)
+pink: ("base": #e91e63, "lighten-5": #fce4ec, "lighten-4": #f8bbd0, "lighten-3": #f48fb1, "lighten-2": #f06292, "lighten-1": #ec407a, "darken-1": #d81b60, "darken-2": #c2185b, "darken-3": #ad1457, "darken-4": #880e4f, "accent-1": #ff80ab, "accent-2": #ff4081, "accent-3": #f50057, "accent-4": #c51162)
+text-on-pink: ("base": #FFFFFF, "lighten-5": #000000, "lighten-4": #000000, "lighten-3": #000000, "lighten-2": #FFFFFF, "lighten-1": #FFFFFF, "darken-1": #FFFFFF, "darken-2": #FFFFFF, "darken-3": #FFFFFF, "darken-4": #FFFFFF, "accent-1": #FFFFFF, "accent-2": #FFFFFF, "accent-3": #FFFFFF, "accent-4": #FFFFFF)
+purple: ("base": #9c27b0, "lighten-5": #f3e5f5, "lighten-4": #e1bee7, "lighten-3": #ce93d8, "lighten-2": #ba68c8, "lighten-1": #ab47bc, "darken-1": #8e24aa, "darken-2": #7b1fa2, "darken-3": #6a1b9a, "darken-4": #4a148c, "accent-1": #ea80fc, "accent-2": #e040fb, "accent-3": #d500f9, "accent-4": #aa00ff)
+text-on-purple: ("base": #FFFFFF, "lighten-5": #000000, "lighten-4": #000000, "lighten-3": #FFFFFF, "lighten-2": #FFFFFF, "lighten-1": #FFFFFF, "darken-1": #FFFFFF, "darken-2": #FFFFFF, "darken-3": #FFFFFF, "darken-4": #FFFFFF, "accent-1": #FFFFFF, "accent-2": #FFFFFF, "accent-3": #FFFFFF, "accent-4": #FFFFFF)
+deep-purple: ("base": #673ab7, "lighten-5": #ede7f6, "lighten-4": #d1c4e9, "lighten-3": #b39ddb, "lighten-2": #9575cd, "lighten-1": #7e57c2, "darken-1": #5e35b1, "darken-2": #512da8, "darken-3": #4527a0, "darken-4": #311b92, "accent-1": #b388ff, "accent-2": #7c4dff, "accent-3": #651fff, "accent-4": #6200ea)
+text-on-deep-purple: ("base": #FFFFFF, "lighten-5": #000000, "lighten-4": #000000, "lighten-3": #FFFFFF, "lighten-2": #FFFFFF, "lighten-1": #FFFFFF, "darken-1": #FFFFFF, "darken-2": #FFFFFF, "darken-3": #FFFFFF, "darken-4": #FFFFFF, "accent-1": #FFFFFF, "accent-2": #FFFFFF, "accent-3": #FFFFFF, "accent-4": #FFFFFF)
+indigo: ("base": #3f51b5, "lighten-5": #e8eaf6, "lighten-4": #c5cae9, "lighten-3": #9fa8da, "lighten-2": #7986cb, "lighten-1": #5c6bc0, "darken-1": #3949ab, "darken-2": #303f9f, "darken-3": #283593, "darken-4": #1a237e, "accent-1": #8c9eff, "accent-2": #536dfe, "accent-3": #3d5afe, "accent-4": #304ffe)
+text-on-indigo: ("base": #FFFFFF, "lighten-5": #000000, "lighten-4": #000000, "lighten-3": #FFFFFF, "lighten-2": #FFFFFF, "lighten-1": #FFFFFF, "darken-1": #FFFFFF, "darken-2": #FFFFFF, "darken-3": #FFFFFF, "darken-4": #FFFFFF, "accent-1": #FFFFFF, "accent-2": #FFFFFF, "accent-3": #FFFFFF, "accent-4": #FFFFFF)
+blue: ("base": #2196F3, "lighten-5": #E3F2FD, "lighten-4": #BBDEFB, "lighten-3": #90CAF9, "lighten-2": #64B5F6, "lighten-1": #42A5F5, "darken-1": #1E88E5, "darken-2": #1976D2, "darken-3": #1565C0, "darken-4": #0D47A1, "accent-1": #82B1FF, "accent-2": #448AFF, "accent-3": #2979FF, "accent-4": #2962FF)
+text-on-blue: ("base": #FFFFFF, "lighten-5": #000000, "lighten-4": #000000, "lighten-3": #000000, "lighten-2": #000000, "lighten-1": #FFFFFF, "darken-1": #FFFFFF, "darken-2": #FFFFFF, "darken-3": #FFFFFF, "darken-4": #FFFFFF, "accent-1": #000000, "accent-2": #FFFFFF, "accent-3": #FFFFFF, "accent-4": #FFFFFF)
+light-blue: ("base": #03a9f4, "lighten-5": #e1f5fe, "lighten-4": #b3e5fc, "lighten-3": #81d4fa, "lighten-2": #4fc3f7, "lighten-1": #29b6f6, "darken-1": #039be5, "darken-2": #0288d1, "darken-3": #0277bd, "darken-4": #01579b, "accent-1": #80d8ff, "accent-2": #40c4ff, "accent-3": #00b0ff, "accent-4": #0091ea)
+text-on-light-blue: ("base": #FFFFFF, "lighten-5": #000000, "lighten-4": #000000, "lighten-3": #000000, "lighten-2": #000000, "lighten-1": #000000, "darken-1": #FFFFFF, "darken-2": #FFFFFF, "darken-3": #FFFFFF, "darken-4": #FFFFFF, "accent-1": #000000, "accent-2": #000000, "accent-3": #FFFFFF, "accent-4": #FFFFFF)
+cyan: ("base": #00bcd4, "lighten-5": #e0f7fa, "lighten-4": #b2ebf2, "lighten-3": #80deea, "lighten-2": #4dd0e1, "lighten-1": #26c6da, "darken-1": #00acc1, "darken-2": #0097a7, "darken-3": #00838f, "darken-4": #006064, "accent-1": #84ffff, "accent-2": #18ffff, "accent-3": #00e5ff, "accent-4": #00b8d4)
+text-on-cyan: ("base": #000000, "lighten-5": #000000, "lighten-4": #000000, "lighten-3": #000000, "lighten-2": #000000, "lighten-1": #000000, "darken-1": #FFFFFF, "darken-2": #FFFFFF, "darken-3": #FFFFFF, "darken-4": #FFFFFF, "accent-1": #000000, "accent-2": #000000, "accent-3": #000000, "accent-4": #FFFFFF)
+teal: ("base": #009688, "lighten-5": #e0f2f1, "lighten-4": #b2dfdb, "lighten-3": #80cbc4, "lighten-2": #4db6ac, "lighten-1": #26a69a, "darken-1": #00897b, "darken-2": #00796b, "darken-3": #00695c, "darken-4": #004d40, "accent-1": #a7ffeb, "accent-2": #64ffda, "accent-3": #1de9b6, "accent-4": #00bfa5)
+text-on-teal: ("base": #FFFFFF, "lighten-5": #000000, "lighten-4": #000000, "lighten-3": #000000, "lighten-2": #FFFFFF, "lighten-1": #FFFFFF, "darken-1": #FFFFFF, "darken-2": #FFFFFF, "darken-3": #FFFFFF, "darken-4": #FFFFFF, "accent-1": #000000, "accent-2": #000000, "accent-3": #000000, "accent-4": #FFFFFF)
+green: ("base": #4CAF50, "lighten-5": #E8F5E9, "lighten-4": #C8E6C9, "lighten-3": #A5D6A7, "lighten-2": #81C784, "lighten-1": #66BB6A, "darken-1": #43A047, "darken-2": #388E3C, "darken-3": #2E7D32, "darken-4": #1B5E20, "accent-1": #B9F6CA, "accent-2": #69F0AE, "accent-3": #00E676, "accent-4": #00C853)
+text-on-green: ("base": #FFFFFF, "lighten-5": #000000, "lighten-4": #000000, "lighten-3": #000000, "lighten-2": #000000, "lighten-1": #FFFFFF, "darken-1": #FFFFFF, "darken-2": #FFFFFF, "darken-3": #FFFFFF, "darken-4": #FFFFFF, "accent-1": #000000, "accent-2": #000000, "accent-3": #000000, "accent-4": #000000)
+light-green: ("base": #8bc34a, "lighten-5": #f1f8e9, "lighten-4": #dcedc8, "lighten-3": #c5e1a5, "lighten-2": #aed581, "lighten-1": #9ccc65, "darken-1": #7cb342, "darken-2": #689f38, "darken-3": #558b2f, "darken-4": #33691e, "accent-1": #ccff90, "accent-2": #b2ff59, "accent-3": #76ff03, "accent-4": #64dd17)
+text-on-light-green: ("base": #000000, "lighten-5": #000000, "lighten-4": #000000, "lighten-3": #000000, "lighten-2": #000000, "lighten-1": #000000, "darken-1": #FFFFFF, "darken-2": #FFFFFF, "darken-3": #FFFFFF, "darken-4": #FFFFFF, "accent-1": #000000, "accent-2": #000000, "accent-3": #000000, "accent-4": #000000)
+lime: ("base": #cddc39, "lighten-5": #f9fbe7, "lighten-4": #f0f4c3, "lighten-3": #e6ee9c, "lighten-2": #dce775, "lighten-1": #d4e157, "darken-1": #c0ca33, "darken-2": #afb42b, "darken-3": #9e9d24, "darken-4": #827717, "accent-1": #f4ff81, "accent-2": #eeff41, "accent-3": #c6ff00, "accent-4": #aeea00)
+text-on-lime: ("base": #000000, "lighten-5": #000000, "lighten-4": #000000, "lighten-3": #000000, "lighten-2": #000000, "lighten-1": #000000, "darken-1": #000000, "darken-2": #000000, "darken-3": #FFFFFF, "darken-4": #FFFFFF, "accent-1": #000000, "accent-2": #000000, "accent-3": #000000, "accent-4": #000000)
+yellow: ("base": #ffeb3b, "lighten-5": #fffde7, "lighten-4": #fff9c4, "lighten-3": #fff59d, "lighten-2": #fff176, "lighten-1": #ffee58, "darken-1": #fdd835, "darken-2": #fbc02d, "darken-3": #f9a825, "darken-4": #f57f17, "accent-1": #ffff8d, "accent-2": #ffff00, "accent-3": #ffea00, "accent-4": #ffd600)
+text-on-yellow: ("base": #000000, "lighten-5": #000000, "lighten-4": #000000, "lighten-3": #000000, "lighten-2": #000000, "lighten-1": #000000, "darken-1": #000000, "darken-2": #000000, "darken-3": #000000, "darken-4": #FFFFFF, "accent-1": #000000, "accent-2": #000000, "accent-3": #000000, "accent-4": #000000)
+amber: ("base": #ffc107, "lighten-5": #fff8e1, "lighten-4": #ffecb3, "lighten-3": #ffe082, "lighten-2": #ffd54f, "lighten-1": #ffca28, "darken-1": #ffb300, "darken-2": #ffa000, "darken-3": #ff8f00, "darken-4": #ff6f00, "accent-1": #ffe57f, "accent-2": #ffd740, "accent-3": #ffc400, "accent-4": #ffab00)
+text-on-amber: ("base": #000000, "lighten-5": #000000, "lighten-4": #000000, "lighten-3": #000000, "lighten-2": #000000, "lighten-1": #000000, "darken-1": #000000, "darken-2": #000000, "darken-3": #000000, "darken-4": #FFFFFF, "accent-1": #000000, "accent-2": #000000, "accent-3": #000000, "accent-4": #000000)
+orange: ("base": #ff9800, "lighten-5": #fff3e0, "lighten-4": #ffe0b2, "lighten-3": #ffcc80, "lighten-2": #ffb74d, "lighten-1": #ffa726, "darken-1": #fb8c00, "darken-2": #f57c00, "darken-3": #ef6c00, "darken-4": #e65100, "accent-1": #ffd180, "accent-2": #ffab40, "accent-3": #ff9100, "accent-4": #ff6d00)
+text-on-orange: ("base": #000000, "lighten-5": #000000, "lighten-4": #000000, "lighten-3": #000000, "lighten-2": #000000, "lighten-1": #000000, "darken-1": #FFFFFF, "darken-2": #FFFFFF, "darken-3": #FFFFFF, "darken-4": #FFFFFF, "accent-1": #000000, "accent-2": #000000, "accent-3": #000000, "accent-4": #FFFFFF)
+deep-orange: ("base": #ff5722, "lighten-5": #fbe9e7, "lighten-4": #ffccbc, "lighten-3": #ffab91, "lighten-2": #ff8a65, "lighten-1": #ff7043, "darken-1": #f4511e, "darken-2": #e64a19, "darken-3": #d84315, "darken-4": #bf360c, "accent-1": #ff9e80, "accent-2": #ff6e40, "accent-3": #ff3d00, "accent-4": #dd2c00)
+text-on-deep-orange: ("base": #FFFFFF, "lighten-5": #000000, "lighten-4": #000000, "lighten-3": #000000, "lighten-2": #000000, "lighten-1": #FFFFFF, "darken-1": #FFFFFF, "darken-2": #FFFFFF, "darken-3": #FFFFFF, "darken-4": #FFFFFF, "accent-1": #000000, "accent-2": #FFFFFF, "accent-3": #FFFFFF, "accent-4": #FFFFFF)
+brown: ("base": #795548, "lighten-5": #efebe9, "lighten-4": #d7ccc8, "lighten-3": #bcaaa4, "lighten-2": #a1887f, "lighten-1": #8d6e63, "darken-1": #6d4c41, "darken-2": #5d4037, "darken-3": #4e342e, "darken-4": #3e2723)
+text-on-brown: ("base": #FFFFFF, "lighten-5": #000000, "lighten-4": #000000, "lighten-3": #000000, "lighten-2": #FFFFFF, "lighten-1": #FFFFFF, "darken-1": #FFFFFF, "darken-2": #FFFFFF, "darken-3": #FFFFFF, "darken-4": #FFFFFF)
+blue-grey: ("base": #607d8b, "lighten-5": #eceff1, "lighten-4": #cfd8dc, "lighten-3": #b0bec5, "lighten-2": #90a4ae, "lighten-1": #78909c, "darken-1": #546e7a, "darken-2": #455a64, "darken-3": #37474f, "darken-4": #263238)
+text-on-blue-grey: ("base": #FFFFFF, "lighten-5": #000000, "lighten-4": #000000, "lighten-3": #000000, "lighten-2": #FFFFFF, "lighten-1": #FFFFFF, "darken-1": #FFFFFF, "darken-2": #FFFFFF, "darken-3": #FFFFFF, "darken-4": #FFFFFF)
+grey: ("base": #9e9e9e, "lighten-5": #fafafa, "lighten-4": #f5f5f5, "lighten-3": #eeeeee, "lighten-2": #e0e0e0, "lighten-1": #bdbdbd, "darken-1": #757575, "darken-2": #616161, "darken-3": #424242, "darken-4": #212121)
+text-on-grey: ("base": #FFFFFF, "lighten-5": #000000, "lighten-4": #000000, "lighten-3": #000000, "lighten-2": #000000, "lighten-1": #000000, "darken-1": #FFFFFF, "darken-2": #FFFFFF, "darken-3": #FFFFFF, "darken-4": #FFFFFF)
+colors: ("red": ("base": #F44336, "lighten-5": #FFEBEE, "lighten-4": #FFCDD2, "lighten-3": #EF9A9A, "lighten-2": #E57373, "lighten-1": #EF5350, "darken-1": #E53935, "darken-2": #D32F2F, "darken-3": #C62828, "darken-4": #B71C1C, "accent-1": #FF8A80, "accent-2": #FF5252, "accent-3": #FF1744, "accent-4": #D50000), "pink": ("base": #e91e63, "lighten-5": #fce4ec, "lighten-4": #f8bbd0, "lighten-3": #f48fb1, "lighten-2": #f06292, "lighten-1": #ec407a, "darken-1": #d81b60, "darken-2": #c2185b, "darken-3": #ad1457, "darken-4": #880e4f, "accent-1": #ff80ab, "accent-2": #ff4081, "accent-3": #f50057, "accent-4": #c51162), "purple": ("base": #9c27b0, "lighten-5": #f3e5f5, "lighten-4": #e1bee7, "lighten-3": #ce93d8, "lighten-2": #ba68c8, "lighten-1": #ab47bc, "darken-1": #8e24aa, "darken-2": #7b1fa2, "darken-3": #6a1b9a, "darken-4": #4a148c, "accent-1": #ea80fc, "accent-2": #e040fb, "accent-3": #d500f9, "accent-4": #aa00ff), "deep-purple": ("base": #673ab7, "lighten-5": #ede7f6, "lighten-4": #d1c4e9, "lighten-3": #b39ddb, "lighten-2": #9575cd, "lighten-1": #7e57c2, "darken-1": #5e35b1, "darken-2": #512da8, "darken-3": #4527a0, "darken-4": #311b92, "accent-1": #b388ff, "accent-2": #7c4dff, "accent-3": #651fff, "accent-4": #6200ea), "indigo": ("base": #3f51b5, "lighten-5": #e8eaf6, "lighten-4": #c5cae9, "lighten-3": #9fa8da, "lighten-2": #7986cb, "lighten-1": #5c6bc0, "darken-1": #3949ab, "darken-2": #303f9f, "darken-3": #283593, "darken-4": #1a237e, "accent-1": #8c9eff, "accent-2": #536dfe, "accent-3": #3d5afe, "accent-4": #304ffe), "blue": ("base": #2196F3, "lighten-5": #E3F2FD, "lighten-4": #BBDEFB, "lighten-3": #90CAF9, "lighten-2": #64B5F6, "lighten-1": #42A5F5, "darken-1": #1E88E5, "darken-2": #1976D2, "darken-3": #1565C0, "darken-4": #0D47A1, "accent-1": #82B1FF, "accent-2": #448AFF, "accent-3": #2979FF, "accent-4": #2962FF), "light-blue": ("base": #03a9f4, "lighten-5": #e1f5fe, "lighten-4": #b3e5fc, "lighten-3": #81d4fa, "lighten-2": #4fc3f7, "lighten-1": #29b6f6, "darken-1": #039be5, "darken-2": #0288d1, "darken-3": #0277bd, "darken-4": #01579b, "accent-1": #80d8ff, "accent-2": #40c4ff, "accent-3": #00b0ff, "accent-4": #0091ea), "cyan": ("base": #00bcd4, "lighten-5": #e0f7fa, "lighten-4": #b2ebf2, "lighten-3": #80deea, "lighten-2": #4dd0e1, "lighten-1": #26c6da, "darken-1": #00acc1, "darken-2": #0097a7, "darken-3": #00838f, "darken-4": #006064, "accent-1": #84ffff, "accent-2": #18ffff, "accent-3": #00e5ff, "accent-4": #00b8d4), "teal": ("base": #009688, "lighten-5": #e0f2f1, "lighten-4": #b2dfdb, "lighten-3": #80cbc4, "lighten-2": #4db6ac, "lighten-1": #26a69a, "darken-1": #00897b, "darken-2": #00796b, "darken-3": #00695c, "darken-4": #004d40, "accent-1": #a7ffeb, "accent-2": #64ffda, "accent-3": #1de9b6, "accent-4": #00bfa5), "green": ("base": #4CAF50, "lighten-5": #E8F5E9, "lighten-4": #C8E6C9, "lighten-3": #A5D6A7, "lighten-2": #81C784, "lighten-1": #66BB6A, "darken-1": #43A047, "darken-2": #388E3C, "darken-3": #2E7D32, "darken-4": #1B5E20, "accent-1": #B9F6CA, "accent-2": #69F0AE, "accent-3": #00E676, "accent-4": #00C853), "light-green": ("base": #8bc34a, "lighten-5": #f1f8e9, "lighten-4": #dcedc8, "lighten-3": #c5e1a5, "lighten-2": #aed581, "lighten-1": #9ccc65, "darken-1": #7cb342, "darken-2": #689f38, "darken-3": #558b2f, "darken-4": #33691e, "accent-1": #ccff90, "accent-2": #b2ff59, "accent-3": #76ff03, "accent-4": #64dd17), "lime": ("base": #cddc39, "lighten-5": #f9fbe7, "lighten-4": #f0f4c3, "lighten-3": #e6ee9c, "lighten-2": #dce775, "lighten-1": #d4e157, "darken-1": #c0ca33, "darken-2": #afb42b, "darken-3": #9e9d24, "darken-4": #827717, "accent-1": #f4ff81, "accent-2": #eeff41, "accent-3": #c6ff00, "accent-4": #aeea00), "yellow": ("base": #ffeb3b, "lighten-5": #fffde7, "lighten-4": #fff9c4, "lighten-3": #fff59d, "lighten-2": #fff176, "lighten-1": #ffee58, "darken-1": #fdd835, "darken-2": #fbc02d, "darken-3": #f9a825, "darken-4": #f57f17, "accent-1": #ffff8d, "accent-2": #ffff00, "accent-3": #ffea00, "accent-4": #ffd600), "amber": ("base": #ffc107, "lighten-5": #fff8e1, "lighten-4": #ffecb3, "lighten-3": #ffe082, "lighten-2": #ffd54f, "lighten-1": #ffca28, "darken-1": #ffb300, "darken-2": #ffa000, "darken-3": #ff8f00, "darken-4": #ff6f00, "accent-1": #ffe57f, "accent-2": #ffd740, "accent-3": #ffc400, "accent-4": #ffab00), "orange": ("base": #ff9800, "lighten-5": #fff3e0, "lighten-4": #ffe0b2, "lighten-3": #ffcc80, "lighten-2": #ffb74d, "lighten-1": #ffa726, "darken-1": #fb8c00, "darken-2": #f57c00, "darken-3": #ef6c00, "darken-4": #e65100, "accent-1": #ffd180, "accent-2": #ffab40, "accent-3": #ff9100, "accent-4": #ff6d00), "deep-orange": ("base": #ff5722, "lighten-5": #fbe9e7, "lighten-4": #ffccbc, "lighten-3": #ffab91, "lighten-2": #ff8a65, "lighten-1": #ff7043, "darken-1": #f4511e, "darken-2": #e64a19, "darken-3": #d84315, "darken-4": #bf360c, "accent-1": #ff9e80, "accent-2": #ff6e40, "accent-3": #ff3d00, "accent-4": #dd2c00), "brown": ("base": #795548, "lighten-5": #efebe9, "lighten-4": #d7ccc8, "lighten-3": #bcaaa4, "lighten-2": #a1887f, "lighten-1": #8d6e63, "darken-1": #6d4c41, "darken-2": #5d4037, "darken-3": #4e342e, "darken-4": #3e2723), "blue-grey": ("base": #607d8b, "lighten-5": #eceff1, "lighten-4": #cfd8dc, "lighten-3": #b0bec5, "lighten-2": #90a4ae, "lighten-1": #78909c, "darken-1": #546e7a, "darken-2": #455a64, "darken-3": #37474f, "darken-4": #263238), "grey": ("base": #9e9e9e, "lighten-5": #fafafa, "lighten-4": #f5f5f5, "lighten-3": #eeeeee, "lighten-2": #e0e0e0, "lighten-1": #bdbdbd, "darken-1": #757575, "darken-2": #616161, "darken-3": #424242, "darken-4": #212121), "shades": ("black": #000000, "white": #FFFFFF, "transparent": transparent))
+text-on-colors: ("red": ("base": #FFFFFF, "lighten-5": #000000, "lighten-4": #000000, "lighten-3": #000000, "lighten-2": #FFFFFF, "lighten-1": #FFFFFF, "darken-1": #FFFFFF, "darken-2": #FFFFFF, "darken-3": #FFFFFF, "darken-4": #FFFFFF, "accent-1": #000000, "accent-2": #FFFFFF, "accent-3": #FFFFFF, "accent-4": #FFFFFF), "pink": ("base": #FFFFFF, "lighten-5": #000000, "lighten-4": #000000, "lighten-3": #000000, "lighten-2": #FFFFFF, "lighten-1": #FFFFFF, "darken-1": #FFFFFF, "darken-2": #FFFFFF, "darken-3": #FFFFFF, "darken-4": #FFFFFF, "accent-1": #FFFFFF, "accent-2": #FFFFFF, "accent-3": #FFFFFF, "accent-4": #FFFFFF), "purple": ("base": #FFFFFF, "lighten-5": #000000, "lighten-4": #000000, "lighten-3": #FFFFFF, "lighten-2": #FFFFFF, "lighten-1": #FFFFFF, "darken-1": #FFFFFF, "darken-2": #FFFFFF, "darken-3": #FFFFFF, "darken-4": #FFFFFF, "accent-1": #FFFFFF, "accent-2": #FFFFFF, "accent-3": #FFFFFF, "accent-4": #FFFFFF), "deep-purple": ("base": #FFFFFF, "lighten-5": #000000, "lighten-4": #000000, "lighten-3": #FFFFFF, "lighten-2": #FFFFFF, "lighten-1": #FFFFFF, "darken-1": #FFFFFF, "darken-2": #FFFFFF, "darken-3": #FFFFFF, "darken-4": #FFFFFF, "accent-1": #FFFFFF, "accent-2": #FFFFFF, "accent-3": #FFFFFF, "accent-4": #FFFFFF), "indigo": ("base": #FFFFFF, "lighten-5": #000000, "lighten-4": #000000, "lighten-3": #FFFFFF, "lighten-2": #FFFFFF, "lighten-1": #FFFFFF, "darken-1": #FFFFFF, "darken-2": #FFFFFF, "darken-3": #FFFFFF, "darken-4": #FFFFFF, "accent-1": #FFFFFF, "accent-2": #FFFFFF, "accent-3": #FFFFFF, "accent-4": #FFFFFF), "blue": ("base": #FFFFFF, "lighten-5": #000000, "lighten-4": #000000, "lighten-3": #000000, "lighten-2": #000000, "lighten-1": #FFFFFF, "darken-1": #FFFFFF, "darken-2": #FFFFFF, "darken-3": #FFFFFF, "darken-4": #FFFFFF, "accent-1": #000000, "accent-2": #FFFFFF, "accent-3": #FFFFFF, "accent-4": #FFFFFF), "light-blue": ("base": #FFFFFF, "lighten-5": #000000, "lighten-4": #000000, "lighten-3": #000000, "lighten-2": #000000, "lighten-1": #000000, "darken-1": #FFFFFF, "darken-2": #FFFFFF, "darken-3": #FFFFFF, "darken-4": #FFFFFF, "accent-1": #000000, "accent-2": #000000, "accent-3": #FFFFFF, "accent-4": #FFFFFF), "cyan": ("base": #000000, "lighten-5": #000000, "lighten-4": #000000, "lighten-3": #000000, "lighten-2": #000000, "lighten-1": #000000, "darken-1": #FFFFFF, "darken-2": #FFFFFF, "darken-3": #FFFFFF, "darken-4": #FFFFFF, "accent-1": #000000, "accent-2": #000000, "accent-3": #000000, "accent-4": #FFFFFF), "teal": ("base": #FFFFFF, "lighten-5": #000000, "lighten-4": #000000, "lighten-3": #000000, "lighten-2": #FFFFFF, "lighten-1": #FFFFFF, "darken-1": #FFFFFF, "darken-2": #FFFFFF, "darken-3": #FFFFFF, "darken-4": #FFFFFF, "accent-1": #000000, "accent-2": #000000, "accent-3": #000000, "accent-4": #FFFFFF), "green": ("base": #FFFFFF, "lighten-5": #000000, "lighten-4": #000000, "lighten-3": #000000, "lighten-2": #000000, "lighten-1": #FFFFFF, "darken-1": #FFFFFF, "darken-2": #FFFFFF, "darken-3": #FFFFFF, "darken-4": #FFFFFF, "accent-1": #000000, "accent-2": #000000, "accent-3": #000000, "accent-4": #000000), "light-green": ("base": #000000, "lighten-5": #000000, "lighten-4": #000000, "lighten-3": #000000, "lighten-2": #000000, "lighten-1": #000000, "darken-1": #FFFFFF, "darken-2": #FFFFFF, "darken-3": #FFFFFF, "darken-4": #FFFFFF, "accent-1": #000000, "accent-2": #000000, "accent-3": #000000, "accent-4": #000000), "lime": ("base": #000000, "lighten-5": #000000, "lighten-4": #000000, "lighten-3": #000000, "lighten-2": #000000, "lighten-1": #000000, "darken-1": #000000, "darken-2": #000000, "darken-3": #FFFFFF, "darken-4": #FFFFFF, "accent-1": #000000, "accent-2": #000000, "accent-3": #000000, "accent-4": #000000), "yellow": ("base": #000000, "lighten-5": #000000, "lighten-4": #000000, "lighten-3": #000000, "lighten-2": #000000, "lighten-1": #000000, "darken-1": #000000, "darken-2": #000000, "darken-3": #000000, "darken-4": #FFFFFF, "accent-1": #000000, "accent-2": #000000, "accent-3": #000000, "accent-4": #000000), "amber": ("base": #000000, "lighten-5": #000000, "lighten-4": #000000, "lighten-3": #000000, "lighten-2": #000000, "lighten-1": #000000, "darken-1": #000000, "darken-2": #000000, "darken-3": #000000, "darken-4": #FFFFFF, "accent-1": #000000, "accent-2": #000000, "accent-3": #000000, "accent-4": #000000), "orange": ("base": #000000, "lighten-5": #000000, "lighten-4": #000000, "lighten-3": #000000, "lighten-2": #000000, "lighten-1": #000000, "darken-1": #FFFFFF, "darken-2": #FFFFFF, "darken-3": #FFFFFF, "darken-4": #FFFFFF, "accent-1": #000000, "accent-2": #000000, "accent-3": #000000, "accent-4": #FFFFFF), "deep-orange": ("base": #FFFFFF, "lighten-5": #000000, "lighten-4": #000000, "lighten-3": #000000, "lighten-2": #000000, "lighten-1": #FFFFFF, "darken-1": #FFFFFF, "darken-2": #FFFFFF, "darken-3": #FFFFFF, "darken-4": #FFFFFF, "accent-1": #000000, "accent-2": #FFFFFF, "accent-3": #FFFFFF, "accent-4": #FFFFFF), "brown": ("base": #FFFFFF, "lighten-5": #000000, "lighten-4": #000000, "lighten-3": #000000, "lighten-2": #FFFFFF, "lighten-1": #FFFFFF, "darken-1": #FFFFFF, "darken-2": #FFFFFF, "darken-3": #FFFFFF, "darken-4": #FFFFFF), "blue-grey": ("base": #FFFFFF, "lighten-5": #000000, "lighten-4": #000000, "lighten-3": #000000, "lighten-2": #FFFFFF, "lighten-1": #FFFFFF, "darken-1": #FFFFFF, "darken-2": #FFFFFF, "darken-3": #FFFFFF, "darken-4": #FFFFFF), "grey": ("base": #FFFFFF, "lighten-5": #000000, "lighten-4": #000000, "lighten-3": #000000, "lighten-2": #000000, "lighten-1": #000000, "darken-1": #FFFFFF, "darken-2": #FFFFFF, "darken-3": #FFFFFF, "darken-4": #FFFFFF), "shades": ("black": #FFFFFF, "white": #000000, "transparent": currentColor))
+shadow-key-umbra-opacity: var(--v-shadow-key-umbra-opacity, rgba(0, 0, 0, 0.2))
+shadow-key-penumbra-opacity: var(--v-shadow-key-penumbra-opacity, rgba(0, 0, 0, 0.14))
+shadow-key-ambient-opacity: var(--v-shadow-key-ambient-opacity, rgba(0, 0, 0, 0.12))
+shadow-key-umbra: (0: 0px 0px 0px 0px var(--v-shadow-key-umbra-opacity, rgba(0, 0, 0, 0.2)), 1: 0px 2px 1px -1px var(--v-shadow-key-umbra-opacity, rgba(0, 0, 0, 0.2)), 2: 0px 3px 1px -2px var(--v-shadow-key-umbra-opacity, rgba(0, 0, 0, 0.2)), 3: 0px 3px 3px -2px var(--v-shadow-key-umbra-opacity, rgba(0, 0, 0, 0.2)), 4: 0px 2px 4px -1px var(--v-shadow-key-umbra-opacity, rgba(0, 0, 0, 0.2)), 5: 0px 3px 5px -1px var(--v-shadow-key-umbra-opacity, rgba(0, 0, 0, 0.2)), 6: 0px 3px 5px -1px var(--v-shadow-key-umbra-opacity, rgba(0, 0, 0, 0.2)), 7: 0px 4px 5px -2px var(--v-shadow-key-umbra-opacity, rgba(0, 0, 0, 0.2)), 8: 0px 5px 5px -3px var(--v-shadow-key-umbra-opacity, rgba(0, 0, 0, 0.2)), 9: 0px 5px 6px -3px var(--v-shadow-key-umbra-opacity, rgba(0, 0, 0, 0.2)), 10: 0px 6px 6px -3px var(--v-shadow-key-umbra-opacity, rgba(0, 0, 0, 0.2)), 11: 0px 6px 7px -4px var(--v-shadow-key-umbra-opacity, rgba(0, 0, 0, 0.2)), 12: 0px 7px 8px -4px var(--v-shadow-key-umbra-opacity, rgba(0, 0, 0, 0.2)), 13: 0px 7px 8px -4px var(--v-shadow-key-umbra-opacity, rgba(0, 0, 0, 0.2)), 14: 0px 7px 9px -4px var(--v-shadow-key-umbra-opacity, rgba(0, 0, 0, 0.2)), 15: 0px 8px 9px -5px var(--v-shadow-key-umbra-opacity, rgba(0, 0, 0, 0.2)), 16: 0px 8px 10px -5px var(--v-shadow-key-umbra-opacity, rgba(0, 0, 0, 0.2)), 17: 0px 8px 11px -5px var(--v-shadow-key-umbra-opacity, rgba(0, 0, 0, 0.2)), 18: 0px 9px 11px -5px var(--v-shadow-key-umbra-opacity, rgba(0, 0, 0, 0.2)), 19: 0px 9px 12px -6px var(--v-shadow-key-umbra-opacity, rgba(0, 0, 0, 0.2)), 20: 0px 10px 13px -6px var(--v-shadow-key-umbra-opacity, rgba(0, 0, 0, 0.2)), 21: 0px 10px 13px -6px var(--v-shadow-key-umbra-opacity, rgba(0, 0, 0, 0.2)), 22: 0px 10px 14px -6px var(--v-shadow-key-umbra-opacity, rgba(0, 0, 0, 0.2)), 23: 0px 11px 14px -7px var(--v-shadow-key-umbra-opacity, rgba(0, 0, 0, 0.2)), 24: 0px 11px 15px -7px var(--v-shadow-key-umbra-opacity, rgba(0, 0, 0, 0.2)))
+shadow-key-penumbra: (0: 0px 0px 0px 0px var(--v-shadow-key-penumbra-opacity, rgba(0, 0, 0, 0.14)), 1: 0px 1px 1px 0px var(--v-shadow-key-penumbra-opacity, rgba(0, 0, 0, 0.14)), 2: 0px 2px 2px 0px var(--v-shadow-key-penumbra-opacity, rgba(0, 0, 0, 0.14)), 3: 0px 3px 4px 0px var(--v-shadow-key-penumbra-opacity, rgba(0, 0, 0, 0.14)), 4: 0px 4px 5px 0px var(--v-shadow-key-penumbra-opacity, rgba(0, 0, 0, 0.14)), 5: 0px 5px 8px 0px var(--v-shadow-key-penumbra-opacity, rgba(0, 0, 0, 0.14)), 6: 0px 6px 10px 0px var(--v-shadow-key-penumbra-opacity, rgba(0, 0, 0, 0.14)), 7: 0px 7px 10px 1px var(--v-shadow-key-penumbra-opacity, rgba(0, 0, 0, 0.14)), 8: 0px 8px 10px 1px var(--v-shadow-key-penumbra-opacity, rgba(0, 0, 0, 0.14)), 9: 0px 9px 12px 1px var(--v-shadow-key-penumbra-opacity, rgba(0, 0, 0, 0.14)), 10: 0px 10px 14px 1px var(--v-shadow-key-penumbra-opacity, rgba(0, 0, 0, 0.14)), 11: 0px 11px 15px 1px var(--v-shadow-key-penumbra-opacity, rgba(0, 0, 0, 0.14)), 12: 0px 12px 17px 2px var(--v-shadow-key-penumbra-opacity, rgba(0, 0, 0, 0.14)), 13: 0px 13px 19px 2px var(--v-shadow-key-penumbra-opacity, rgba(0, 0, 0, 0.14)), 14: 0px 14px 21px 2px var(--v-shadow-key-penumbra-opacity, rgba(0, 0, 0, 0.14)), 15: 0px 15px 22px 2px var(--v-shadow-key-penumbra-opacity, rgba(0, 0, 0, 0.14)), 16: 0px 16px 24px 2px var(--v-shadow-key-penumbra-opacity, rgba(0, 0, 0, 0.14)), 17: 0px 17px 26px 2px var(--v-shadow-key-penumbra-opacity, rgba(0, 0, 0, 0.14)), 18: 0px 18px 28px 2px var(--v-shadow-key-penumbra-opacity, rgba(0, 0, 0, 0.14)), 19: 0px 19px 29px 2px var(--v-shadow-key-penumbra-opacity, rgba(0, 0, 0, 0.14)), 20: 0px 20px 31px 3px var(--v-shadow-key-penumbra-opacity, rgba(0, 0, 0, 0.14)), 21: 0px 21px 33px 3px var(--v-shadow-key-penumbra-opacity, rgba(0, 0, 0, 0.14)), 22: 0px 22px 35px 3px var(--v-shadow-key-penumbra-opacity, rgba(0, 0, 0, 0.14)), 23: 0px 23px 36px 3px var(--v-shadow-key-penumbra-opacity, rgba(0, 0, 0, 0.14)), 24: 0px 24px 38px 3px var(--v-shadow-key-penumbra-opacity, rgba(0, 0, 0, 0.14)))
+shadow-key-ambient: (0: 0px 0px 0px 0px var(--v-shadow-key-ambient-opacity, rgba(0, 0, 0, 0.12)), 1: 0px 1px 3px 0px var(--v-shadow-key-ambient-opacity, rgba(0, 0, 0, 0.12)), 2: 0px 1px 5px 0px var(--v-shadow-key-ambient-opacity, rgba(0, 0, 0, 0.12)), 3: 0px 1px 8px 0px var(--v-shadow-key-ambient-opacity, rgba(0, 0, 0, 0.12)), 4: 0px 1px 10px 0px var(--v-shadow-key-ambient-opacity, rgba(0, 0, 0, 0.12)), 5: 0px 1px 14px 0px var(--v-shadow-key-ambient-opacity, rgba(0, 0, 0, 0.12)), 6: 0px 1px 18px 0px var(--v-shadow-key-ambient-opacity, rgba(0, 0, 0, 0.12)), 7: 0px 2px 16px 1px var(--v-shadow-key-ambient-opacity, rgba(0, 0, 0, 0.12)), 8: 0px 3px 14px 2px var(--v-shadow-key-ambient-opacity, rgba(0, 0, 0, 0.12)), 9: 0px 3px 16px 2px var(--v-shadow-key-ambient-opacity, rgba(0, 0, 0, 0.12)), 10: 0px 4px 18px 3px var(--v-shadow-key-ambient-opacity, rgba(0, 0, 0, 0.12)), 11: 0px 4px 20px 3px var(--v-shadow-key-ambient-opacity, rgba(0, 0, 0, 0.12)), 12: 0px 5px 22px 4px var(--v-shadow-key-ambient-opacity, rgba(0, 0, 0, 0.12)), 13: 0px 5px 24px 4px var(--v-shadow-key-ambient-opacity, rgba(0, 0, 0, 0.12)), 14: 0px 5px 26px 4px var(--v-shadow-key-ambient-opacity, rgba(0, 0, 0, 0.12)), 15: 0px 6px 28px 5px var(--v-shadow-key-ambient-opacity, rgba(0, 0, 0, 0.12)), 16: 0px 6px 30px 5px var(--v-shadow-key-ambient-opacity, rgba(0, 0, 0, 0.12)), 17: 0px 6px 32px 5px var(--v-shadow-key-ambient-opacity, rgba(0, 0, 0, 0.12)), 18: 0px 7px 34px 6px var(--v-shadow-key-ambient-opacity, rgba(0, 0, 0, 0.12)), 19: 0px 7px 36px 6px var(--v-shadow-key-ambient-opacity, rgba(0, 0, 0, 0.12)), 20: 0px 8px 38px 7px var(--v-shadow-key-ambient-opacity, rgba(0, 0, 0, 0.12)), 21: 0px 8px 40px 7px var(--v-shadow-key-ambient-opacity, rgba(0, 0, 0, 0.12)), 22: 0px 8px 42px 7px var(--v-shadow-key-ambient-opacity, rgba(0, 0, 0, 0.12)), 23: 0px 9px 44px 8px var(--v-shadow-key-ambient-opacity, rgba(0, 0, 0, 0.12)), 24: 0px 9px 46px 8px var(--v-shadow-key-ambient-opacity, rgba(0, 0, 0, 0.12)))
+utilities: ("overflow": (property: overflow, values: auto hidden visible scroll), "overflow-x": (property: overflow-x, values: auto hidden scroll), "overflow-y": (property: overflow-y, values: auto hidden scroll), "display": (responsive: true, print: true, property: display, class: d, values: none inline inline-block block table table-row table-cell flex inline-flex), "float": (responsive: true, print: true, property: float, class: float, values: none left right), "float:rtl": (responsive: true, print: true, property: float, class: float, values: (end: left, start: right)), "float:ltr": (responsive: true, print: true, property: float, class: float, values: (end: right, start: left)), "flex": (responsive: true, property: flex, values: (fill: 1 1 auto, "1-1": 1 1 auto, "1-0": 1 0 auto, "0-1": 0 1 auto, "0-0": 0 0 auto, "1-1-100": 1 1 100%, "1-0-100": 1 0 100%, "0-1-100": 0 1 100%, "0-0-100": 0 0 100%, "1-1-0": 1 1 0, "1-0-0": 1 0 0, "0-1-0": 0 1 0, "0-0-0": 0 0 0)), "flex-direction": (responsive: true, property: flex-direction, class: flex, values: row column row-reverse column-reverse), "flex-grow": (responsive: true, property: flex-grow, class: flex, values: (grow-0: 0, grow-1: 1)), "flex-shrink": (responsive: true, property: flex-shrink, class: flex, values: (shrink-0: 0, shrink-1: 1)), "flex-wrap": (responsive: true, property: flex-wrap, class: flex, values: wrap nowrap wrap-reverse), "justify-content": (responsive: true, property: justify-content, class: justify, values: (start: flex-start, end: flex-end, center: center, space-between: space-between, space-around: space-around, space-evenly: space-evenly)), "align-items": (responsive: true, property: align-items, class: align, values: (start: flex-start, end: flex-end, center: center, baseline: baseline, stretch: stretch)), "align-content": (responsive: true, property: align-content, values: (start: flex-start, end: flex-end, center: center, space-between: space-between, space-around: space-around, space-evenly: space-evenly, stretch: stretch)), "align-self": (responsive: true, property: align-self, values: (auto: auto, start: flex-start, end: flex-end, center: center, baseline: baseline, stretch: stretch)), "order": (responsive: true, property: order, values: (first: -1, 0: 0, 1: 1, 2: 2, 3: 3, 4: 4, 5: 5, 6: 6, 7: 7, 8: 8, 9: 9, 10: 10, 11: 11, 12: 12, last: 13)), "gap": (responsive: true, property: gap, class: ga, values: (0: 0px, 1: 4px, 2: 8px, 3: 12px, 4: 16px, 5: 20px, 6: 24px, 7: 28px, 8: 32px, 9: 36px, 10: 40px, 11: 44px, 12: 48px, 13: 52px, 14: 56px, 15: 60px, 16: 64px, auto: auto)), "gap-row": (responsive: true, property: row-gap, class: gr, values: (0: 0px, 1: 4px, 2: 8px, 3: 12px, 4: 16px, 5: 20px, 6: 24px, 7: 28px, 8: 32px, 9: 36px, 10: 40px, 11: 44px, 12: 48px, 13: 52px, 14: 56px, 15: 60px, 16: 64px, auto: auto)), "gap-column": (responsive: true, property: column-gap, class: gc, values: (0: 0px, 1: 4px, 2: 8px, 3: 12px, 4: 16px, 5: 20px, 6: 24px, 7: 28px, 8: 32px, 9: 36px, 10: 40px, 11: 44px, 12: 48px, 13: 52px, 14: 56px, 15: 60px, 16: 64px, auto: auto)), "margin": (responsive: true, property: margin, class: ma, values: (0: 0px, 1: 4px, 2: 8px, 3: 12px, 4: 16px, 5: 20px, 6: 24px, 7: 28px, 8: 32px, 9: 36px, 10: 40px, 11: 44px, 12: 48px, 13: 52px, 14: 56px, 15: 60px, 16: 64px, auto: auto)), "margin-x": (responsive: true, property: margin-right margin-left, class: mx, values: (0: 0px, 1: 4px, 2: 8px, 3: 12px, 4: 16px, 5: 20px, 6: 24px, 7: 28px, 8: 32px, 9: 36px, 10: 40px, 11: 44px, 12: 48px, 13: 52px, 14: 56px, 15: 60px, 16: 64px, auto: auto)), "margin-y": (responsive: true, property: margin-top margin-bottom, class: my, values: (0: 0px, 1: 4px, 2: 8px, 3: 12px, 4: 16px, 5: 20px, 6: 24px, 7: 28px, 8: 32px, 9: 36px, 10: 40px, 11: 44px, 12: 48px, 13: 52px, 14: 56px, 15: 60px, 16: 64px, auto: auto)), "margin-top": (responsive: true, property: margin-top, class: mt, values: (0: 0px, 1: 4px, 2: 8px, 3: 12px, 4: 16px, 5: 20px, 6: 24px, 7: 28px, 8: 32px, 9: 36px, 10: 40px, 11: 44px, 12: 48px, 13: 52px, 14: 56px, 15: 60px, 16: 64px, auto: auto)), "margin-right": (responsive: true, property: margin-right, class: mr, values: (0: 0px, 1: 4px, 2: 8px, 3: 12px, 4: 16px, 5: 20px, 6: 24px, 7: 28px, 8: 32px, 9: 36px, 10: 40px, 11: 44px, 12: 48px, 13: 52px, 14: 56px, 15: 60px, 16: 64px, auto: auto)), "margin-bottom": (responsive: true, property: margin-bottom, class: mb, values: (0: 0px, 1: 4px, 2: 8px, 3: 12px, 4: 16px, 5: 20px, 6: 24px, 7: 28px, 8: 32px, 9: 36px, 10: 40px, 11: 44px, 12: 48px, 13: 52px, 14: 56px, 15: 60px, 16: 64px, auto: auto)), "margin-left": (responsive: true, property: margin-left, class: ml, values: (0: 0px, 1: 4px, 2: 8px, 3: 12px, 4: 16px, 5: 20px, 6: 24px, 7: 28px, 8: 32px, 9: 36px, 10: 40px, 11: 44px, 12: 48px, 13: 52px, 14: 56px, 15: 60px, 16: 64px, auto: auto)), "margin-start": (responsive: true, property: margin-inline-start, class: ms, values: (0: 0px, 1: 4px, 2: 8px, 3: 12px, 4: 16px, 5: 20px, 6: 24px, 7: 28px, 8: 32px, 9: 36px, 10: 40px, 11: 44px, 12: 48px, 13: 52px, 14: 56px, 15: 60px, 16: 64px, auto: auto)), "margin-end": (responsive: true, property: margin-inline-end, class: me, values: (0: 0px, 1: 4px, 2: 8px, 3: 12px, 4: 16px, 5: 20px, 6: 24px, 7: 28px, 8: 32px, 9: 36px, 10: 40px, 11: 44px, 12: 48px, 13: 52px, 14: 56px, 15: 60px, 16: 64px, auto: auto)), "negative-margin": (responsive: true, property: margin, class: ma, values: ("n1": -4px, "n2": -8px, "n3": -12px, "n4": -16px, "n5": -20px, "n6": -24px, "n7": -28px, "n8": -32px, "n9": -36px, "n10": -40px, "n11": -44px, "n12": -48px, "n13": -52px, "n14": -56px, "n15": -60px, "n16": -64px)), "negative-margin-x": (responsive: true, property: margin-right margin-left, class: mx, values: ("n1": -4px, "n2": -8px, "n3": -12px, "n4": -16px, "n5": -20px, "n6": -24px, "n7": -28px, "n8": -32px, "n9": -36px, "n10": -40px, "n11": -44px, "n12": -48px, "n13": -52px, "n14": -56px, "n15": -60px, "n16": -64px)), "negative-margin-y": (responsive: true, property: margin-top margin-bottom, class: my, values: ("n1": -4px, "n2": -8px, "n3": -12px, "n4": -16px, "n5": -20px, "n6": -24px, "n7": -28px, "n8": -32px, "n9": -36px, "n10": -40px, "n11": -44px, "n12": -48px, "n13": -52px, "n14": -56px, "n15": -60px, "n16": -64px)), "negative-margin-top": (responsive: true, property: margin-top, class: mt, values: ("n1": -4px, "n2": -8px, "n3": -12px, "n4": -16px, "n5": -20px, "n6": -24px, "n7": -28px, "n8": -32px, "n9": -36px, "n10": -40px, "n11": -44px, "n12": -48px, "n13": -52px, "n14": -56px, "n15": -60px, "n16": -64px)), "negative-margin-right": (responsive: true, property: margin-right, class: mr, values: ("n1": -4px, "n2": -8px, "n3": -12px, "n4": -16px, "n5": -20px, "n6": -24px, "n7": -28px, "n8": -32px, "n9": -36px, "n10": -40px, "n11": -44px, "n12": -48px, "n13": -52px, "n14": -56px, "n15": -60px, "n16": -64px)), "negative-margin-bottom": (responsive: true, property: margin-bottom, class: mb, values: ("n1": -4px, "n2": -8px, "n3": -12px, "n4": -16px, "n5": -20px, "n6": -24px, "n7": -28px, "n8": -32px, "n9": -36px, "n10": -40px, "n11": -44px, "n12": -48px, "n13": -52px, "n14": -56px, "n15": -60px, "n16": -64px)), "negative-margin-left": (responsive: true, property: margin-left, class: ml, values: ("n1": -4px, "n2": -8px, "n3": -12px, "n4": -16px, "n5": -20px, "n6": -24px, "n7": -28px, "n8": -32px, "n9": -36px, "n10": -40px, "n11": -44px, "n12": -48px, "n13": -52px, "n14": -56px, "n15": -60px, "n16": -64px)), "negative-margin-start": (responsive: true, property: margin-inline-start, class: ms, values: ("n1": -4px, "n2": -8px, "n3": -12px, "n4": -16px, "n5": -20px, "n6": -24px, "n7": -28px, "n8": -32px, "n9": -36px, "n10": -40px, "n11": -44px, "n12": -48px, "n13": -52px, "n14": -56px, "n15": -60px, "n16": -64px)), "negative-margin-end": (responsive: true, property: margin-inline-end, class: me, values: ("n1": -4px, "n2": -8px, "n3": -12px, "n4": -16px, "n5": -20px, "n6": -24px, "n7": -28px, "n8": -32px, "n9": -36px, "n10": -40px, "n11": -44px, "n12": -48px, "n13": -52px, "n14": -56px, "n15": -60px, "n16": -64px)), "padding": (responsive: true, property: padding, class: pa, values: (0: 0px, 1: 4px, 2: 8px, 3: 12px, 4: 16px, 5: 20px, 6: 24px, 7: 28px, 8: 32px, 9: 36px, 10: 40px, 11: 44px, 12: 48px, 13: 52px, 14: 56px, 15: 60px, 16: 64px)), "padding-x": (responsive: true, property: padding-right padding-left, class: px, values: (0: 0px, 1: 4px, 2: 8px, 3: 12px, 4: 16px, 5: 20px, 6: 24px, 7: 28px, 8: 32px, 9: 36px, 10: 40px, 11: 44px, 12: 48px, 13: 52px, 14: 56px, 15: 60px, 16: 64px)), "padding-y": (responsive: true, property: padding-top padding-bottom, class: py, values: (0: 0px, 1: 4px, 2: 8px, 3: 12px, 4: 16px, 5: 20px, 6: 24px, 7: 28px, 8: 32px, 9: 36px, 10: 40px, 11: 44px, 12: 48px, 13: 52px, 14: 56px, 15: 60px, 16: 64px)), "padding-top": (responsive: true, property: padding-top, class: pt, values: (0: 0px, 1: 4px, 2: 8px, 3: 12px, 4: 16px, 5: 20px, 6: 24px, 7: 28px, 8: 32px, 9: 36px, 10: 40px, 11: 44px, 12: 48px, 13: 52px, 14: 56px, 15: 60px, 16: 64px)), "padding-right": (responsive: true, property: padding-right, class: pr, values: (0: 0px, 1: 4px, 2: 8px, 3: 12px, 4: 16px, 5: 20px, 6: 24px, 7: 28px, 8: 32px, 9: 36px, 10: 40px, 11: 44px, 12: 48px, 13: 52px, 14: 56px, 15: 60px, 16: 64px)), "padding-bottom": (responsive: true, property: padding-bottom, class: pb, values: (0: 0px, 1: 4px, 2: 8px, 3: 12px, 4: 16px, 5: 20px, 6: 24px, 7: 28px, 8: 32px, 9: 36px, 10: 40px, 11: 44px, 12: 48px, 13: 52px, 14: 56px, 15: 60px, 16: 64px)), "padding-left": (responsive: true, property: padding-left, class: pl, values: (0: 0px, 1: 4px, 2: 8px, 3: 12px, 4: 16px, 5: 20px, 6: 24px, 7: 28px, 8: 32px, 9: 36px, 10: 40px, 11: 44px, 12: 48px, 13: 52px, 14: 56px, 15: 60px, 16: 64px)), "padding-start": (responsive: true, property: padding-inline-start, class: ps, values: (0: 0px, 1: 4px, 2: 8px, 3: 12px, 4: 16px, 5: 20px, 6: 24px, 7: 28px, 8: 32px, 9: 36px, 10: 40px, 11: 44px, 12: 48px, 13: 52px, 14: 56px, 15: 60px, 16: 64px)), "padding-end": (responsive: true, property: padding-inline-end, class: pe, values: (0: 0px, 1: 4px, 2: 8px, 3: 12px, 4: 16px, 5: 20px, 6: 24px, 7: 28px, 8: 32px, 9: 36px, 10: 40px, 11: 44px, 12: 48px, 13: 52px, 14: 56px, 15: 60px, 16: 64px)), "rounded": (property: border-radius, class: rounded, values: (0: 0, "sm": 4px, null: 8px, "lg": 16px, "xl": 48px, "pill": 9999px, "circle": 50%, "shaped": 48px 0)), "rounded-top": (property: border-top-left-radius border-top-right-radius, class: rounded-t, values: (0: 0, "sm": 4px, null: 8px, "lg": 16px, "xl": 48px, "pill": 9999px, "circle": 50%, "shaped": 48px 0)), "rounded-end": (property: (ltr: border-top-right-radius border-bottom-right-radius, rtl: border-top-left-radius border-bottom-left-radius), class: rounded-e, values: (0: 0, "sm": 4px, null: 8px, "lg": 16px, "xl": 48px, "pill": 9999px, "circle": 50%, "shaped": 48px 0)), "rounded-bottom": (property: border-bottom-left-radius border-bottom-right-radius, class: rounded-b, values: (0: 0, "sm": 4px, null: 8px, "lg": 16px, "xl": 48px, "pill": 9999px, "circle": 50%, "shaped": 48px 0)), "rounded-start": (property: (ltr: border-top-left-radius border-bottom-left-radius, rtl: border-top-right-radius border-bottom-right-radius), class: rounded-s, values: (0: 0, "sm": 4px, null: 8px, "lg": 16px, "xl": 48px, "pill": 9999px, "circle": 50%, "shaped": 48px 0)), "rounded-top-start": (property: (ltr: border-top-left-radius, rtl: border-top-right-radius), class: rounded-ts, values: (0: 0, "sm": 4px, null: 8px, "lg": 16px, "xl": 48px, "pill": 9999px, "circle": 50%, "shaped": 48px 0)), "rounded-top-end": (property: (ltr: border-top-right-radius, rtl: border-top-left-radius), class: rounded-te, values: (0: 0, "sm": 4px, null: 8px, "lg": 16px, "xl": 48px, "pill": 9999px, "circle": 50%, "shaped": 48px 0)), "rounded-bottom-end": (property: (ltr: border-bottom-right-radius, rtl: border-bottom-left-radius), class: rounded-be, values: (0: 0, "sm": 4px, null: 8px, "lg": 16px, "xl": 48px, "pill": 9999px, "circle": 50%, "shaped": 48px 0)), "rounded-bottom-start": (property: (ltr: border-bottom-left-radius, rtl: border-bottom-right-radius), class: rounded-bs, values: (0: 0, "sm": 4px, null: 8px, "lg": 16px, "xl": 48px, "pill": 9999px, "circle": 50%, "shaped": 48px 0)), "border": (property: border-width border-style border-color, class: border, values: (0: 0 solid rgba(var(--v-border-color), var(--v-border-opacity)), null: thin solid rgba(var(--v-border-color), var(--v-border-opacity)), thin: thin solid rgba(var(--v-border-color), var(--v-border-opacity)), sm: 1px solid rgba(var(--v-border-color), var(--v-border-opacity)), md: 2px solid rgba(var(--v-border-color), var(--v-border-opacity)), lg: 4px solid rgba(var(--v-border-color), var(--v-border-opacity)), xl: 8px solid rgba(var(--v-border-color), var(--v-border-opacity)))), "border-current": (property: border-color, class: border, values: (current: currentColor)), "border-opacity": (property: --v-border-opacity, class: border-opacity, values: (0: 0, null: 0.12, 25: 0.25, 50: 0.5, 75: 0.75, 100: 1)), "border-top": (property: border-block-start-width border-block-start-style border-block-start-color, class: border-t, values: (0: 0 solid rgba(var(--v-border-color), var(--v-border-opacity)), null: thin solid rgba(var(--v-border-color), var(--v-border-opacity)), thin: thin solid rgba(var(--v-border-color), var(--v-border-opacity)), sm: 1px solid rgba(var(--v-border-color), var(--v-border-opacity)), md: 2px solid rgba(var(--v-border-color), var(--v-border-opacity)), lg: 4px solid rgba(var(--v-border-color), var(--v-border-opacity)), xl: 8px solid rgba(var(--v-border-color), var(--v-border-opacity)))), "border-end": (property: border-inline-end-width border-inline-end-style border-inline-end-color, class: border-e, values: (0: 0 solid rgba(var(--v-border-color), var(--v-border-opacity)), null: thin solid rgba(var(--v-border-color), var(--v-border-opacity)), thin: thin solid rgba(var(--v-border-color), var(--v-border-opacity)), sm: 1px solid rgba(var(--v-border-color), var(--v-border-opacity)), md: 2px solid rgba(var(--v-border-color), var(--v-border-opacity)), lg: 4px solid rgba(var(--v-border-color), var(--v-border-opacity)), xl: 8px solid rgba(var(--v-border-color), var(--v-border-opacity)))), "border-bottom": (property: border-block-end-width border-block-end-style border-block-end-color, class: border-b, values: (0: 0 solid rgba(var(--v-border-color), var(--v-border-opacity)), null: thin solid rgba(var(--v-border-color), var(--v-border-opacity)), thin: thin solid rgba(var(--v-border-color), var(--v-border-opacity)), sm: 1px solid rgba(var(--v-border-color), var(--v-border-opacity)), md: 2px solid rgba(var(--v-border-color), var(--v-border-opacity)), lg: 4px solid rgba(var(--v-border-color), var(--v-border-opacity)), xl: 8px solid rgba(var(--v-border-color), var(--v-border-opacity)))), "border-start": (property: border-inline-start-width border-inline-start-style border-inline-start-color, class: border-s, values: (0: 0 solid rgba(var(--v-border-color), var(--v-border-opacity)), null: thin solid rgba(var(--v-border-color), var(--v-border-opacity)), thin: thin solid rgba(var(--v-border-color), var(--v-border-opacity)), sm: 1px solid rgba(var(--v-border-color), var(--v-border-opacity)), md: 2px solid rgba(var(--v-border-color), var(--v-border-opacity)), lg: 4px solid rgba(var(--v-border-color), var(--v-border-opacity)), xl: 8px solid rgba(var(--v-border-color), var(--v-border-opacity)))), "border-style": (property: border-style, class: border, values: solid dashed dotted double none), "text-align": (responsive: true, property: text-align, class: text, values: left right center justify start end), "text-decoration": (property: text-decoration, class: text-decoration, values: line-through none overline underline), "white-space": (property: white-space, class: text, values: (wrap: normal, no-wrap: nowrap, pre: pre, pre-line: pre-line, pre-wrap: pre-wrap)), "overflow-wrap": (property: overflow-wrap word-break, class: text, values: (break: break-word)), "opacity": (property: opacity, class: opacity, values: (hover: var(--v-hover-opacity), focus: var(--v-focus-opacity), selected: var(--v-selected-opacity), activated: var(--v-activated-opacity), pressed: var(--v-pressed-opacity), dragged: var(--v-dragged-opacity), 0: 0, 10: 0.1, 20: 0.2, 30: 0.3, 40: 0.4, 50: 0.5, 60: 0.6, 70: 0.7, 80: 0.8, 90: 0.9, 100: 1)), "text-opacity": (property: color, class: text, values: (high-emphasis: rgba(var(--v-theme-on-background), var(--v-high-emphasis-opacity)), medium-emphasis: rgba(var(--v-theme-on-background), var(--v-medium-emphasis-opacity)), disabled: rgba(var(--v-theme-on-background), var(--v-disabled-opacity)))), "text-overflow": (property: white-space overflow text-overflow, class: text, values: (truncate: nowrap hidden ellipsis)), "typography": (responsive: true, property: (font-size, font-weight, line-height, letter-spacing, font-family, text-transform), class: text, unimportant: (font-family, font-weight, line-height), values: (h1: (6rem, 300, 1, -0.015625em, ("Figtree Variable", "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif), none), h2: (3.75rem, 300, 1, -0.0083333333em, ("Figtree Variable", "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif), none), h3: (3rem, 400, 1.05, normal, ("Figtree Variable", "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif), none), h4: (2.125rem, 400, 1.175, 0.0073529412em, ("Figtree Variable", "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif), none), h5: (1.5rem, 400, 1.333, normal, ("Figtree Variable", "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif), none), h6: (1.25rem, 500, 1.6, 0.0125em, ("Figtree Variable", "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif), none), subtitle-1: (1rem, normal, 1.75, 0.009375em, ("Figtree Variable", "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif), none), subtitle-2: (0.875rem, 500, 1.6, 0.0071428571em, ("Figtree Variable", "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif), none), body-1: (1rem, 400, 1.5, 0.03125em, ("Figtree Variable", "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif), none), body-2: (0.875rem, 400, 1.425, 0.0178571429em, ("Figtree Variable", "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif), none), button: (0.875rem, 500, 2.6, 0.0892857143em, ("Figtree Variable", "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif), uppercase), caption: (0.75rem, 400, 1.667, 0.0333333333em, ("Figtree Variable", "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif), none), overline: (0.75rem, 500, 2.667, 0.1666666667em, ("Figtree Variable", "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif), uppercase))), "text-transform": (property: text-transform, class: text, values: none capitalize lowercase uppercase), "font-weight": (property: font-weight, class: font-weight, values: ("thin": 100, "light": 300, "regular": 400, "medium": 500, "bold": 700, "black": 900)), "font-italic": (property: font-style, class: font, values: italic), "text-mono": (property: font-family, class: text, values: (mono: monospace)), "position": (property: position, class: position, values: static relative fixed absolute sticky), "top": (property: top, class: top, values: 0), "right": (property: right, class: right, values: 0), "bottom": (property: bottom, class: bottom, values: 0), "left": (property: left, class: left, values: 0), "cursor": (property: cursor, class: cursor, values: auto default pointer wait text move help not-allowed progress grab grabbing none), "fill-height": (property: height, class: fill, values: (height: 100%)), "height": (property: height, responsive: true, class: h, values: (auto: auto, screen: 100vh, 0: 0, 25: 25%, 50: 50%, 75: 75%, 100: 100%)), "height-screen": (property: height, class: h, values: (screen: 100dvh)), "width": (property: width, responsive: true, class: w, values: (auto: auto, 0: 0, 25: 25%, 33: 33%, 50: 50%, 66: 66%, 75: 75%, 100: 100%)))
+alert-background: rgb(var(--v-theme-surface-light))
+alert-border-color: currentColor
+alert-border-opacity: 0.38
+alert-border-radius: 8px
+alert-border-style: solid
+alert-border-thin-width: 8px
+alert-border-width: 0
+alert-color: rgba(var(--v-theme-on-surface-light), var(--v-high-emphasis-opacity))
+alert-density: ("default": 0, "comfortable": -1, "compact": -2)
+alert-elevation: 1
+alert-padding: 16px
+alert-plain-opacity: 0.62
+alert-plain-transition: 0.2s opacity cubic-bezier(0.4, 0, 0.2, 1)
+alert-positions: absolute fixed sticky
+alert-prepend-margin-inline-end: 16px
+alert-prepend-icon-size: 1.75rem
+alert-append-margin-inline-start: 16px
+alert-append-close-margin-inline-start: 16px
+alert-title-font-size: 1.25rem
+alert-title-font-weight: 500
+alert-title-hyphens: auto
+alert-title-letter-spacing: 0.0125em
+alert-title-line-height: 1.75rem
+alert-title-overflow-wrap: normal
+alert-title-text-transform: none
+alert-title-word-break: normal
+alert-title-word-wrap: break-word
+alert-text-line-height: 1.35
+alert-border: currentColor, solid, 0, 8px
+alert-variants: rgb(var(--v-theme-surface-light)), rgba(var(--v-theme-on-surface-light), var(--v-high-emphasis-opacity)), 1, 0.62, "v-alert"
+application-background: rgb(var(--v-theme-background))
+application-color: rgba(var(--v-theme-on-background), var(--v-high-emphasis-opacity))
+app-bar-background: rgb(var(--v-theme-surface))
+app-bar-border-color: rgba(var(--v-border-color), var(--v-border-opacity))
+app-bar-border-radius: null
+app-bar-border-style: solid
+app-bar-border-thin-width: 0 0 thin
+app-bar-border-width: 0
+app-bar-collapsed-border-radius: 24px
+app-bar-collapsed-max-width: 112px
+app-bar-color: rgba(var(--v-theme-on-surface), var(--v-high-emphasis-opacity))
+app-bar-density-comfortable-padding: 4px
+app-bar-density-compact-padding: 0
+app-bar-density-default-padding: 8px
+app-bar-elevation: 4
+app-bar-flat-elevation: 0
+app-bar-image-height: inherit
+app-bar-image-object-fit: cover
+app-bar-image-width: inherit
+app-bar-padding-end: 4px
+app-bar-padding-start: 4px
+app-bar-prominent-height: 128px
+app-bar-rounded-border-radius: 8px
+app-bar-scrolled-title-padding-bottom: 9px
+app-bar-shaped-border-radius: 48px null
+app-bar-title-font-size: 1.5rem
+app-bar-title-padding: 6px 20px
+app-bar-transition: 0.2s cubic-bezier(0.4, 0, 0.2, 1)
+app-bar-border: rgba(var(--v-border-color), var(--v-border-opacity)), solid, 0, 0 0 thin
+app-bar-theme: rgb(var(--v-theme-surface)), rgba(var(--v-theme-on-surface), var(--v-high-emphasis-opacity))
+input-density: ("default": 0, "comfortable": -2, "compact": -4)
+input-control-height: 56px
+input-flex: 1 1 auto
+input-font-size: 1rem
+input-font-weight: 400
+input-line-height: 1.5
+input-chips-margin-top: null
+input-chips-margin-bottom: null
+input-details-font-size: 0.75rem
+input-details-font-weight: 400
+input-details-letter-spacing: 0.0333333333em
+input-details-line-height: normal
+input-details-min-height: 22px
+input-details-padding-above: 6px
+input-details-transition: 150ms cubic-bezier(0.4, 0, 0.2, 1)
+input-affix-margin-inside: 16px
+autocomplete-content-border-radius: 4px
+autocomplete-content-elevation: 4
+autocomplete-focused-input: 64px
+autocomplete-input-buffer: 2px
+autocomplete-line-height: 1.75
+autocomplete-selection-gap: 2px
+autocomplete-transition: 0.2s cubic-bezier(0.4, 0, 0.2, 1)
+autocomplete-chips-control-min-height: 64px
+autocomplete-chips-margin-top: null
+autocomplete-chips-margin-bottom: null
+avatar-background: var(--v-theme-surface)
+avatar-border-radius: 50%
+avatar-border-color: rgba(var(--v-border-color), var(--v-border-opacity))
+avatar-border-style: solid
+avatar-border-thin-width: thin
+avatar-border-width: 0
+avatar-color: rgba(var(--v-theme-on-surface), var(--v-medium-emphasis-opacity))
+avatar-density: ("default": 0, "comfortable": -1, "compact": -2)
+avatar-elevation: 1
+avatar-height: 40px
+avatar-line-height: normal
+avatar-plain-opacity: 0.62
+avatar-rounded-border-radius: 8px
+avatar-vertical-align: middle
+avatar-width: 40px
+avatar-margin-end: 8px
+avatar-margin-start: 8px
+avatar-sizes: ("height": 40px, "width": 40px)
+avatar-border: rgba(var(--v-border-color), var(--v-border-opacity)), solid, 0, thin
+avatar-variants: var(--v-theme-surface), rgba(var(--v-theme-on-surface), var(--v-medium-emphasis-opacity)), 1, 0.62, "v-avatar"
+badge-background: rgb(var(--v-theme-surface-variant))
+badge-color: rgba(var(--v-theme-on-surface-variant), var(--v-high-emphasis-opacity))
+badge-border-color: rgb(var(--v-theme-background))
+badge-border-radius: 10px
+badge-border-style: solid
+badge-border-transform: scale(1.05)
+badge-border-width: 2px
+badge-dot-border-radius: 4.5px
+badge-dot-border-width: 1.5px
+badge-dot-height: 9px
+badge-dot-width: 9px
+badge-font-family: "Figtree Variable", "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif
+badge-font-size: 0.75rem
+badge-font-weight: 500
+badge-height: 1.25rem
+badge-icon-margin: 0 -2px
+badge-icon-padding: 4px 6px
+badge-inline-vertical-align: middle
+badge-line-height: 1
+badge-min-width: 20px
+badge-padding: 4px 6px
+badge-transition: 0.225s cubic-bezier(0.4, 0, 0.2, 1)
+badge-wrapper-margin: 0 4px
+badge-theme: rgb(var(--v-theme-surface-variant)), rgba(var(--v-theme-on-surface-variant), var(--v-high-emphasis-opacity))
+banner-action-margin: 20px
+banner-actions-line-margin-top: 20px
+banner-background: rgb(var(--v-theme-surface))
+banner-border-color: rgba(var(--v-border-color), var(--v-border-opacity))
+banner-border-radius: 0
+banner-border-style: solid
+banner-border-thin-width: thin
+banner-border-width: 0 0 thin 0
+banner-color: rgba(var(--v-theme-on-surface), var(--v-high-emphasis-opacity))
+banner-density: ("default": 0, "comfortable": -1, "compact": -2)
+banner-elevation: 0
+banner-font-size: 0.875rem
+banner-line-height: 1.6
+banner-padding-inline-start: 16px
+banner-padding-inline-end: 8px
+banner-padding: 8px
+banner-positions: absolute fixed sticky
+banner-prepend-margin-end: 24px
+banner-rounded-border-radius: 8px
+banner-stacked-padding-inline-end: 36px
+banner-sticky-top: 0
+banner-sticky-z-index: 1
+banner-text-padding-end: 90px
+banner-width: 100%
+banner-mobile-avatar-margin-end: 16px
+banner-mobile-content-padding-end: 8px
+banner-mobile-padding-end: 8px
+banner-mobile-padding-start: 16px
+banner-border: rgba(var(--v-border-color), var(--v-border-opacity)), solid, 0 0 thin 0, thin
+banner-theme: rgb(var(--v-theme-surface)), rgba(var(--v-theme-on-surface), var(--v-high-emphasis-opacity))
+bottom-navigation-background: rgb(var(--v-theme-surface))
+bottom-navigation-border-color: rgba(var(--v-border-color), var(--v-border-opacity))
+bottom-navigation-border-radius: 0
+bottom-navigation-border-style: solid
+bottom-navigation-border-thin-width: thin
+bottom-navigation-border-width: 0
+bottom-navigation-button-color: rgba(var(--v-theme-on-surface), var(--v-medium-emphasis-opacity))
+bottom-navigation-color: rgba(var(--v-theme-on-surface), var(--v-high-emphasis-opacity))
+bottom-navigation-content-font-size: 0.75rem
+bottom-navigation-elevation: 4
+bottom-navigation-flat-elevation: 0
+bottom-navigation-height: 100%
+bottom-navigation-icon-font-size: 1.5rem
+bottom-navigation-max-width: 168px
+bottom-navigation-min-width: 80px
+bottom-navigation-opacity: var(--v-medium-emphasis-opacity)
+bottom-navigation-shift-content-color: rgba(var(--v-theme-on-surface), 0)
+bottom-navigation-shift-icon-top: 0.5rem
+bottom-navigation-shift-icon-transform: translateY(0.5rem)
+bottom-navigation-text-transform: none
+bottom-navigation-transition: transform, color, 0.2s, 0.1s cubic-bezier(0.4, 0, 0.2, 1)
+bottom-navigation-border: rgba(var(--v-border-color), var(--v-border-opacity)), solid, 0, thin
+bottom-navigation-theme: rgb(var(--v-theme-surface)), rgba(var(--v-theme-on-surface), var(--v-high-emphasis-opacity))
+bottom-sheet-elevation: 12
+bottom-sheet-inset-width: 70%
+bottom-sheet-border-radius: 0
+bottom-sheet-transition-duration: 0.2s
+breadcrumbs-density: ("default": 0, "comfortable": -1, "compact": -2)
+breadcrumbs-divider-padding: 0 8px
+breadcrumbs-item-disabled-opacity: var(--v-disabled-opacity)
+breadcrumbs-item-icon-font-size: 1rem
+breadcrumbs-item-icon-margin-inline-end: 2px
+breadcrumbs-item-icon-margin-inline-start: -4px
+breadcrumbs-item-link-text-decoration: underline
+breadcrumbs-item-padding: 0 4px
+breadcrumbs-line-height: 1.6
+breadcrumbs-padding-y: 16px
+breadcrumbs-padding-x: 12px
+breadcrumbs-rounded-border-radius: 8px
+breadcrumbs-vertical-align: middle
+button-colored-disabled: true
+button-background: rgb(var(--v-theme-surface))
+button-color: rgba(var(--v-theme-on-surface), var(--v-high-emphasis-opacity))
+button-banner-actions-padding: 0 8px
+button-pagination-active-overlay-opacity: var(--v-border-opacity)
+button-pagination-border-radius: 8px
+button-pagination-padding-inline: 5px
+button-pagination-rounded-border-radius: 50%
+button-border-color: rgba(var(--v-border-color), var(--v-border-opacity))
+button-border-radius: 8px
+button-border-style: solid
+button-border-thin-width: thin
+button-border-width: 0
+button-card-actions-padding: 0 8px
+button-content-transition: transform, opacity 0.2s cubic-bezier(0.4, 0, 0.2, 1)
+button-disabled-opacity: 0.26
+button-disabled-overlay: 0.12
+button-elevation: ("default": 2, "hover": 4, "active": 8)
+button-font-size: 0.875rem
+button-font-weight: 500
+button-height: 36px
+button-stacked-height: 72px
+button-stacked-icon-margin: 4px
+button-icon-border-radius: 50%
+button-icon-font-size: 1rem
+button-line-height: normal
+button-loader-size: 1.5em
+button-stacked-line-height: 1.25
+button-plain-opacity: 0.62
+button-padding-ratio: 2.25
+button-stacked-padding-ratio: 4.5
+button-margin-start-multiplier: -9
+button-margin-end-multiplier: 4.5
+button-margin-start: calc(var(--v-btn-height) / -9)
+button-margin-end: calc(var(--v-btn-height) / 4.5)
+button-max-width: 100%
+button-positions: absolute fixed
+button-text-letter-spacing: 0
+button-text-transform: none
+button-transition-property: box-shadow, transform, opacity, background
+button-vertical-align: middle
+button-width-ratio: 1.7777777777777777
+button-snackbar-action-padding: 0 8px
+button-slim-padding: 0 8px
+button-stacked-width-ratio: 1
+button-rounded-border-radius: 48px
+button-white-space: nowrap
+button-density: ("default": 0, "comfortable": -2, "compact": -3)
+button-stacked-density: ("default": 0, "comfortable": -4, "compact": -6)
+button-icon-density: ("default": 3, "comfortable": 0, "compact": -2)
+button-border: rgba(var(--v-border-color), var(--v-border-opacity)), solid, 0, thin
+button-sizes: ("height": 36px, "font-size": 0.875rem, "width-ratio": 1.7777777777777777, "padding-ratio": 2.25)
+button-stacked-sizes: ("height": 72px, "font-size": 0.875rem, "width-ratio": 1, "padding-ratio": 4.5)
+button-variants: rgb(var(--v-theme-surface)), rgba(var(--v-theme-on-surface), var(--v-high-emphasis-opacity)), 2, 0.62, "v-btn"
+btn-group-background: transparent
+btn-group-border-color: rgba(var(--v-border-color), var(--v-border-opacity))
+btn-group-border-radius: 8px
+btn-group-border-style: solid
+btn-group-border-thin-width: thin
+btn-group-border-width: 0
+btn-group-color: rgba(var(--v-theme-on-surface), var(--v-high-emphasis-opacity))
+btn-group-height: 48px
+btn-group-elevation: 0
+btn-group-tile-border-radius: 0
+btn-group-border: rgba(var(--v-border-color), var(--v-border-opacity)), solid, 0, thin
+btn-group-theme: transparent, rgba(var(--v-theme-on-surface), var(--v-high-emphasis-opacity))
+btn-toggle-selected-opacity: var(--v-activated-opacity)
+card-append-padding-inline-start: 0.5rem
+card-background: rgb(var(--v-theme-surface))
+card-border-color: rgba(var(--v-border-color), var(--v-border-opacity))
+card-border-radius: 16px
+card-border-style: solid
+card-border-thin-width: thin
+card-border-width: 0
+card-color: rgba(var(--v-theme-on-surface), var(--v-high-emphasis-opacity))
+card-disabled-opacity: 0.6
+card-elevation: 1
+card-loader-top: 0
+card-loader-bottom: auto
+card-hover-elevation: 8
+card-img-flex: 1 1 auto
+card-item-align-items: center
+card-item-padding: 0.625rem 1rem
+card-overflow-wrap: break-word
+card-padding: 0
+card-plain-opacity: 0.62
+card-positions: absolute fixed
+card-prepend-padding-inline-end: 0.5rem
+card-transition-duration: 0.28s
+card-transition-property: box-shadow, opacity, background
+card-transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1)
+card-actions-flex: none
+card-actions-min-height: 52px
+card-actions-padding: 0.5rem
+button-card-actions-margin: 0.5rem
+card-actions-gap: 0.5rem
+card-header-flex: none
+card-title-comfortable-line-height: 1.75rem
+card-title-compact-line-height: 1.55rem
+card-title-flex: none
+card-title-font-size: 1.25rem
+card-title-font-weight: 500
+card-title-header-padding: 0
+card-title-hyphens: auto
+card-title-letter-spacing: 0.0125em
+card-title-line-height: 1.6
+card-title-overflow-wrap: normal
+card-title-overflow: hidden
+card-title-padding: 0.5rem 1rem
+card-title-text-overflow: ellipsis
+card-title-text-transform: none
+card-title-white-space: nowrap
+card-title-word-break: normal
+card-title-word-wrap: break-word
+card-subtitle-color: rgba(var(--v-theme-on-surface), var(--v-medium-emphasis-opacity))
+card-subtitle-comfortable-line-height: 1.125rem
+card-subtitle-compact-line-height: 1rem
+card-subtitle-flex: none
+card-subtitle-font-size: 0.875rem
+card-subtitle-font-weight: 400
+card-subtitle-header-padding: 0 0 0.25rem
+card-subtitle-letter-spacing: 0.0178571429em
+card-subtitle-line-height: 1.425
+card-subtitle-opacity: var(--v-card-subtitle-opacity, var(--v-medium-emphasis-opacity))
+card-subtitle-overflow: hidden
+card-subtitle-padding: 0 1rem
+card-subtitle-text-overflow: ellipsis
+card-subtitle-text-transform: none
+card-subtitle-white-space: nowrap
+card-text-comfortable-line-height: 1.2rem
+card-text-compact-line-height: 1.15rem
+card-text-flex: 1 1 auto
+card-text-font-size: 0.875rem
+card-text-font-weight: 400
+card-text-opacity: var(--v-card-text-opacity, 1)
+card-text-letter-spacing: 0.0178571429em
+card-text-line-height: 1.425
+card-text-padding: 1rem
+card-text-text-transform: none
+card-border: rgba(var(--v-border-color), var(--v-border-opacity)), solid, 0, thin
+card-title-densities: (null: 1.6, "comfortable": 1.75rem, "compact": 1.55rem)
+card-subtitle-density-line-height: (null: 1.425, "comfortable": 1.125rem, "compact": 1rem)
+card-text-density-line-height: (null: 1.425, "comfortable": 1.2rem, "compact": 1.15rem)
+card-variants: rgb(var(--v-theme-surface)), rgba(var(--v-theme-on-surface), var(--v-high-emphasis-opacity)), 1, 0.62, "v-card"
+card-avatar-align-self: flex-start
+card-avatar-header-padding: 0
+card-avatar-padding: 0.5rem 1rem
+card-title-padding-top: 1rem
+card-text-padding-bottom: 1rem
+carousel-controls-bg: rgba(var(--v-theme-surface-variant), 0.3)
+carousel-controls-color: rgb(var(--v-theme-on-surface-variant))
+carousel-controls-size: 50px
+carousel-dot-margin: 0 8px
+carousel-dot-inactive-opacity: 0.5
+carousel-dot-active-opacity: 1
+carousel-dot-hover-opacity: 0.8
+carousel-controls-theme: rgba(var(--v-theme-surface-variant), 0.3), rgb(var(--v-theme-on-surface-variant))
+checkbox-flex: 0 1 auto
+checkbox-disabled-color: rgba(var(--v-theme-on-surface), var(--v-disabled-opacity))
+checkbox-error-color: rgb(var(--v-theme-error))
+chip-background: rgb(var(--v-theme-surface-variant))
+chip-border-color: rgba(var(--v-border-color), var(--v-border-opacity))
+chip-border-radius: 9999px
+chip-border-style: solid
+chip-border-thin-width: thin
+chip-border-width: 0
+chip-close-size: 18px
+chip-color: rgb(var(--v-theme-on-surface-variant))
+chip-density: ("default": 0, "comfortable": -1, "compact": -2)
+chip-disabled-opacity: 0.3
+chip-elevation: 1
+chip-font-size: 0.875rem
+chip-font-weight: 400
+chip-height: 32px
+chip-icon-size-multiplier: 0.8571428571428571
+chip-label-border-radius: 8px
+chip-max-width: 100%
+chip-overflow: hidden
+chip-padding-ratio: 2.6666666666666665
+chip-plain-opacity: 0.62
+chip-filter-transition: 0.15s cubic-bezier(0.4, 0, 0.2, 1)
+chip-white-space: nowrap
+chip-sizes: ("height": 32px, "font-size": 0.875rem)
+chip-border: rgba(var(--v-border-color), var(--v-border-opacity)), solid, 0
+chip-variants: rgb(var(--v-theme-surface-variant)), rgb(var(--v-theme-on-surface-variant)), 1, 0.62, "v-chip"
+chip-group-selected-opacity: var(--v-activated-opacity)
+chip-group-padding: 4px 0
+chip-group-margin: 4px 8px 4px 0
+code-background-color: rgb(var(--v-theme-code))
+code-color: rgb(var(--v-theme-on-code))
+code-border-radius: 4px
+code-line-height: 1.8
+code-font-size: 0.9em
+code-font-weight: normal
+code-padding: 0.2em 0.4em
+color-picker-border-radius: 4px
+color-picker-checkerboard: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAAXNSR0IArs4c6QAAACRJREFUKFNjPHTo0H8GJGBnZ8eIzGekgwJk+0BsdCtRHEQbBQBbbh0dIGKknQAAAABJRU5ErkJggg==) repeat
+color-picker-controls-padding: 16px
+color-picker-elevation: 2
+color-picker-input-font-size: 0.75rem
+color-picker-input-height: 32px
+color-picker-input-margin: 8px
+color-picker-preview-margin-bottom: 0
+color-picker-input-margin-bottom: 8px
+color-picker-input-margin-top: 24px
+color-picker-width: 300px
+color-picker-swatch-color-border-radius: 2px
+color-picker-swatch-color-height: 18px
+color-picker-swatch-color-margin: 2px 4px
+color-picker-swatch-color-width: 45px
+color-picker-swatch-margin-bottom: 10px
+color-picker-swatches-border-radius: 8px
+color-picker-canvas-dot-box-shadow: 0px 0px 0px 1.5px rgb(255, 255, 255), inset 0px 0px 1px 1.5px rgba(0, 0, 0, 0.3)
+color-picker-canvas-dot-disabled-box-shadow: 0px 0px 0px 1.5px rgba(255, 255, 255, 0.7), inset 0px 0px 1px 1.5px rgba(0, 0, 0, 0.3)
+color-picker-canvas-dot-size: 15px
+color-picker-preview-dot-size: 30px
+color-picker-preview-dot-margin: 24px
+color-picker-preview-dropper-margin: 12px
+color-picker-preview-sliders-padding: 16px
+combobox-content-border-radius: 4px
+combobox-content-elevation: 4
+combobox-focused-input: 64px
+combobox-input-buffer: 2px
+combobox-line-height: 1.75
+combobox-selection-gap: 2px
+combobox-transition: 0.2s cubic-bezier(0.4, 0, 0.2, 1)
+combobox-chips-control-min-height: null
+combobox-chips-margin-top: null
+combobox-chips-margin-bottom: null
+counter-color: rgba(var(--v-theme-on-surface), var(--v-medium-emphasis-opacity))
+counter-flex: 0 1 auto
+counter-font-size: 12px
+counter-line-height: 12px
+counter-min-height: 12px
+counter-transition-duration: 150ms
+data-table-header-sort-badge-size: 20px
+data-table-header-sort-badge-color: rgba(var(--v-border-color), var(--v-border-opacity))
+data-table-loading-opacity: var(--v-disabled-opacity)
+data-table-footer-info-min-width: 116px
+data-table-footer-info-padding: 0 16px
+data-table-footer-padding: 8px 4px
+data-table-footer-pagination-margin-inline-start: 16px
+data-table-footer-select-width: 90px
+data-table-footer-items-per-page-padding: 8px
+data-table-header-mobile-chip-icon-color: rgba(var(--v-theme-on-surface), var(--v-disabled-opacity))
+data-table-header-mobile-chip-icon-color-active: rgba(var(--v-theme-on-surface))
+date-picker-width: 328px
+date-picker-show-week-width: 368px
+date-picker-controls-height: var(--v-date-picker-controls-height, 56px)
+date-picker-header-height: 70px
+date-picker-month-btn-height: 24px
+date-picker-month-btn-size: 0.875rem
+date-picker-month-column-gap: 4px
+date-picker-month-day-size: 40px
+date-picker-month-font-size: 0.875rem
+date-picker-month-padding: 0 12px 8px
+date-picker-months-grid-gap: 0px 24px
+date-picker-months-height: 288px
+date-picker-years-height: 288px
+date-picker-years-padding-inline: 32px
+dialog-elevation: 24
+dialog-border-radius: 8px
+dialog-margin: 24px
+dialog-card-actions-justify: flex-end
+dialog-card-header-padding: 16px 24px
+dialog-card-header-text-padding-top: 0
+dialog-card-text-padding: 16px 24px 24px
+dialog-card-text-letter-spacing: 0.03125em
+divider-border-color: null
+divider-border-style: solid
+divider-border-width: thin 0 0 0
+divider-content-padding: 0 16px
+divider-content-vertical-padding: 4px 0
+divider-flex: 1 1 100%
+divider-inset-margin: 72px
+divider-inset-max-width: calc(100% - 72px)
+divider-margin: 8px
+divider-opacity: var(--v-border-opacity)
+divider-vertical-border-width: 0 thin 0 0
+divider-vertical-inset-margin-bottom: 8px
+divider-vertical-inset-margin-top: 8px
+divider-vertical-inset-max-height: calc(100% - 16px)
+divider-vertical-margin-left: -1px
+divider-border: null, solid, thin 0 0 0
+empty-state-actions-btn-background-color: initial
+empty-state-actions-btn-color: initial
+empty-state-actions-gap: 8px
+empty-state-actions-padding: 16px
+empty-state-content-padding: 24px 0
+empty-state-headline-color: rgba(var(--v-theme-on-surface), var(--v-medium-emphasis-opacity))
+empty-state-headline-font-size: 3.75rem
+empty-state-headline-font-weight: 300
+empty-state-headline-line-height: 1
+empty-state-headline-margin-bottom: 8px
+empty-state-headline-mobile-font-size: 2.125rem
+empty-state-image-padding: 16px
+empty-state-min-height: 100%
+empty-state-media-icon-color: rgba(var(--v-theme-on-surface), var(--v-medium-emphasis-opacity))
+empty-state-padding: 16px
+empty-state-text-font-size: 0.875rem
+empty-state-text-font-weight: 400
+empty-state-text-line-height: 1.425
+empty-state-text-padding: 0 16px
+empty-state-title-font-size: 1.25rem
+empty-state-title-font-weight: 500
+empty-state-title-line-height: 1.6
+empty-state-title-margin-bottom: 4px
+expansion-panel-active-margin: 16px
+expansion-panel-background-color: rgb(var(--v-theme-surface))
+expansion-panel-border-color: rgba(var(--v-border-color), var(--v-border-opacity))
+expansion-panel-border-radius: 8px
+expansion-panel-color: rgba(var(--v-theme-on-surface), var(--v-high-emphasis-opacity))
+expansion-panel-disabled-opacity: 0.26
+expansion-panel-disabled-color: rgba(var(--v-theme-on-surface), 0.26)
+expansion-panel-disabled-overlay: 0.12
+expansion-panel-inset-active-max-width: calc(100% - 32px)
+expansion-panel-inset-max-width: 100%
+expansion-panel-popout-active-max-width: calc(100% + 16px)
+expansion-panel-popout-max-width: calc(100% - 32px)
+expansion-panel-active-title-min-height: 64px
+expansion-panel-title-font-size: 0.9375rem
+expansion-panel-title-min-height: 48px
+expansion-panel-title-padding: 16px 24px
+expansion-panel-text-padding: 8px 24px 16px
+fab-border-radius: 50%
+fab-border-radius-multiplier: 0
+fab-height: 56px
+fab-font-size: 0.875rem
+fab-font-weight: 500
+fab-transition-duration: 0.2s
+fab-transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1)
+fab-width-ratio: 1.7777777777777777
+fab-padding-ratio: 2.25
+fab-size-scales: ("x-small": -2, "small": -1, "default": 0, "large": 2, "x-large": 5)
+fab-sizes: ("height": 56px, "font-size": 0.875rem, "width-ratio": 1.7777777777777777, "padding-ratio": 2.25)
+field-border-radius: 8px
+field-rounded-border-radius: 48px
+field-color: rgba(var(--v-theme-on-surface), var(--v-medium-emphasis-opacity))
+field-disabled-color: rgba(var(--v-theme-on-surface), var(--v-disabled-opacity))
+field-error-color: rgb(var(--v-theme-error))
+field-font-size: 16px
+field-letter-spacing: 0.009375em
+field-max-width: 100%
+field-transition-timing: 0.15s cubic-bezier(0.4, 0, 0.2, 1)
+field-subtle-transition-timing: 250ms cubic-bezier(0.4, 0, 0.2, 1)
+field-underlined-margin-bottom: 4px
+field-clearable-margin: 4px
+field-clearable-transition: 0.15s opacity, 0.15s width cubic-bezier(0.4, 0, 0.2, 1)
+field-chip-height: 24px
+field-control-solo-background: rgb(var(--v-theme-surface))
+field-control-solo-color: rgba(var(--v-theme-on-surface), var(--v-high-emphasis-opacity))
+field-control-solo-elevation: 2
+field-control-solo-inverted-color: rgba(var(--v-theme-on-surface), var(--v-high-emphasis-opacity))
+field-control-solo-inverted-focused-color: rgb(var(--v-theme-on-surface-variant))
+field-control-filled-background: rgba(var(--v-theme-on-surface), var(--v-idle-opacity))
+field-control-padding-start: 16px
+field-control-padding-end: 16px
+field-control-padding-top: 8px
+field-control-padding-bottom: 4px
+field-control-affixed-padding: 12px
+field-control-affixed-inner-padding: 6px
+field-control-underlined-height: 48px
+field-control-underlined-padding-bottom: 2px
+field-control-height: 56px
+field-input-opacity: var(--v-high-emphasis-opacity)
+field-input-min-height: max(var(--v-input-control-height, 56px), 1.5rem + var(--v-field-input-padding-top) + var(--v-field-input-padding-bottom))
+field-input-padding-top: calc(var(--v-field-padding-top, 8px) + var(--v-input-padding-top, 0px))
+field-input-padding-bottom: var(--v-field-padding-bottom, 4px)
+field-input-column-gap: 2px
+field-input-row-gap: 8px
+field-label-floating-scale: 0.75
+field-outline-opacity: 0.38
+field-border-width: 1px
+field-focused-border-width: 2px
+field-overlay-filled-opacity: 0.04
+field-overlay-focused-background-color: rgb(var(--v-theme-surface-variant))
+file-input-chip-margin-inline-end: null
+file-input-chips-margin-top: null
+file-input-chips-margin-bottom: null
+file-input-details-padding-inline: 16px
+footer-background: rgb(var(--v-theme-surface))
+footer-border-color: rgba(var(--v-border-color), var(--v-border-opacity))
+footer-border-style: solid
+footer-border-thin-width: thin
+footer-border-width: 0
+footer-border-radius: 0
+footer-color: rgba(var(--v-theme-on-surface), var(--v-high-emphasis-opacity))
+footer-flex: 1 1 auto
+footer-font-size: 14px
+footer-elevation: 0
+footer-padding: 8px 16px
+footer-positions: absolute fixed
+footer-rounded-border-radius: 8px
+footer-transition: 0.2s cubic-bezier(0.4, 0, 0.2, 1)
+footer-border: rgba(var(--v-border-color), var(--v-border-opacity)), solid, 0, thin
+footer-theme: rgb(var(--v-theme-surface)), rgba(var(--v-theme-on-surface), var(--v-high-emphasis-opacity))
+icon-disabled-opacity: 0.38
+icon-left-margin-left: 8px
+icon-letter-spacing: normal
+icon-line-height: 1
+icon-margin-end: 8px
+icon-margin-start: 8px
+icon-size: 1em
+icon-text-indent: 0
+icon-vertical-align: middle
+icon-sizes: ("x-small": 1em, "small": 1.25em, "default": 1.5em, "large": 1.75em, "x-large": 2em)
+img-rounded-border-radius: 8px
+img-preload-filter: blur(4px)
+img-card-media-height: 200px
+infinite-scroll-side-padding: 8px
+item-group-transition: 0.2s cubic-bezier(0.4, 0, 0.2, 1)
+kbd-font-family: "Figtree Variable", "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif
+kbd-border-radius: 4px
+kbd-display: inline-flex
+kbd-elevation: 1
+kbd-font-size: 0.875em
+kbd-font-weight: normal
+kbd-line-height: 1
+kbd-padding: 3px 6px
+kbd-min-height: 1em
+kbd-min-width: 20px
+kbd-margin-inline: 1px
+kbd-border-color: rgba(var(--v-border-color), var(--v-border-opacity))
+kbd-border-style: solid
+kbd-border-width: thin
+kbd-border-thin-width: thin
+kbd-border: rgba(var(--v-border-color), var(--v-border-opacity)), solid, thin, thin
+label-color: inherit
+label-disabled-color: rgba(var(--v-theme-on-surface), var(--v-disabled-opacity))
+label-display: inline-flex
+label-error-color: rgb(var(--v-theme-error))
+label-font-size: 1rem
+label-letter-spacing: 0.009375em
+label-opacity: var(--v-medium-emphasis-opacity)
+list-background: rgba(var(--v-theme-surface))
+list-border-color: rgba(var(--v-border-color), var(--v-border-opacity))
+list-border-radius: 0
+list-border-style: solid
+list-border-thin-width: thin
+list-border-width: 0
+list-color: rgba(var(--v-theme-on-surface), var(--v-high-emphasis-opacity))
+list-disabled-opacity: 0.6
+list-elevation: 0
+list-padding: 8px 0
+list-rounded-border-radius: 8px
+list-indent-size: 16px
+list-nav-padding: 8px
+list-nav-subheader-font-size: 0.75rem
+list-subheader-color: rgba(var(--v-theme-on-surface), var(--v-medium-emphasis-opacity))
+list-subheader-font-size: 0.875rem
+list-subheader-font-weight: 400
+list-subheader-inset-padding-start: 56px
+list-subheader-line-height: 1.375rem
+list-subheader-min-height: 40px
+list-subheader-padding-end: 16px
+list-subheader-padding-top: 0
+list-subheader-min-height-multiplier: 1
+list-subheader-transition: 0.2s min-height cubic-bezier(0.4, 0, 0.2, 1)
+list-item-border-color: rgba(var(--v-border-color), var(--v-border-opacity))
+list-item-border-radius: 0
+list-item-border-style: solid
+list-item-border-width: 0
+list-item-border-thin-width: thin
+list-item-content-min-width: 40px
+list-item-elevation: 1
+list-item-icon-opacity: var(--v-medium-emphasis-opacity)
+list-item-icon-active-opacity: 1
+list-item-min-height: 40px
+list-item-padding: 4px 16px
+list-item-prepend-size: 40px
+list-item-slim-prepend-size: 28px
+list-item-plain-opacity: 0.62
+list-item-rounded-border-radius: 8px
+list-item-one-line-min-height: 48px
+list-item-two-line-min-height: 64px
+list-item-two-line-padding: 12px 16px
+list-item-three-line-min-height: 88px
+list-item-three-line-padding: 16px 16px
+list-item-action-spacer-width: 16px
+list-item-slim-action-spacer-width: 4px
+list-item-avatar-margin-end: 16px
+list-item-avatar-margin-start: 16px
+list-item-slim-spacer-width: 20px
+list-item-slim-avatar-spacer-width: 4px
+list-item-action-margin-end: 8px
+list-item-action-margin-start: 8px
+list-item-icon-margin-end: 32px
+list-item-icon-margin-start: 32px
+list-item-media-margin-bottom: 0
+list-item-media-margin-end: 16px
+list-item-media-margin-start: 16px
+list-item-media-margin-top: 0
+list-item-media-two-line-margin-bottom: -4px
+list-item-media-two-line-margin-top: -4px
+list-item-media-three-line-margin-bottom: 0
+list-item-media-three-line-margin-top: 0
+list-item-nav-margin-top: 4px
+list-item-nav-title-font-size: 0.8125rem
+list-item-nav-title-font-weight: 500
+list-item-nav-title-letter-spacing: normal
+list-item-nav-title-line-height: 1rem
+list-item-nav-subtitle-font-size: 0.75rem
+list-item-nav-subtitle-font-weight: 400
+list-item-nav-subtitle-letter-spacing: 0.0178571429em
+list-item-nav-subtitle-line-height: 1rem
+list-item-subtitle-opacity: var(--v-list-item-subtitle-opacity, var(--v-medium-emphasis-opacity))
+list-item-subtitle-font-size: 0.875rem
+list-item-subtitle-font-weight: 400
+list-item-subtitle-letter-spacing: 0.0178571429em
+list-item-subtitle-line-height: 1rem
+list-item-subtitle-padding: 0
+list-item-subtitle-text-transform: none
+list-item-subtitle-overflow-wrap: break-word
+list-item-subtitle-word-break: initial
+list-item-title-font-size: 1rem
+list-item-title-font-weight: 400
+list-item-title-hyphens: auto
+list-item-title-letter-spacing: 0.009375em
+list-item-title-line-height: 1.5
+list-item-title-overflow-wrap: normal
+list-item-title-padding: 0
+list-item-title-text-transform: none
+list-item-title-word-break: normal
+list-item-title-word-wrap: break-word
+list-density: ("default": 0, "comfortable": -1, "compact": -2)
+list-border: rgba(var(--v-border-color), var(--v-border-opacity)), solid, 0, thin
+list-theme: rgba(var(--v-theme-surface)), rgba(var(--v-theme-on-surface), var(--v-high-emphasis-opacity))
+list-item-border: rgba(var(--v-border-color), var(--v-border-opacity)), solid, 0, thin
+list-item-title-typography: 1rem, 400, 0.009375em, 1.5, none
+list-item-subtitle-typography: 0.875rem, 400, 0.0178571429em, 1rem, none
+list-item-nav-title-typography: 0.8125rem, 500, normal, 1rem, null
+list-item-nav-subtitle-typography: 0.75rem, 400, 0.0178571429em, 1rem, null
+list-item-variants: rgba(var(--v-theme-surface)), rgba(var(--v-theme-on-surface), var(--v-high-emphasis-opacity)), 1, 0.62, "v-list-item"
+main-transition: 0.2s cubic-bezier(0.4, 0, 0.2, 1)
+menu-elevation: 8
+menu-content-border-radius: 8px
+messages-color: rgba(var(--v-theme-on-surface), var(--v-medium-emphasis-opacity))
+messages-font-size: 12px
+messages-line-height: 12px
+messages-min-height: 14px
+messages-transition-duration: 150ms
+navigation-drawer-background: rgb(var(--v-theme-surface))
+navigation-drawer-border-color: rgba(var(--v-border-color), var(--v-border-opacity))
+navigation-drawer-border-radius: null
+navigation-drawer-border-style: solid
+navigation-drawer-border-thin-width: thin
+navigation-drawer-border-width: 0
+navigation-drawer-color: rgba(var(--v-theme-on-surface), var(--v-high-emphasis-opacity))
+navigation-drawer-content-height: 100%
+navigation-drawer-content-overflow-x: hidden
+navigation-drawer-content-overflow-y: auto
+navigation-drawer-elevation: 0
+navigation-drawer-height: 100%
+navigation-drawer-img-height: inherit
+navigation-drawer-img-object-fit: cover
+navigation-drawer-img-width: inherit
+navigation-drawer-overflow-scrolling: touch
+navigation-drawer-rounded-border-radius: 8px
+navigation-drawer-temporary-elevation: 16
+navigation-drawer-transition-duration: 0.2s
+navigation-drawer-transition-property: box-shadow, transform, visibility, width, height, left, right, top, bottom
+navigation-drawer-transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1)
+navigation-drawer-scrim-opacity: 0.2
+navigation-drawer-border: rgba(var(--v-border-color), var(--v-border-opacity)), solid, 0, thin
+navigation-drawer-theme: rgb(var(--v-theme-surface)), rgba(var(--v-theme-on-surface), var(--v-high-emphasis-opacity))
+number-input-inset-divider-size: 55%
+otp-input-content-gap: 0.5rem
+otp-input-content-height: 64px
+otp-input-content-max-width: 320px
+otp-input-content-padding: 0.5rem
+otp-input-divided-content-max-width: 360px
+otp-input-divider-margin: 0 8px
+otp-input-field-font-size: 1.25rem
+otp-input-padding: 0.5rem 0
+overlay-opacity: 0.32
+overlay-scrim-background: #000
+pagination-item-margin: 0.3rem
+progress-circular-intermediate-svg-transition: all 0.2s ease-in-out
+progress-circular-overlay-transition: all 0.2s ease-in-out, stroke-width 0s
+progress-circular-overlay-transform: rotate(-90deg)
+progress-circular-rotate-animation: progress-circular-rotate 1.4s linear infinite
+progress-circular-rotate-dash: progress-circular-dash 1.4s ease-in-out infinite
+progress-circular-size: 32px
+progress-circular-underlay-color: rgba(var(--v-border-color), var(--v-border-opacity))
+progress-circular-sizes: ("x-small": -2, "small": -1, "default": 0, "large": 2, "x-large": 4)
+progress-linear-background: currentColor
+progress-linear-background-background: currentColor
+progress-linear-background-opacity: var(--v-border-opacity)
+progress-linear-border-radius: 9999px
+progress-linear-stream-opacity: 0.3
+progress-linear-stripe-background-size: 40px 40px
+progress-linear-stream-border-width: 4px
+progress-linear-stripe-gradient: linear-gradient(135deg, hsla(0, 0%, 100%, 0.25) 25%, transparent 0, transparent 50%, hsla(0, 0%, 100%, 0.25) 0, hsla(0, 0%, 100%, 0.25) 75%, transparent 0, transparent)
+progress-linear-indeterminate-animation-duration: 2.2s
+progress-linear-stream-animation: stream 0.25s infinite linear
+progress-linear-striped-animation: progress-linear-stripes 1s infinite linear
+progress-linear-striped-size: var(--v-progress-linear-height)
+progress-linear-transition: 0.2s cubic-bezier(0.4, 0, 0.2, 1)
+radio-group-details-padding-inline: 16px
+radio-group-label-margin-inline-start: 16px
+radio-group-label-selection-group-margin-top: 8px
+radio-group-label-selection-group-padding-inline: 6px
+rating-item-focused-button-overlay-opacity: var(--v-hover-opacity)
+rating-item-align-items: center
+rating-item-button-opacity: 1
+rating-item-button-transition-property: transform
+rating-item-icon-transform: scale(1.25)
+rating-item-transition-timing-function: cubic-bezier(0, 0, 0.2, 1)
+rating-white-space: nowrap
+select-content-border-radius: 4px
+select-content-elevation: 4
+select-line-height: 1.75
+select-transition: 0.2s cubic-bezier(0.4, 0, 0.2, 1)
+select-chips-control-min-height: null
+select-chips-margin-top: null
+select-chips-margin-bottom: null
+selection-control-disabled-color: rgba(var(--v-theme-on-surface), var(--v-disabled-opacity))
+selection-control-error-color: rgb(var(--v-theme-error))
+selection-control-density: ("default": 0, "comfortable": -1, "compact": -3)
+selection-control-color: rgba(var(--v-theme-on-surface), var(--v-high-emphasis-opacity))
+selection-control-size: 40px
+selection-control-group-grid-area: control
+sheet-background: rgb(var(--v-theme-surface))
+sheet-border-color: rgba(var(--v-border-color), var(--v-border-opacity))
+sheet-border-radius: 0
+sheet-border-style: solid
+sheet-border-thin-width: thin
+sheet-border-width: 0
+sheet-color: rgba(var(--v-theme-on-surface), var(--v-high-emphasis-opacity))
+sheet-elevation: 0
+sheet-positions: absolute fixed relative sticky
+sheet-rounded-border-radius: 8px
+sheet-border: rgba(var(--v-border-color), var(--v-border-opacity)), solid, 0, thin
+sheet-theme: rgb(var(--v-theme-surface)), rgba(var(--v-theme-on-surface), var(--v-high-emphasis-opacity))
+skeleton-loader-actions-button-margin: 12px
+skeleton-loader-actions-padding: 16px 16px 8px
+skeleton-loader-avatar-height: 48px
+skeleton-loader-avatar-margin: 8px 16px
+skeleton-loader-avatar-width: 48px
+skeleton-loader-background: rgb(var(--v-theme-surface))
+skeleton-loader-bone-background: linear-gradient(90deg, rgba(var(--v-theme-surface), 0), rgba(var(--v-theme-surface), 0.3), rgba(var(--v-theme-surface), 0))
+skeleton-loader-border-radius: 8px
+skeleton-loader-button-border-radius: 8px
+skeleton-loader-button-height: 36px
+skeleton-loader-button-width: 64px
+skeleton-loader-chip-border-radius: 16px
+skeleton-loader-chip-height: 32px
+skeleton-loader-chip-width: 96px
+skeleton-loader-date-picker-border-radius: inherit
+skeleton-loader-date-picker-days-margin: 4px
+skeleton-loader-date-picker-heading-max-width: 256px
+skeleton-loader-date-picker-heading-width: 40%
+skeleton-loader-date-picker-text-max-width: 88px
+skeleton-loader-date-picker-text-width: 20%
+skeleton-loader-divider-border-radius: 1px
+skeleton-loader-divider-height: 2px
+skeleton-loader-gutter: 16px
+skeleton-loader-heading-border-radius: 12px
+skeleton-loader-heading-height: 24px
+skeleton-loader-image-height: 150px
+skeleton-loader-loading-animation: loading 1.5s infinite
+skeleton-loader-loading-transform: translateX(-100%)
+skeleton-loader-subtitle-max-width: 70%
+skeleton-loader-subtitle-text-border-radius: 8px
+skeleton-loader-subtitle-text-height: 16px
+skeleton-loader-table-cell-height: 48px
+skeleton-loader-table-cell-width: 88px
+skeleton-loader-table-row-margin: 0 8px
+skeleton-loader-table-row-text-margin: 8px
+skeleton-loader-text-background: rgba(var(--v-theme-on-surface), var(--v-border-opacity))
+skeleton-loader-text-border-radius: 6px
+skeleton-loader-text-height: 12px
+skeleton-loader-text-three-text-max-width: 70%
+skeleton-loader-text-two-text-margin-top: -8px
+skeleton-loader-text-two-text-max-width: 50%
+slide-group-prev-basis: 52px
+slider-horizontal-start: 8px
+slider-horizontal-min-height: 32px
+slider-horizontal-end: 8px
+slider-label-margin-end: 12px
+slider-label-margin-start: 12px
+slider-state-track-background-opacity: 0.4
+slider-thumb-hover-opacity: var(--v-hover-opacity)
+slider-thumb-focus-opacity: var(--v-focus-opacity)
+slider-thumb-pressed-opacity: var(--v-pressed-opacity)
+slider-thumb-border-radius: 50%
+slider-thumb-focused-size-increase: 24px
+slider-thumb-label-font-size: 0.75rem
+slider-thumb-label-border-radius: 4px
+slider-thumb-label-height: 25px
+slider-thumb-label-min-width: 35px
+slider-thumb-label-wedge-size: 6px
+slider-thumb-label-offset: calc(var(--v-slider-thumb-size) / 2)
+slider-thumb-label-transition: 0.2s cubic-bezier(0.4, 0, 1, 1)
+slider-thumb-label-padding: 6px
+slider-thumb-touch-size: 42px
+slider-tick-background: rgb(var(--v-theme-surface-light))
+slider-tick-border-radius: 2px
+slider-tick-label-margin-top: 8px
+slider-tick-label-margin-start: 12px
+slider-track-border-radius: 6px
+slider-track-active-size-offset: 2px
+slider-transition: 0.3s cubic-bezier(0.25, 0.8, 0.5, 1)
+slider-vertical-margin-bottom: 12px
+slider-vertical-margin-top: 12px
+slider-vertical-min-height: 300px
+slider-track-active-size: calc(var(--v-slider-track-size) + 2px)
+snackbar-absolute-z-index: 1
+snackbar-action-margin: 8px
+snackbar-border-radius: 8px
+snackbar-plain-opacity: 0.62
+snackbar-btn-padding: 0 8px
+snackbar-background: rgb(var(--v-theme-surface-variant))
+snackbar-color: rgb(var(--v-theme-on-surface-variant))
+snackbar-font-size: 0.875rem
+snackbar-font-weight: 400
+snackbar-letter-spacing: 0.0178571429em
+snackbar-line-height: 1.425
+snackbar-content-padding: 14px 16px
+snackbar-elevation: 6
+snackbar-multi-line-wrapper-min-height: 68px
+snackbar-transition-scale: 0.8
+snackbar-vertical-action-margin-bottom: 8px
+snackbar-wrapper-margin: 8px
+snackbar-wrapper-max-width: 672px
+snackbar-wrapper-min-height: 48px
+snackbar-wrapper-min-width: 344px
+snackbar-wrapper-padding: 0
+snackbar-z-index: 10000
+snackbar-variants: rgb(var(--v-theme-surface-variant)), rgb(var(--v-theme-on-surface-variant)), 6, 0.62, "v-snackbar"
+stepper-actions-padding: 1rem
+stepper-actions-stepper-padding: 0 1.5rem 1rem
+stepper-actions-stepper-window-item-padding: 1.5rem 0 0
+stepper-alt-labels-flex-basis: 175px
+stepper-alt-labels-header-divider: 35px -67px 0
+stepper-border-radius: 4px
+stepper-elevation: 2
+stepper-item-opacity: var(--v-medium-emphasis-opacity)
+stepper-item-padding: 1.5rem
+stepper-item-transition-duration: 0.2s
+stepper-item-transition-property: opacity
+stepper-item-transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1)
+stepper-header-divider-margin: 0 -16px
+stepper-header-elevation: 2
+stepper-window-margin: 1.5rem
+stepper-item-avatar-background: rgba(var(--v-theme-surface-variant), var(--v-medium-emphasis-opacity))
+stepper-item-avatar-color: rgb(var(--v-theme-on-surface-variant))
+stepper-item-avatar-font-size: 0.75rem
+stepper-item-avatar-margin-inline-end: 8px
+stepper-item-avatar-icon-font-size: 0.875rem
+stepper-item-alt-labels-margin-bottom: 16px
+stepper-item-title-line-height: 1
+stepper-item-subtitle-font-size: 0.75rem
+stepper-item-subtitle-line-height: 1
+stepper-item-subtitle-opacity: var(--v-medium-emphasis-opacity)
+switch-flex: 0 1 auto
+switch-control-input-transition: 0.2s transform cubic-bezier(0.4, 0, 0.2, 1)
+switch-error-background-color: rgb(var(--v-theme-error))
+switch-error-color: rgb(var(--v-theme-on-error))
+switch-inset-thumb-height: 24px
+switch-inset-thumb-width: 24px
+switch-inset-thumb-off-height: 16px
+switch-inset-thumb-off-width: 16px
+switch-inset-track-border-radius: 9999px
+switch-inset-track-height: 32px
+switch-inset-track-width: 52px
+switch-label-margin-inline-start: 10px
+switch-loader-color: rgb(var(--v-theme-surface))
+switch-thumb-background: rgb(var(--v-theme-surface-bright))
+switch-thumb-color: rgb(var(--v-theme-on-surface-bright))
+switch-thumb-flat-background: rgb(var(--v-theme-surface-variant))
+switch-thumb-flat-color: rgb(var(--v-theme-on-surface-variant))
+switch-thumb-elevation: 4
+switch-thumb-height: 20px
+switch-thumb-width: 20px
+switch-thumb-offset: 2px
+switch-thumb-radius: 50%
+switch-thumb-transition: 0.15s 0.05s transform cubic-bezier(0, 0, 0.2, 1), 0.2s color cubic-bezier(0.4, 0, 0.2, 1), 0.2s background-color cubic-bezier(0.4, 0, 0.2, 1)
+switch-thumb-vertical-transform: rotate(-90deg)
+switch-track-background: rgb(var(--v-theme-surface-variant))
+switch-track-radius: 9999px
+switch-track-width: 36px
+switch-track-height: 14px
+switch-track-opacity: 0.6
+switch-track-transition: 0.2s background-color cubic-bezier(0.4, 0, 0.2, 1)
+system-bar-background: rgba(var(--v-theme-surface-light))
+system-bar-border-radius: 0
+system-bar-color: rgba(var(--v-theme-on-surface-light), var(--v-high-emphasis-opacity))
+system-bar-elevation: 0
+system-bar-flex: 1 1 auto
+system-bar-font-size: 0.75rem
+system-bar-font-weight: 400
+system-bar-height: 24px
+system-bar-icon-opacity: var(--v-medium-emphasis-opacity)
+system-bar-justify-content: flex-end
+system-bar-letter-spacing: 0.0333333333em
+system-bar-lights-out-background: rgba(var(--v-theme-background), 0.7)
+system-bar-line-height: 1.667
+system-bar-padding-x: 8px
+system-bar-positions: absolute fixed
+system-bar-text-align: end
+system-bar-text-transform: none
+system-bar-window-height: 32px
+system-bar-theme: rgba(var(--v-theme-surface-light)), rgba(var(--v-theme-on-surface-light), var(--v-high-emphasis-opacity))
+system-bar-typography: 0.75rem, 400, 0.0333333333em, 1.667, none
+system-bar-padding: 0 8px
+table-background: rgb(var(--v-theme-surface))
+table-color: rgba(var(--v-theme-on-surface), var(--v-high-emphasis-opacity))
+table-density: ("default": 0, "comfortable": -2, "compact": -4)
+table-header-height: 56px
+table-header-font-weight: 500
+table-header-font-size: 0.75rem
+table-font-size: 0.875rem
+table-row-height: 52px
+table-row-font-size: 0.875rem
+table-border-color: rgba(var(--v-border-color), var(--v-border-opacity))
+table-border: thin solid rgba(var(--v-border-color), var(--v-border-opacity))
+table-hover-color: rgba(var(--v-border-color), var(--v-hover-opacity))
+table-line-height: 1.5
+table-column-padding: 0 16px
+table-stripe-color: rgba(var(--v-border-color), var(--v-hover-opacity))
+table-transition-duration: 0.28s
+table-transition-property: box-shadow, opacity, background, height
+table-transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1)
+table-theme: rgb(var(--v-theme-surface)), rgba(var(--v-theme-on-surface), var(--v-high-emphasis-opacity))
+tabs-density: ("default": 0, "comfortable": -1, "compact": -3)
+tabs-height: 48px
+tabs-stacked-height: 72px
+tab-align-tabs-title-margin: 42px
+tab-border-radius: 0
+tab-max-width: 360px
+tab-min-width: 90px
+tab-slider-size: 2px
+text-field-affix-color: rgba(var(--v-theme-on-surface), var(--v-medium-emphasis-opacity))
+text-field-border-radius: 8px
+text-field-details-padding-inline: 16px
+text-field-disabled-affix-color: rgba(var(--v-theme-on-surface), var(--v-disabled-opacity))
+text-field-input-flex: 1
+text-field-input-padding-end: 0
+text-field-input-padding-start: 6px
+text-field-input-transition: 0.15s opacity cubic-bezier(0.4, 0, 0.2, 1)
+textarea-box-enclosed-prefix-margin-top: 24px
+textarea-box-enclosed-single-outlined-label-top: 18px
+textarea-box-enclosed-single-outlined-margin-top: 10px
+textarea-dense-box-enclosed-single-outlined-margin-top: 6px
+textarea-dense-append-prepend-margin-top: 8px
+textarea-enclosed-text-slot-margin: -12px
+textarea-enclosed-text-slot-padding: 12px
+textarea-prefix-padding-top: 2px
+textarea-solo-append-padding: 12px
+textarea-solo-append-prepend-margin-top: 12px
+picker-actions-padding: 0 12px 12px
+picker-border-color: rgba(var(--v-border-color), var(--v-border-opacity))
+picker-border-radius: 8px
+picker-border-style: solid
+picker-border-thin-width: thin
+picker-elevation: 0
+picker-inactive-btn-opacity: 0.6
+picker-title-font-weight: 400
+time-picker-padding: 24px
+time-picker-controls-btn-font: 56px
+time-picker-controls-btn-height: 80px
+time-picker-controls-btn-width: 96px
+time-picker-controls-seconds-btn-width: 64px
+time-picker-controls-seconds-btn-height: 80px
+time-picker-controls-seconds-btn-font: 40px
+time-picker-controls-separator-width: 24px
+time-picker-controls-ampm-btn-width: 96px
+time-picker-controls-ampm-btn-height: 80px
+time-picker-controls-ampm-height: 40px
+time-picker-controls-ampm-am-border-radius: 4px 4px 0 0
+time-picker-controls-ampm-pm-border-radius: 0 0 4px 4px
+time-picker-ampm-title-font-size: 18px
+time-picker-number-font-size: 16px
+time-picker-indicator-size: 40px
+time-picker-clock-padding: 10px
+time-picker-clock-max-width: 290px
+time-picker-clock-hand-height: calc(50% - 4px)
+time-picker-clock-hand-width: 2px
+time-picker-clock-hand-left: calc(50% - 1px)
+time-picker-clock-center-size: 8px
+time-picker-clock-end-size: 10px
+time-picker-clock-end-top: -4px
+time-picker-clock-inner-hand-height: 14px
+time-picker-clock-inner-offset: 27px
+time-picker-clock-end-border-width: 2px
+time-picker-clock-end-border-style: solid
+time-picker-clock-end-border-color: currentColor
+time-picker-width: 328px
+time-picker-landscape-title-btn-height: 55px
+time-picker-landscape-ampm-title-margin: 16px 0 0
+timeline-density-comfortable-grid-template-end: min-content min-content auto
+timeline-density-comfortable-grid-template-start: auto min-content min-content
+timeline-density-compact-grid-template-end: 0 min-content auto
+timeline-density-compact-grid-template-start: auto min-content 0
+timeline-dot-border-radius: 50%
+timeline-dot-divider-background: rgb(var(--v-theme-surface-light))
+timeline-dot-size: 38px
+timeline-inner-dot-divider-background: rgb(var(--v-theme-on-surface))
+timeline-inset-divider-line: var(--v-timeline-line-inset)
+timeline-inset-line-size: 4px
+timeline-divider-dot-elevation: 0
+timeline-divider-line-background: rgba(var(--v-border-color), var(--v-border-opacity))
+timeline-divider-line-horizontal-width: var(--v-timeline-line-inset, 0px)
+timeline-divider-line-thickness: var(--v-timeline-line-thickness)
+timeline-item-grid-template-center: minmax(auto, 50%) min-content minmax(auto, 50%)
+timeline-item-grid-template-auto: auto min-content auto
+timeline-item-padding: 24px
+timeline-dot-border-sizes: ("x-small": 6px, "small": 8px, "default": 8px, "large": 8px, "x-large": 10px)
+toolbar-background: rgb(var(--v-theme-surface-light))
+toolbar-color: rgba(var(--v-theme-on-surface-light), var(--v-high-emphasis-opacity))
+toolbar-border-color: rgba(var(--v-border-color), var(--v-border-opacity))
+toolbar-border-radius: 0
+toolbar-border-style: solid
+toolbar-border-thin-width: thin
+toolbar-border-width: 0
+toolbar-btn-icon-size: 48px
+toolbar-collapsed-border-radius: 24px
+toolbar-collapsed-max-width: 112px
+toolbar-elevation: 0
+toolbar-flat-elevation: 0
+toolbar-flex: none
+toolbar-prepend-btn-margin-start: 4px
+toolbar-append-btn-margin-end: 4px
+toolbar-rounded-border-radius: 8px
+toolbar-transition: 0.2s cubic-bezier(0.4, 0, 0.2, 1)
+toolbar-title-margin: 20px
+toolbar-title-font-size: 1.25rem
+toolbar-title-font-weight: 400
+toolbar-title-letter-spacing: 0
+toolbar-title-line-height: 1.75rem
+toolbar-title-text-transform: none
+toolbar-prominent-title-font-size: 1.5rem
+toolbar-prominent-title-font-weight: 400
+toolbar-prominent-title-letter-spacing: 0
+toolbar-prominent-title-line-height: 2.25rem
+toolbar-prominent-title-text-transform: none
+toolbar-border: rgba(var(--v-border-color), var(--v-border-opacity)), solid, 0, thin
+toolbar-title-typography: 1.25rem, 400, 0, 1.75rem, none
+toolbar-prominent-title-typography: 1.5rem, 400, 0, 2.25rem, none
+toolbar-theme: rgb(var(--v-theme-surface-light)), rgba(var(--v-theme-on-surface-light), var(--v-high-emphasis-opacity))
+toolbar-content-padding-x: 16px
+toolbar-content-padding-y: 4px
+toolbar-title-extended-padding: 56px
+tooltip-background-color: rgb(var(--v-theme-surface-variant))
+tooltip-text-color: rgb(var(--v-theme-on-surface-variant))
+tooltip-border-radius: 8px
+tooltip-font-size: 0.875rem
+tooltip-line-height: 1.6
+tooltip-transition-enter-duration: 150ms
+tooltip-transition-leave-duration: 75ms
+tooltip-padding: 5px 16px
+tooltip-overflow-wrap: break-word
+treeview-item-spacer-width: 10px
+treeview-item-first-icon-margin-start: -6px
+treeview-indent-size: 28px
+treeview-indent-padding: 16px
+treeview-indent-lines-padding-left: 8px
+treeview-indent-lines-gap: 0
+treeview-indent-lines-opacity: 0.4
+treeview-indent-line-width: 1px
+treeview-indent-line-width-half: 1px
+treeview-indent-line-color: rgb(var(--v-theme-on-surface))
+treeview-indent-line-style: solid
+treeview-indent-line-leaf-link-margin-right: 6px
+treeview-indent-line-leaf-margin-right: 4px
+treeview-indent-line-border-radius: 4px
+window-transition: 0.3s cubic-bezier(0.25, 0.8, 0.5, 1)
+window-controls-padding: 0 16px
+window-controls-vertical-gap: 12px
+window-crossfade-blend-mode: plus-lighter
+ripple-animation-transition-in: transform 0.25s cubic-bezier(0, 0, 0.2, 1), opacity 0.1s cubic-bezier(0, 0, 0.2, 1)
+ripple-animation-transition-out: opacity 0.3s cubic-bezier(0, 0, 0.2, 1)
+ripple-animation-visible-opacity: calc(0.25 * var(--v-theme-overlay-multiplier))
+calendar-line-width: 1px
+calendar-daily-head-day-label-size: 56px
+calendar-daily-head-weekday-size: 50px
+calendar-daily-weekday-padding: 3px 0px 0px 0px
+calendar-daily-weekday-font-size: 11px
+calendar-daily-day-padding: 0px 0px 3px 0px
+calendar-daily-day-font-size: 40px
+calendar-daily-interval-gutter-top: -6px
+calendar-daily-interval-gutter-width: 4px
+calendar-daily-interval-gutter-align: right
+calendar-daily-interval-gutter-line-width: 8px
+calendar-daily-interval-gutter-font-size: 10px
+calendar-category-column-min-width: 200px
+calendar-weekly-weekday-padding: 0px 4px 0px 4px
+calendar-weekly-weekday-font-size: 11px
+calendar-weekly-day-padding: 0px 0px 0px 0px
+calendar-weekly-day-label-size: 32px
+calendar-weekly-day-label-font-size: 12px
+calendar-weekly-day-label-margin: 4px 0 0 0
+calendar-weekly-day-month-left: 36px
+calendar-weekly-weeknumber-flex-basis: 24px
+calendar-weekly-weeknumber-padding-top: 14.5px
+calendar-event-bottom-space: 1px
+calendar-event-border-width: 1px
+calendar-event-border-radius: 8px
+calendar-event-font-size: 12px
+calendar-event-line-height: 20px
+calendar-event-right-empty: 10px
+calendar-background: rgb(var(--v-theme-surface))
+calendar-on-background: rgb(var(--v-theme-on-surface))
+calendar-outside-background: rgb(var(--v-theme-surface-light))
+calendar-on-outside-background: rgb(var(--v-theme-on-surface-light))
+calendar-weeknumber-background: rgb(var(--v-theme-surface))
+calendar-on-weeknumber-background: rgb(var(--v-theme-on-surface))
+calendar-outline-color: rgba(var(--v-border-color), var(--v-border-opacity))
+calendar-grid-color: rgba(var(--v-border-color), var(--v-border-opacity))
+calendar-past-color: rgb(var(--v-theme-on-surface))
+calendar-interval-text-color: rgb(var(--v-theme-on-surface))
+color-input-pip-default-color: rgba(var(--v-theme-on-surface), var(--v-medium-emphasis-opacity))
+color-input-pip-avatar-size: 40px
+color-input-pip-density: ("default": 0, "comfortable": -2, "compact": -3)
+file-upload-title-font-size: 1.5rem
+file-upload-padding: 64px 16px
+file-upload-border-radius: 4px
+file-upload-border-width: 2px
+file-upload-title-font-weight: 600
+file-upload-icon-font-size: 3rem
+file-upload-icon-margin-bottom: 1rem
+file-upload-divider-margin: 32px 0
+file-upload-items-margin: 16px 0
+hotkey-gap: 4px
+hotkey-icon-max-width: 0.75em
+hotkey-divider-opacity: var(--v-medium-emphasis-opacity)
+hotkey-divider-font-size: 1em
+hotkey-combination-gap: 2px
+hotkey-font-size: 0.75rem
+hotkey-line-height: 1.5
+hotkey-padding: 0.2rem
+hotkey-min-width: 1.5em
+hotkey-disabled-opacity: 0.26
+hotkey-inline-font-size: 1em
+hotkey-inline-line-height: 1
+hotkey-inline-padding: 2px 4px
+hotkey-inline-min-width: 20px
+hotkey-inline-icon-max-height: calc(1ex + 2px)
+hotkey-inline-divider-font-size: 1em
+hotkey-contained-padding: 0.2rem 4px
+hotkey-contained-prefix-margin-right: 2px
+hotkey-contained-suffix-margin-left: 2px
+hotkey-prefix-suffix-opacity: var(--v-medium-emphasis-opacity)
+hotkey-prefix-suffix-contained-opacity: var(--v-high-emphasis-opacity)
+hotkey-prefix-suffix-font-weight: normal
+hotkey-background: rgb(var(--v-theme-surface))
+hotkey-color: rgba(var(--v-theme-on-surface), var(--v-high-emphasis-opacity))
+hotkey-elevation: 2
+hotkey-plain-opacity: 0.62
+hotkey-variants: rgb(var(--v-theme-surface)), rgba(var(--v-theme-on-surface), var(--v-high-emphasis-opacity)), 2, 0.62, "v-hotkey"
+icon-btn-background: rgb(var(--v-theme-surface))
+icon-btn-color: inherit
+icon-btn-border-color: rgba(var(--v-border-color), var(--v-border-opacity))
+icon-btn-border-radius: 50%
+icon-btn-border-style: solid
+icon-btn-border-thin-width: thin
+icon-btn-border-width: 0
+icon-btn-disabled-opacity: 0.26
+icon-btn-elevation: 2
+icon-btn-font-size: 0.875rem
+icon-btn-font-weight: 500
+icon-btn-height: var(--v-icon-btn-height)
+icon-btn-width: var(--v-icon-btn-width)
+icon-btn-margin-start: 8px
+icon-btn-margin-end: 8px
+icon-btn-plain-opacity: 0.62
+icon-btn-border: rgba(var(--v-border-color), var(--v-border-opacity)), solid, 0, thin
+icon-btn-variants: rgb(var(--v-theme-surface)), inherit, 2, 0.62, "v-icon-btn"
+pie-underlay-inset: -8px
+pie-title-padding-bottom: 12px
+pie-legend-padding-block: 12px
+pie-legend-chip-default-font-size: 0.8125rem
+pie-legend-chip-compact-font-size: 0.66rem
+pie-legend-chip-disabled-opacity: 0.4
+pie-legend-avatar-border: thin solid rgba(var(--v-theme-on-surface), 0.2)
+pie-tooltip-min-width: 100px
+pie-tooltip-avatar-border: thin solid rgba(var(--v-theme-on-surface-variant), 0.2)
+stepper-vertical-item-transition-duration: 0.2s
+stepper-vertical-item-transition-property: opacity
+stepper-vertical-item-transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1)
+video-player-width: 100%
+video-aspect-ratio: 1.7777777777777777
+video-elevation: 4
+video-padding: 0px
+video-rounded-border-radius: 8px
+video-controls-floating-margin: 12px
+video-density: ("default": 0, "comfortable": -1, "compact": -2)
+video-center-icon-border: 5px solid currentColor
+video-center-icon-opacity: 0.6
+video-center-icon-hover-transform: scale(1.05)
+video-tube-track-top: -8px
+video-tube-track-hover-offset: 10px
+video-time-font-size: 0.875rem
+video-time-line-height: 1
+video-time-letter-spacing: 0.02em
+video-time-pill-padding: 0 16px
+video-controls-height: 58px
+video-controls-padding: 8px
+video-controls-gap: 16px
+video-controls-pill-gap: 8px
+video-controls-pill-padding: 0 6px
+video-controls-pill-border-radius: 99px
+video-controls-pill-backdrop-filter: blur(5px)
+video-controls-default-background-opacity: 0.8
+video-controls-default-background-color: var(--v-theme-surface)
+video-controls-default-color: rgb(var(--v-theme-on-surface))
+video-controls-default-backdrop-filter: blur(5px)
+video-controls-split-time-padding-inline: 20px
+video-controls-detached-offset: 12px
+video-controls-detached-padding-inline: 12px
+video-volume-menu-elevation: 2
+video-volume-menu-border-radius: 8px
+video-volume-horizontal-margin: 0 16px
+video-volume-horizontal-menu-width: 100px
+video-volume-horizontal-menu-height: 40px
+video-volume-vertical-margin: 16px 0
+video-volume-vertical-menu-width: 40px
+video-volume-vertical-menu-height: 100px
+video-volume-menu-border-color: rgba(var(--v-border-color), var(--v-border-opacity))
+video-volume-menu-border-style: solid
+video-volume-menu-border-width: thin
+video-volume-menu-border-thin-width: thin
+video-volume-menu-border: rgba(var(--v-border-color), var(--v-border-opacity)), solid, thin, thin

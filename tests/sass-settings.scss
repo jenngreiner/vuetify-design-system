@@ -1,0 +1,10 @@
+// Loads the design system's settings, then prints every Vuetify setting as
+// it resolves with them (ours and Vuetify's own, derived ones included),
+// one "@debug name: value" line each, for the snapshot test.
+@use 'sass:meta';
+@use '../styles/settings';
+@use 'vuetify/settings' as vuetify;
+
+@each $name, $value in meta.module-variables('vuetify') {
+    @debug '#{$name}: #{meta.inspect($value)}';
+}

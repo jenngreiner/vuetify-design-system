@@ -20,7 +20,8 @@
     "styles"
   ],
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "vitest run",
+    "test:watch": "vitest"
   },
   "keywords": [
     "Vue",
@@ -38,6 +39,7 @@
     "@mdi/font": "^7.4.47",
     "sass": "^1.93.2",
     "sass-embedded": "^1.93.2",
+    "vitest": "^3.2.7",
     "vue": "^3.5.22",
     "vuetify": "^3.10.7"
   },

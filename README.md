@@ -209,5 +209,27 @@ components/   Ds* components
 plugins/      createDesignSystem() and the default Vuetify options
 styles/       settings.scss (SASS variables) and fonts.css
 theme/        tokens, makeTheme(), color helpers, theme preference
+tests/        snapshot tests of everything the library outputs
 index.ts      package entry
 ```
+
+## Tests
+
+```bash
+npm test
+```
+
+Snapshot tests record everything the design system produces, so a refactor
+can prove it changes nothing visible:
+
+- every theme (all families, light and dark, every color and on-color)
+- theme builder output for a set of sample colors
+- the component defaults in `plugins/options.ts`
+- every Vuetify SASS setting as it resolves with `styles/settings.scss`,
+  including derived values like the `rounded` scale
+  (`tests/__snapshots__/sass-settings.txt`, one setting per line)
+
+A failing snapshot means the output changed. Read the diff; if the change is
+intended, update the snapshots with `npm test -- -u` and commit them with the
+change. Upgrading Vuetify will also change the SASS snapshot, which shows
+exactly which of its defaults moved.
