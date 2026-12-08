@@ -38,6 +38,7 @@ import buttonFile from '../tokens/components/button.tokens.json'
 import cardFile from '../tokens/components/card.tokens.json'
 import chipFile from '../tokens/components/chip.tokens.json'
 import fieldFile from '../tokens/components/field.tokens.json'
+import gameMenuFile from '../tokens/components/game-menu.tokens.json'
 import { flattenTokens, mergeTokens, resolveToken, type Token, type TokenMap, type TokenTree } from './resolve'
 
 export type ThemeMode = 'light' | 'dark'
@@ -76,7 +77,7 @@ export const foundationTokens: TokenMap = flattenTokens(foundationFile as TokenT
 
 /** Component tokens (card.radius, button.shape, appBar.background, …). */
 export const componentTokens: TokenMap = mergeTokens(
-    ...[alertFile, appBarFile, buttonFile, cardFile, chipFile, fieldFile].map(f => flattenTokens(f as TokenTree)),
+    ...[alertFile, appBarFile, buttonFile, cardFile, chipFile, fieldFile, gameMenuFile].map(f => flattenTokens(f as TokenTree)),
 )
 
 const sharedTokens = mergeTokens(primitiveTokens, statusTokens)

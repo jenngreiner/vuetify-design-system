@@ -25,7 +25,8 @@ It's used by two apps:
   the mode follows the OS setting until the user picks one.
 - **SASS settings and component defaults**, generated from the tokens: the Figtree font, an
   8px base corner radius (16px for cards), sentence-case pill buttons and a flat app bar.
-- **Components:** `DsProjectCard`, `DsThemeSwitcher` and `DsContrastBadge`.
+- **Components:** `DsGameMenu`, `DsControlLegend`, `DsProjectCard`, `DsThemeSwitcher` and
+  `DsContrastBadge`.
 
 ## Install
 
@@ -60,6 +61,9 @@ export default defineConfig({
       styles: { configFile: 'node_modules/vuetify-design-system/styles/settings.scss' },
     }),
   ],
+  // The library ships .vue/.ts source: let the Vue plugin compile it rather than
+  // pre-bundling it, so new versions and local checkouts aren't served from a stale cache.
+  optimizeDeps: { exclude: ['vuetify-design-system'] },
   // Only needed when the library is installed from a local folder:
   // resolve: { dedupe: ['vue', 'vuetify'] },
   // server: { fs: { allow: [searchForWorkspaceRoot(process.cwd()), '../vuetify-design-system'] } },
@@ -257,6 +261,34 @@ Shows the WCAG contrast rating of a theme color against its text color, like `5.
 | `on` | the color's `on-*` | Text color to compare against |
 | `size` | `'small'` | `'x-small'`, `'small'` or `'default'` |
 | `status` | `false` | Fill the badge green/amber/red by result instead of outlining it |
+
+### `<DsGameMenu>`
+
+A title-screen menu: big verbs, the selected item filled with primary and slid to the right.
+Items are real links (`RouterLink` when the app uses vue-router, otherwise `<a>`; a `<button>`
+without `to`), so Tab, Enter, middle-click and screen readers work as usual. ↑/↓ (wrapping),
+Home and End move between items, and hover and focus share one selected item. Styled with the
+`gameMenu.*` component tokens.
+
+```vue
+<DsGameMenu v-model:selected="selected" :items="[
+  { num: '01', verb: 'Start', label: 'Projects', to: '/projects' },
+  { num: '02', verb: 'Explore', label: 'Field Guide', to: '/field-guide' },
+]" />
+```
+
+| Prop / event | | |
+| --- | --- | --- |
+| `items` | | `{ verb, label, num?, to? }[]` |
+| `v-model:selected` | `0` | Index of the selected item |
+| `label` | `'Main menu'` | Accessible name of the `<nav>` |
+| `@select` | | `(item, index)` when an item is clicked or activated |
+| `focusItem(index)` | | Exposed: select an item and focus it (e.g. when coming back to the menu) |
+
+### `<DsControlLegend>`
+
+The keyboard controls as keycaps: ↑ ↓ Move · Enter Select · Esc Back. Pass `controls`
+(`{ keys: string[], action: string }[]`) to change them.
 
 ## Project layout
 

@@ -341,4 +341,12 @@
     --ds-card-radius: var(--ds-radius-container);
     --ds-chip-radius: var(--ds-radius-interactive);
     --ds-field-radius: var(--ds-radius-control);
+    --ds-game-menu-gap: var(--ds-space-inset-sm);
+    --ds-game-menu-item-radius: var(--ds-radius-container);
+    --ds-game-menu-item-padding: var(--ds-space-inset-md);
+    --ds-game-menu-item-gap: var(--ds-space-stack-md);
+    --ds-game-menu-item-shift: var(--ds-space-inset-sm);
+    --ds-game-menu-item-selected-background: rgb(var(--v-theme-primary));
+    --ds-game-menu-item-duration: var(--ds-motion-duration-quick);
+    --ds-game-menu-item-easing: var(--ds-motion-easing-move);
 }

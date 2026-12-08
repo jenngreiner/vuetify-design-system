@@ -1,0 +1,44 @@
+{
+  "gameMenu": {
+    "$description": "The title-screen menu (DsGameMenu).",
+    "gap": {
+      "$type": "dimension",
+      "$value": "{space.inset.sm}",
+      "$description": "Space between menu items."
+    },
+    "item": {
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.container}",
+        "$description": "Items are soft panels, like cards."
+      },
+      "padding": {
+        "$type": "dimension",
+        "$value": "{space.inset.md}"
+      },
+      "gap": {
+        "$type": "dimension",
+        "$value": "{space.stack.md}",
+        "$description": "Space between the number, verb and label."
+      },
+      "shift": {
+        "$type": "dimension",
+        "$value": "{space.inset.sm}",
+        "$description": "How far the selected item slides right."
+      },
+      "selectedBackground": {
+        "$type": "color",
+        "$value": "{color.primary}",
+        "$description": "The selected item is filled with primary; its text uses on-primary (picked for AA contrast)."
+      },
+      "duration": {
+        "$type": "duration",
+        "$value": "{motion.duration.quick}"
+      },
+      "easing": {
+        "$type": "cubicBezier",
+        "$value": "{motion.easing.move}"
+      }
+    }
+  }
+}
