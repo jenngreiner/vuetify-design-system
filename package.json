@@ -1,8 +1,11 @@
 {
   "name": "vuetify-design-system",
   "version": "1.0.0",
-  "description": "Shared assets for Vue and Vuetify Design System integration into applications",
+  "description": "A Vuetify 3 design system: layered W3C design tokens, generated themes with WCAG AA text colors, and Ds* components.",
   "type": "module",
+  "sideEffects": [
+    "*.css"
+  ],
   "main": "./index.ts",
   "types": "./index.ts",
   "exports": {
@@ -24,12 +27,19 @@
   "scripts": {
     "test": "vitest run",
     "test:watch": "vitest",
-    "tokens": "tsx scripts/build-tokens.ts"
+    "tokens": "tsx scripts/build-tokens.ts",
+    "tokens:check": "tsx scripts/build-tokens.ts --check",
+    "prepublishOnly": "npm test && npm run tokens:check"
   },
   "keywords": [
-    "Vue",
-    "Vuetify",
-    "Design System"
+    "vue",
+    "vuetify",
+    "vuetify3",
+    "design-system",
+    "design-tokens",
+    "theming",
+    "wcag",
+    "accessibility"
   ],
   "author": "Jenn Greiner",
   "license": "MIT",
@@ -49,5 +59,16 @@
   },
   "dependencies": {
     "@fontsource-variable/figtree": "^5.3.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jenngreiner/vuetify-design-system.git"
+  },
+  "homepage": "https://github.com/jenngreiner/vuetify-design-system#readme",
+  "bugs": {
+    "url": "https://github.com/jenngreiner/vuetify-design-system/issues"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }

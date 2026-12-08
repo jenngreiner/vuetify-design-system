@@ -29,21 +29,18 @@ It's used by two apps:
 
 ## Install
 
-The library ships TypeScript and `.vue` source with no build step, and isn't on npm yet.
-Clone it next to your app and install it from the folder:
-
 ```bash
-git clone https://github.com/jenngreiner/vuetify-design-system.git
-cd vuetify-design-system && npm install
+npm install vuetify-design-system vuetify vite-plugin-vuetify sass @mdi/font
 ```
 
-In your app:
+`vue`, `vuetify` and `sass` are peer dependencies, so the app provides them. The package ships
+TypeScript, `.vue` and `.tokens.json` source with no build step, so it's meant for Vite apps
+(which compile it) with `resolveJsonModule` on in `tsconfig` (the default in
+`@vue/tsconfig`).
 
-```bash
-npm install ../vuetify-design-system vuetify vite-plugin-vuetify sass @mdi/font
-```
-
-`vue`, `vuetify` and `sass` are peer dependencies, so the app provides them.
+**Working on the library and an app together:** clone it next to the app and install it from
+the folder instead (`npm install ../vuetify-design-system`), then add the `resolve.dedupe` and
+`server.fs.allow` lines shown below.
 
 ## Set up an app
 
@@ -60,17 +57,12 @@ export default defineConfig({
     vuetify({
       autoImport: true,
       // Use the design system's SASS variables (font, radius, buttons).
-      styles: { configFile: '../vuetify-design-system/styles/settings.scss' },
+      styles: { configFile: 'node_modules/vuetify-design-system/styles/settings.scss' },
     }),
   ],
-  resolve: {
-    // The library is linked, so make sure it and the app share one Vue and one Vuetify.
-    dedupe: ['vue', 'vuetify'],
-  },
-  server: {
-    // Let the dev server serve the library's font files.
-    fs: { allow: [searchForWorkspaceRoot(process.cwd()), '../vuetify-design-system'] },
-  },
+  // Only needed when the library is installed from a local folder:
+  // resolve: { dedupe: ['vue', 'vuetify'] },
+  // server: { fs: { allow: [searchForWorkspaceRoot(process.cwd()), '../vuetify-design-system'] } },
 })
 ```
 
@@ -278,6 +270,15 @@ tokens/       design tokens (W3C format): primitives/, semantic/, components/
 tests/        snapshot tests of everything the library outputs
 index.ts      package entry
 ```
+
+## Releasing
+
+1. Update the version: `npm version patch` (or `minor` / `major`). This commits and tags
+   `vX.Y.Z`.
+2. `git push --follow-tags`. The Release workflow runs the tests, checks the generated files
+   and publishes to npm with provenance.
+
+Publishing by hand also works (`npm publish`); `prepublishOnly` runs the same checks first.
 
 ## Tests
 
