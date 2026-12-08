@@ -1,6 +1,6 @@
 {
   "name": "vuetify-design-system",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "A Vuetify 3 design system: layered W3C design tokens, generated themes with WCAG AA text colors, and Ds* components.",
   "type": "module",
   "sideEffects": [

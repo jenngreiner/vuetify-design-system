@@ -20,6 +20,7 @@ import {
     primitiveTokens,
     resolveToken,
     themeTokens,
+    tokenCssVar,
     type Token,
     type TokenMap,
 } from '../theme'
@@ -61,9 +62,7 @@ function cssValue(value: unknown, type?: string): string {
     return String(value)
 }
 
-/** forestDawn.pine.700 → forest-dawn-pine-700 */
-const cssName = (path: string) =>
-    '--ds-' + path.replace(/([a-z0-9])([A-Z])/g, '$1-$2').toLowerCase().replace(/\./g, '-')
+const cssName = tokenCssVar
 
 // ---------- styles/settings.scss ----------
 

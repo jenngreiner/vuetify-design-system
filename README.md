@@ -158,6 +158,25 @@ resolveToken(themeTokens('coastalMist', 'dark'), 'color.background').value  // '
 `flattenTokens`, `mergeTokens`, `resolveAll` and `referenceOf` are exported for working with
 any `.tokens.json` file.
 
+**How tokens connect** (for docs and tools, like the portfolio's token tracer):
+
+```ts
+import { semanticChanges, tokenCatalog, tokenLayerCounts, tokenOutput, tokenUsage } from 'vuetify-design-system'
+
+tokenUsage('radius.lg')
+// { direct: ['radius.container'], components: ['card.radius', 'gameMenu.item.radius'] }
+
+semanticChanges(['base', 'light'], ['forestDawn', 'dark'])
+// [{ path: 'color.primary', from: 'color.base.green.800', to: 'color.forestDawn.pine.…' }, …]
+// Only semantic tokens ever appear here: a theme switch never changes a component token.
+
+tokenOutput(componentTokens.get('card.radius')!)
+// { sass: 'card-border-radius', cssVar: '--ds-card-radius' }
+
+tokenCatalog('base', 'light')  // every token with its layer and resolved value
+tokenLayerCounts()             // { primitive: 287, semantic: 31, component: 17 }
+```
+
 **Adding a theme family:** add primitive scales for its colors, add
 `tokens/semantic/<name>.tokens.json` with a `light` and a `dark` group pointing at them, and
 register it in `semanticTokenFiles` in `theme/tokens.ts`. Tests check that every semantic color

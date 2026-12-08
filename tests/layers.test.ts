@@ -8,6 +8,13 @@ import {
     foundationPrimitiveTokens,
     foundationTokens,
     traceToken,
+    semanticChanges,
+    tokenCatalog,
+    tokenCssVar,
+    tokenLayerCounts,
+    tokenOutput,
+    tokenUsage,
+    componentTokens,
     flattenTokens,
     makeScale,
     primitiveTokens,
@@ -149,6 +156,42 @@ describe('foundation and component layers', () => {
             'color.background',
             'color.coastalMist.mist.900',
         ])
+    })
+})
+
+describe('token graph', () => {
+    test('tokenUsage finds direct users and every component token downstream', () => {
+        const usage = tokenUsage('radius.lg')
+        expect(usage.direct).toEqual(['radius.container'])
+        expect(usage.components).toContain('card.radius')
+        expect(usage.components).not.toContain('button.shape')
+        expect(tokenUsage('color.primary').components).toContain('gameMenu.item.selectedBackground')
+    })
+
+    test('a theme switch only changes semantic tokens', () => {
+        const changes = semanticChanges(['base', 'light'], ['forestDawn', 'dark'])
+        expect(changes.length).toBeGreaterThan(0)
+        for (const c of changes) {
+            expect(componentTokens.has(c.path)).toBe(false)
+            expect(tokenCatalog('base', 'light').find(t => t.path === c.path)?.layer).toBe('semantic')
+        }
+        expect(changes.find(c => c.path === 'color.primary')).toEqual({
+            path: 'color.primary',
+            from: 'color.base.green.800',
+            to: expect.stringMatching(/^color\.forestDawn\./),
+        })
+        expect(semanticChanges(['base', 'light'], ['base', 'light'])).toEqual([])
+    })
+
+    test('catalog, layer counts and outputs agree with the generated files', () => {
+        const counts = tokenLayerCounts()
+        expect(counts.primitive + counts.semantic + counts.component).toBe(tokenCatalog().length)
+        expect(counts.component).toBe(componentTokens.size)
+        const card = componentTokens.get('card.radius')!
+        expect(tokenOutput(card)).toEqual({ sass: 'card-border-radius', cssVar: '--ds-card-radius' })
+        expect(tokenOutput(componentTokens.get('button.shape')!).default).toEqual({ component: 'VBtn', prop: 'rounded' })
+        expect(tokenCssVar('color.forestDawn.pine.700')).toBe('--ds-color-forest-dawn-pine-700')
+        expect(buildTokenOutputs()['styles/tokens.css']).toContain('--ds-card-radius: var(--ds-radius-container);')
     })
 })
 
